@@ -34,6 +34,8 @@ Indian Parliamentary proceedings are published as scanned PDFs in bilingual form
 ├── mapping.py                        ← Map speeches → topics using multilingual embeddings
 ├── topicmodelling.ipynb              ← Topic modelling: LDA, BERTopic, coherence evaluation
 ├── olalalalalala.ipynb               ← Ollama-based topic rephrasing & label refinement
+├── clustering_on_topics.ipynb        ← K-Means / hierarchical clustering on topic embeddings
+├── cluster_eda.ipynb                 ← EDA and visualisation of speech clusters
 ├── dl_models.ipynb                   ← Deep learning models for speech classification
 └── README.md
 ```
@@ -109,6 +111,23 @@ Uses **multilingual sentence embeddings** to match each speech to its closest to
 ```bash
 python mapping.py
 ```
+
+---
+
+## 🔵 Clustering — `clustering_on_topics.ipynb` & `cluster_eda.ipynb`
+
+After topics are modelled and speeches are mapped, clustering is applied to group speeches into coherent thematic clusters.
+
+### `clustering_on_topics.ipynb`
+- Applies **K-Means** and hierarchical clustering on speech/topic embeddings
+- Experiments with different values of K to find optimal cluster count
+- Generates cluster labels and assigns each speech to a cluster
+
+### `cluster_eda.ipynb`
+- **Exploratory Data Analysis** of the resulting clusters
+- Visualises cluster distributions using UMAP 2D projections
+- Analyses which topics / speakers dominate each cluster
+- Produces cluster summary statistics and visualisations
 
 ---
 
