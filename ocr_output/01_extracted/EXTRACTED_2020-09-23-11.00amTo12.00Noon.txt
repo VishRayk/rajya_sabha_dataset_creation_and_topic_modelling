@@ -1,0 +1,810 @@
+--- Page 1 ---
+
+श
+
+VKK-VNK/2A/72.00
+
+SHRI MAHESH PODDAR (CONTD.): In the present system, where bilateral
+netting is not permissible, the two systems have to put aside capital for a
+potential exposure of Rs.iI0. This large amount of capital being set aside
+prevents the two parties in the contract from carrying out other businesses.
+However, if there is netting facility, the fact is that the net exposure will be
+only Rs.l0. So, the requirement for margin will come down heavily and this
+fund can be better utilized by the respective parties. This will be helpful to
+them. But then, the QFC mechanism has to be in place. The capital is freed
+up by this system and we all know that in a growing economy like India, we
+need larger capital very badly, particularly for infrastructure projects.
+
+Sir, there are two major benefits from this. Firstly, in terms of over-
+the-counter transactions, this will help in expanding product range. The
+bilateral netting framework enables the creation of a Credit Default Swap
+(CDS) market, a crucial element of any dynamic corporate bond market.
+The freedom from high capital requirements necessary till date will allow
+financial institutions to trade Credit Default Swaps without the risk of having
+to terminate such operations abruptly if the need arises. These new
+
+advantages for the corporate bond market will allow it to grow rapidly and
+2
+generate further capital that can be reinvested. A strong bond market is
+needed by the large and growing infrastructure sector. It has been
+mentioned by many concerned persons time and again. This will pave the
+way for having a very strong bond market in India.
+
+Sir, the second advantage is that there exists a global consensus on
+imposition of margins for non-centrally cleared over-the-counter derivates.
+The Basel norms on bank capitalization that establish this consensus require
+countries that have adopted its framework to allow for bilateral netting. Such
+margins on a gross basis would make transactions, as | mentioned earlier,
+very costly. But, the net offsetting would significantly improve the
+possibilities for efficient and cost-effective margining. Taken together,
+CDSs, over-the-counter derivatives, and hedging instruments make up a
+significant share of the corporate financial market. By facilitating growth on
+all these fronts, the Bill in question creates grounds for a wholesale
+expansion of India's financial market.
+
+Sir, QFC has to be regulated. Very rightly, the following authorities
+have been authorized to do that which are the Reserve Bank of India, the
+Securities and Exchange Board of India, the Insurance Regulatory and
+
+Development Authority of India, the International Financial Services Centres
+3
+Authority, the Pension Fund Regulatory and Development Authority. These
+are the authorities which will regulate the QFCs because netting facility
+backed by QFCs is the key element for this provision.
+
+Sir, the enforceability of bilateral netting of QFCs is laid out clearly
+under Section 5 of the Bill. A proviso that prevents any non-qualified
+financial contract in a netting agreement, that is, an agreement that
+provides for the netting amounts involving two or more QFCs, from
+invalidating the enforceability of netting a QFC is specified under Section
+5(7)(a).
+
+Sir, the third kind of safeguard that this Bill provides is for the
+invocation of close-out netting. Close-out netting is the termination of all
+obligations arising out of a QFC in the case of a default by one party or the
+occurrence of a termination event as specified in the netting agreement. It is
+also worth mentioning that under Section 6(4) of the Bill, close-out netting
+is made applicable to all QFCs and participants. Furthermore, parties to
+QFCs are to ensure that all obligations owed by one party to another under
+the contract are replaced by a single net amount. सर, जब हम देश को आगे
+बढ़ाना चाहते हैं और पाँच ट्रिलियन economy की बात हो रही है, तो हमें अपनी
+
+financial market को भी बहुत तेजी से आगे बढ़ाना पड़ेगा। And these are the
+4
+mechanisms which are needed to be there so that we can take it forward.
+सर, मैं विशेष रूप से उल्लेख करना Tem कि इस वैश्विक महामारी के समय हमारे
+जननायक प्रधान मंत्री जी ने दो मूल मंत्र दिए - "जान और जहान", "जान भी, जहान
+भी।" मुझे गर्व है कि इस सरकार की एक टीम जहाँ जान के लिए सब कुछ कर रही है,
+वहीं दूसरी टीम जहान के लिए, भारत को आगे बढ़ाने के लिए बहुत कुछ कर रही है। ये
+सब कदम और इस तरह के प्रावधान, जो कभी किसी ने सोचे नहीं थे, वह यह सरकार
+कर रही है, इसके लिए मैं सरकार को बधाई देना चाहता हूं और इस बिल का समर्थन
+करता हूं, धन्यवाद।
+(समाप्त)
+
+(2B/BHS-RK पर आगे)
+
+-VKK/BHS-RK/2B/.05
+
+THE VICE-CHAIRMAN (SHRI BHUBANESWAR KALITA): Thank you,
+Mahesh Poddaryi. Now, the hon. Minister.
+
+THE MINISTER OF FINANCE (SHRIMATI NIRMALA SITHARAMAN): Sir, |
+thank all the Members who have spoken today on this issue of bilateral
+netting. The Government is bringing a Bill on bilateral netting of qualified
+financial contractors. This is absolutely critical for financial stability in this
+country. So, very many Members have spoken on what exactly that this Bill
+
+is bringing in. | would like to repeat some of the fundamental points related
+5
+to this Bill. This Bill actually brings in a firm legal basis for bilateral netting
+between two counter parties. Why only bilateral, why not multilateral and
+what exactly does this entail in the name of bilateral? | would just like to
+elaborate on that for a minute. Multilateral netting is already taken care of.
+For multilateral financial contracts, you have a Clearing Corporation of India;
+take, for example, acts as a mediator and, therefore, it is a multilateral
+contract, regulator, manager and so on. The Clearing Corporation of India
+acts as a buyer to a seller and as a seller to a buyer thereby minimizing
+counter party default risks. And netting as Supposed to grossing in the case
+of multilateral contracts is already available through the Payment and
+Settlement Systems Act, 2007 and also under the SEBI regulations. So, the
+SEBI regulations take care of regulating them. The Payment and Settlement
+Systems Act, 2007 is already in place. So, in a way, multilateral financial
+contracts have a system and a legal framework available. It is just the
+bilateral ones which do not have any legal firm basis. Let us just see what
+the volume of bilateral financial contracts in this country is. An estimation,
+which was done by the Clearing Corporation of India, places the value of
+bilateral derivative contracts -- those which are non-Centrally cleared and
+
+this is an estimate -- to be about Rs.56,33,257 crores as of March, 208.
+6
+That is the volume of bilateral derivative contracts and this is an estimate
+done by the Clearing Corporation of India, which deals with the multilateral
+financial contracts but only the bilateral ones is estimated to be
+Rs.06,33,257 crores as of March, 208. It is also estimated that about 40
+per cent of the total derivative transactions in India are non-centrally cleared
+and the rest 60 per cent are centrally cleared or multilateral derivative
+
+contracts.
+
+(Contd. by RL/2C)
+7
+
+RL-DS/7.0/2C
+
+SHRIMATI NIRMALA SITHARAMAN (CONTD.): In other words, the share
+of multilateral derivative contracts in total financial contracts is about 60 per
+cent and bilateral ones are 40 per cent of the total financial contracts.
+
+Sir, here, while recognizing the chunk of bilateral contracts and,
+therefore, the importance for; the need for, and the necessity for a frame
+legal basis is established but | would want to underline the historical
+importance of this one in the sense that this is an exercise which all of us are
+engaging in in getting our legal basis for bilateral netting because of the
+lessons learnt from the global financial crisis of 2008. In the global financial
+crisis of 2008, as you know, there was no COVID but it shook the entire
+world. The global financial crisis of 2008 shook the entire world, even India
+suffered under it and it raised a lot of questions on the role which has been
+played by the OTC derivatives in accentuating the crisis. So, the global
+financial crisis had a very strong, if you can recognize, influence played by
+these kinds of derivatives which probably were less regulated. The
+derivative markets can facilitate excessive and opaque risk-taking which
+may lead to a lot of systemic risks. As a result, three concerns emerged.
+
+The G-20 countries also called for an international standard setting bodies to
+8
+reform this entire derivative markets. The major reform measures
+implemented in this regard after the 2008 global crisis are :() Standardized
+OTC derivatives should be traded on exchanges or electronic platforms
+wherever appropriate. (2) All standardized OTC derivatives should be
+cleared through Central Counterparty which is what the Clearing
+Corporation of India is. So, three lessons were leant. The first one was, all
+standardized OTC derivatives should be traded on exchanges or on
+electronic platforms where appropriate. That was the first lesson we learnt.
+The second lesson we learnt was that all standardized OTC derivatives
+should be cleared through a Central Counterparty which is the Clearing
+Corporation for us. Third one and that is what is more important and
+relevant for this Bill here. The third one is the non-Centrally cleared
+derivatives, which is in a way the bilateral derivatives, should be subjected to
+higher capital requirements, and also these derivatives should attract margin
+requirements. So, this meant, banks had to keep a higher margin locked-up
+just to meet the risk of such exchanges which are not centrally cleared. For
+those derivative exchanges which are not getting centrally cleared, banks
+ended up keeping more money to meet the risk in a locked-up kind of a
+
+format and that money which is kept locked-up, which was ballooning, was
+9
+not even available for lending and other activities of the bank. Therefore, the
+RBI, in India on *' September, 206, came up, after due consultation, with a
+draft regulation, which was then named as Variation Margin RBI Direction,
+which was a draft document which was put out by the RBI for consultation.
+Consultations were held but, unfortunately, it couldn't see the light of the
+day because there was no legislative backing available.
+
+(Contd. by DC/2D)
+
+DC-MZ/2D/.5
+
+SHRIMATI NIRMALA SITHARAMAN (CONTD.): After 206, again, the RBI
+has come up, some time on the 7" of September, 2020, with another draft
+of such a regulation which can regulate all the bilateral netting matters and
+that is also awaiting a legislative backing. Today, we are discussing on the
+legislative backing, just so the lessons learnt from the global financial crisis,
+the three of them--the first two have been addressed, the third one awaits a
+legislative backing--and, therefore, today, if we pass it, that legislative
+backing can be provided. Then it can help us to save quite a few amount of
+money which otherwise the banks are expected to keep in a locked up
+mode and, therefore, to that extent, credit capital remains unutilised or It
+
+remains denied. Just to give you an idea, now after passing the Bill, we went
+0
+back to assess, In case the Act was available earlier, how much of money
+would have been available with the banks for onward lending without getting
+locked up in an unproductive way in the name of keeping it for the gross
+system with which netting is done and not margin system in which it should
+be done. If only this law was available even in 20I7, Rs.42,94 crores would
+have been available with the banks for credit onward lending. Whereas,
+because this Act was not available, Rs.42,94 crores were kept locked up
+and it was not available at all which was not necessary if only the bilateral
+netting had happened. Instead of calculating on gross basis, if we had
+calculated the values in net basis, this is the kind of money the banks did not
+have to keep locked up to face any eventual risk. Again, if this law was
+available even in 208, Rs.45,956 crores would have been available for credit
+lending. In 209, Rs.67,/92 crores would have been available. And, if | take
+the figures of March, 2020, Rs.58,308 crores are locked up because we
+don't have a law for bilateral netting. This set of figures that | have given you
+now is on the basis of the actual data collected from 3 private, public and
+foreign banks all put together for India. So just imagine the ballooning
+requirement for banks to keep aside that kind of money just because we
+
+don't have a law in this country to authorise the regulators for bilateral
+
+netting out rather grossing out. If | have to very, very simply put it, if two
+parties are engaging in a contract, one has to pay the other Rs.00, the
+other had to pay Rs.20. The end of the day, only Rs.0 will have to be
+exchanged because this and that would be netted out. Whereas, now what
+happens is, this one keeps aside for Rs.00 and that one keeps aside for
+Rs.20 and at the end of the day, everybody is calculating risk on the basis
+of what they are facing rather than netting what exactly the financial market
+will face. And the end of the day, everybody is locking more money for just
+facing risk. This particular legislation that we are engaging in is so
+necessary for the stability of the financial market. Otherwise, the banks,
+each one of them, are locking up money and that money is not available for
+Our economic activity. The end of the day, locked up money remains locked
+up, economy is starved up for funds.
+
+(Contd. by DPS/2E)
+
+DPS-ASC/2E/.20
+
+SHRIMATI NIRMALA SITHARAMAN (CONTD.): The lesson enhances
+liquidity into the market and, therefore, what happens is economy gets
+greater lubrication to move rather than sit and wait for that locked up assets
+
+to get released. So, these are the essential points. | would just highlight
+2
+that the benefits that the country will derive from this exercise would be, the
+financial sector would be greater resilient for this particular Act which is
+coming in. Second, it will reduce the price of derivative products on
+account of optimal utilization of all the capital which will be available and
+enable banks to increase credit limits because they will have more money
+now. They will have greater credit limits for counter parties and clients.
+Then, hon. Member Shri Suresh Prabhu raised this point. Corporate bond
+markets will get energized. In fact, Suresh Prabhu// asks for a roadmap,
+which in a way | have mentioned during my Budget speech. So, corporate
+bond markets will be greatly energized because the credit default swap
+markets will be better functioning now. Finally, Sir, business exits also will
+be better because improved recovery mechanisms will happen for financial
+contracts. To that extent, the IBC also will have a bearing, in that, and this
+particular legislation, to a limited extent, will have a Supersedence over the
+IBC itself. There are one or two other points which | would like to highlight.
+This bilateral netting legislation will help us in evaluating risks far more in real
+time basis and actual risk assessment happens rather than a notional risk
+assessment based on the gross figures. It is the net which is important.
+
+Otherwise, the real value of money is locked up. With largely these kinds of
+3
+
+benefits, which are so clearly standing up, it is important for us to recognize
+how much of a milestone this legislation if passed today will have. One or
+two points which are specifically raised by Suresh Prabhu// include whether
+individuals will be affected, whether we will be micro-managing it. He is a
+very qualified chartered accountant and also knows quite a few things about
+financial market. He raised this very important point. | respect him for that.
+The individual is eligible for netting benefits. But, however, the counter party
+to such transaction must be an entity regulated by the authority who is
+enlisted in the First Schedule of the Bill. In other words, a bilateral financial
+contract entered between the two individuals is not per se eligible but the
+one for netting and other counter party must be a regulated entity. And, that
+list is very Clearly given by us in the Schedule itself.
+
+Sir, what kind of things are covered under this Bill and what are not
+covered, with that, | will conclude. The Bill covers financial contracts which
+are entered into on a bilateral basis, which is outside of the clearing system.
+This Bill will empower financial regulators, that is, RBI, SEBI, IRDAI, PFRDA
+which is the prominent fund regulatory, IFSC, all authorities who we
+mentioned in the Schedule | of this Act, will be notifying the contract under
+
+its purview as qualified financial contractor. So, typically, the types of trades
+4
+that are negotiated bilaterally, which would get included here, are swaps,
+forwards and certain complex options. So, some of the contracts which are
+going to get covered under the Bill are cross Currency or interest rate swaps
+or commodity swaps. Also, spot, futures or forward foreign exchange
+transaction, gets covered here; currency or interest rate, futures or options
+
+gets covered here. (Contd. by DPK/2F)
+
+DPK-DN/7.25/2F
+
+SHRIMATI NIRMALA SITHARAMAN (CONTD.): Sir, credit derivatives such
+as the credit default swap gets covered here which is very important in
+today’s global strategy and economy. Sir, commodity derivatives such as
+electricity derivatives, oil derivatives, coal derivatives and gas derivatives
+also get covered here. Sir, with just this one bullet which | am telling you, --
+commodity derivatives such as electricity derivatives, oil derivatives, coal
+derivatives and gas derivatives-- you can immediately imagine as to what
+kind of transactions are going to get covered because of this legislation that
+this House is choosing to consider today. This Bill, if passed, will have a very
+big bearing on the financial stability of India and we will have a buoyant bond
+
+market, as a result of which, businesses will have greater, affordable
+5
+resources. Therefore, | would strongly recommend that this House consider
+passing this Bill, and, Sir, | thank you for the support extended.
+(Ends)
+THE VICE-CHAIRMAN (SHRI BHUBANESWAR KALITA): The question
+is:
+
+“That the Bill to ensure financial stability and promote competitiveness in
+Indian financial markets by providing enforceability of bilateral netting
+of qualified financial contracts and for matters connected therewith or
+incidental thereto, as passed by Lok Sabha, be taken _ into
+consideration.”
+
+The motion was adopted.
+
+THE VICE-CHAIRMAN (SHRI BHUBANESWAR KALITA): We shall now
+take up Clause-by-Clause consideration of the Bill.
+
+Clauses 2 to 77, the First Schedule and the Second Schedule
+were added to the Bill.
+
+Clause / the Enacting Formula and the Title were added to the Bill.
+SHRIMATI NIRMALA SITHARAMAN: Sir, | move:
+That the Bill be passed.
+The question was put and the motion was adopted.
+
+(Ends)
+6
+
+THE VICE-CHAIRMAN (SHRI BHUBANESWAR KALITA): Now, we will
+take up three Bills together, i.e., the Occupational Safety, Health and
+Working Conditions Code, 2020; the Industrial Relations Code, 2020 and the
+Code on Social Security, 2020.
+
+THE OCCUPATIONAL SAFETY, HEALTH AND WORKING
+CONDITIONS CODE, 2020;
+THE INDUSTRIAL RELATIONS CODE, 2020
+AND
+THE CODE ON SOCIAL SECURITY, 2020
+
+श्रम और रोजगार मंत्रालय के राज्य मंत्री (श्री संतोष कुमार गंगवार) : उपसभाध्यक्ष
+महोदय, जैसा अभी आपने बताया कि तीनों fees एक-साथ लिए जाएंगे। लोक सभा ने
+कल इन पर चर्चा करके इन्हें पारित किया है।
+
+महोदय, मैं प्रस्ताव करता हूं:
+
+"कि किसी स्थापन में नियोजित व्यक्तियों की उपजीविकाजन्य सुरक्षा,स्वास्थ्य
+और कार्यदशाओं को विनियमित करने वाली विधियों को समेकित और
+संशोधित करने तथा उससे संबंधित या उसके आनुषंगिक विषयों के लिए
+विधेयक पर, लोक सभा द्वारा पारित रूप में, विचार किया ares"
+
+महोदय, मैं प्रस्ताव करता हूं:
+
+"कि व्यवसाय संघ, औद्योगिक स्थापन या उपक्रम में नियोजन की शर्तें,
+औद्योगिक विवादों के अन्वेषण तथा परिनिर्धारण और उससे संबंधित या
+उसके आनुषंगिक विषयों से संबंधित विधियों का समेकन और संशोधन
+
+करने के लिए विधेयक पर, लोक सभा द्वारा पारित रूप में, विचार किया
+7
+
+जाए।"
+
+महोदय, मैं प्रस्ताव करता हूं:
+
+"कि संगठित या असंगठित या fest अन्य सेक्टरों में सभी कर्मचारियों और
+कर्मकारों की सामाजिक सुरक्षा को बढ़ाने के उद्देश्य से सामाजिक सुरक्षा
+से संबंधित विधियों का संशोधन और समेकन करने के लिए और उससे
+संबंधित तथा उसके आनुषं॑गिक विषयों के लिए विधेयक पर, लोक सभा
+द्वारा पारित रूप में, विचार किया जाए।
+
+THE VICE-CHAIRMAN (SHRI BHUBANESWAR KALITA): Motions moved.
+
+(FOLLOWED BY KLS/2G)
+
+SC-KLS/.30/2G
+
+श्रम और रोजगार मंत्रालय के राज्य मंत्री (श्री संतोष कुमार गंगवार) : उपसभाध्यक्ष
+महोदय, मैं दो मिनट में आपके सामने अपनी बात रखना चाहता हूं। हमारी सरकार ने
+सभी श्रम कानूनों को चार लेबर कोड़स में समाहित करने का कार्य 2074 में प्रारम्भ
+किया था। मैं यह बताना चाहता हूं कि कुल 44 श्रम कानूनों में से 2 श्रम कानून पहले ही
+repeal किए जा चुके हैं तथा 29 श्रम कानूनों को अब इन चार लेबर HIS में शामिल
+किया गया है। पहला कोड, यानी The Code on Wages अगस्त, 209 में पहले ही
+सर्वसम्मति से संसद के दोनों सदनों द्वारा पारित किया जा चुका है। इस संहिता द्वारा
+हमने श्रम जगत में पहली बार सभी पचास करोड़ श्रमिकों को न्यूनतम मज़दूरी तथा
+
+समय पर वेतन मिलने का कानूनी अधिकार दिया था। अब इसी क्रम में सदन के सामने
+8
+
+हमारी सरकार द्वारा अन्य तीन लेबर HIS लाए जा रहे Sl इसमें The Occupational
+Safety, Health and Working Conditions Code, 2020 में 3 श्रम कानून, The
+Industrial Relations Code, 2020 में 3 श्रम कानून तथा The Code on Social
+Security, 2020 में 9 श्रम कानूनों को समाहित किया गया है। उपसभाध्यक्ष महोदय, इन
+तीनों लेबर कोड़स के बारे में मैं यह बताना चाहता हूं कि SS 209 में लोक सभा में पेश
+किया गया था। इन बिलों को Parliamentary Standing Committee की सिफारिशों
+तथा अन्य सभी हितधारकों के सुझावों के अनुसार महत्त्वपूर्ण बदलावों के साथ वर्तमान
+सत्र में लोक सभा में पुनः introduce किया गया तथा अब ये तीनों कोड लोक सभा द्वारा
+पारित होकर आपके समक्ष विचार हेतु लाए गए हैं। मैं यहां बताना चाहता हूं कि
+Parliamentary Standing Committee की 233 recommendations में से 74 wae
+recommendations को स्वीकार करते हुए इन लेबर GIS को अंतिम स्वरूप दिया
+गया है।
+
+महोदय, हमारे यशस्वी प्रधान मंत्री श्री नरेन्द्र मोदी जी का मंत्र रहा है,
+"Reform, Perform and Transform". माननीय प्रधान मंत्री जी द्वारा दिए गए इसी
+मंत्र पर आगे बढ़ते हुए 204 से अब तक हमारी सरकार ने श्रमिकों के कल्याण हेतु
+अनेकों कदम उठाए हैं तथा इन श्रम संहिताओं के माध्यम से एक समग्र श्रम सुधार का
+सपना साकार हो रहा है।
+
+आदरणीय महोदय, OSH Code के माध्यम से श्रमिकों को एक सुरक्षित कार्य
+
+का वातावरण तथा श्रमिक कल्याण के प्रावधान समाहित किए गए हैं। इसी तरह IR
+9
+
+Code द्वारा श्रमिकों के लिए एक प्रभावी विवाद निस्तारण व्यवस्था सुनिश्चित की जा
+रही है। इस कोड का उद्देश्य यह है कि हर औद्योगिक संस्थान में, चाहे उसमें एक भी
+श्रमिक कार्य क्यों न कर रहा हो, एक प्रभावी तथा समयबद्ध विवाद निस्तारण प्रणाली
+की व्यवस्था दें। सामाजिक सुरक्षा कोड संगठित एवं असंगठित क्षेत्र के श्रमिकों को
+व्यापक सामाजिक सुरक्षा के दायरे में लाने हेतु ढांचा प्रदान करेगा। इसमें EPFO,
+ESIC, भवन निर्माण श्रमिक...
+उपसभाध्यक्ष (श्री भुबनेश्वर कालिता) : माननीय मंत्री जी, आप जब reply देंगे, उस
+समय आप बोल लीजिएगा।
+श्री संतोष कुमार गंगवार : महोदय, एक मिनट का शेष रह गया है। Gratuity तथा
+असंगठित क्षेत्र के श्रमिकों हेतु सामाजिक सुरक्षा फंड से संबंधित प्रावधान समाहित हैं।
+इस कोड के माध्यम से हम माननीय प्रधान मंत्री जी के Universal Social Security के
+संकल्प को पूरा करने की तरफ आगे बढ़ रहे हैं।
+
+उपसभाध्यक्ष महोदय, इन तीनों लेबर कोड़स के माध्यम से श्रमिक उद्योग जगत
+तथा अन्य संबंधित पक्षों के अधिकारों और आवश्यकताओं में एक BAT बनाया
+गया है। मैं आशा करता हूं कि श्रम संहिताएं श्रमिकों के कल्याण हेतु एक महत्त्वपूर्ण
+कदम साबित होंगी।
+
+(2एच-पीआरबी पर जारी)
+
+िनिछि-।((0/277/.35
+20
+
+श्री संतोष कुमार WAR (क्रमागत)ः मेरा सदन के सभी माननीय सदस्यों से आग्रह है
+कि इन कोड्स के संदर्भ में उचित चर्चा करके, जैसे पहला कोड सदन ने जुलाई, 2079
+में पास किया था, इसे सर्वसम्मति से पास करें। मैं ऐसा मानता हूं कि देश के मजदूरों के
+हित में यह एक ऐतिहासिक फैसला लिया जा रहा है और वास्तव में इसके दूरगामी
+परिणाम सामने आएंगे। मैं चाहूंगा कि अब माननीय सदस्य इस पर अपनी राय दें।
+
+(समाप्त)
+
+The questions were proposed.
+
+श्री विवेक ठाकुर (बिहार): उपसभाध्यक्ष महोदय, मैं आपके प्रति आभार व्यक्त करता
+हूं कि आपने मुझे The Occupational Safety, Health And Working Conditions
+Code, 2020, the Industrial Relations Code, 2020, and the Code on Social
+Security, 2020 पर बोलने का मौका fear! Sir, there is a famous saying and we
+need to know its elaborate meaning, its genesis and its applicability today,
+as we discuss the passing of these Bills or Codes, as we may say. ‘United
+we stand and divided we fall.' It is a phrase used in many different kinds of
+mottos, most often to inspire unity and collaboration. Its core concept lies in
+the collectivist notion that if individual members of a certain group with
+binding ideals, such as a coalition or confederation or alliance, work on their
+own, instead of as a team, that is doomed to have failed and will all be
+
+defeated. The phrase is also often referred to with only the words, ‘united
+2
+
+we stand'. The phrase has been attributed to the ancient Greek story teller,
+Aesop, both directly in his famous Four Rocks and the Lion, and indirectly in
+the Bundle of Sticks. Every portion of the Indian core pyramid--worker-
+employer/investor-consumer--has to work unitedly to build a new India, the
+Aatmanirohar Bharat.
+
+महोदय, the Occupational Safety, Health and Working Conditions Bill,
+209, the Industrial Relations Bill, 20I9, and the Social Security Bill, 2079, ये
+वर्ष 2079 में पहली बार इंट्रोड्यूस हुए थे, जैसा माननीय मंत्री जी ने भी कहा और
+इंट्रोडक्शन के बाद Parliamentary Standing Committee on Labour को रेफर किए
+गए। पार्लियामेंटरी स्टैंडिंग कमेटी ने तीनों लेबर Hise के संबंध में पूरी विस्तृत चर्चा
+की और हर एक स्टेकहोल्डर से करीब 233 अनुशंसाएं लेबर मंत्रालय को दीं। लेबर
+मंत्रालय द्वारा फिर से सभी स्टेकहोल्डर्स से परामर्श किया गया और उसके बाद उनमें
+से करीब १74 अनुशंसाएं मान ली गई। इन अनुशंसाओं के कारण बहुत सारे मूलभूत
+परिवर्तन हुए हैं और लेबर कोड्स में किए भी गए हैं। इस तरह सोशल सिक्योरिटी
+कोड में preamble में भी परिवर्तन किया गया है। तभी बहुत विस्तृत वर्किंग क्लास
+इसके दायरे में आ रही है, क्योंकि Occupational Safety Act में ऐसा भी प्रोविज़न है
+जहां mining and dock activity में एक वर्कर है, तो वह भी Has है। इसके अंतर्गत
+
+दायरा बहुत विस्तृत है।
+22
+
+Mr. Vice-Chairman, Sir, as the Minister referred to, all these Bills deal
+with around 50 crore workers today. But the ramifications are not just
+confined today. The multitude of workers of tomorrow has also been dealt
+with through these progressive labour reforms. The worker is the soul of
+India. Workers and employees are the two pillars of our national economy.
+Workers are the dominant partners in the industrial undertakings and
+without their cooperation, effort, discipline, integrity and character, the
+industry can't survive. It can't be denied that the labour has a vital role in
+increasing productivity and the Government has to create conditions in
+which workers can make their maximum contributions towards these
+objectives.
+
+The Central Government, under the able leadership of Prime Minister,
+Shri Modi, is committed towards the welfare of workers. In this connection,
+the social and economic upliftment of the labour is very important for
+securing industrial peace and economic growth. It is about capacitating a
+human resource to perform so as to compete. It is the duty of the
+Government to provide structure, facilitate and regulate policies and laws,
+keeping in mind these objectives.
+
+(CONTD. BY 2j/SSS)
+23
+
+SSS-GS/2J/7.40
+
+श्री विवेक ठाकुर (HATA): महोदय, अगर हम मूल ध्येय के तहत देखें, तो जो सोच में
+है, वह है क्या? सोच में है, सबका साथ, सबका विकास और सबका विश्वास लेकर,
+जान भी और जहान भी को लेकर, यह लेबर लेजिस्लेशन एक आत्मनिर्भर भारत के
+निर्माण के लिए लाया गया है। अभी तक occupational safety health and working
+conditions code की बात अगर करें, तो 73 में से 9 लेबर एक्ट्स के लिए सेपरेट रिटर्न
+फाइल करना होता था, 58 रजिस्टर्स, जो स्टेट द्वारा निर्धारित है वे अलग मेनटेन करने
+होते थे। इन 3 लेबर VETS के तहत कितना cumbersome कितना था, इसकी आप
+कल्पना कर सकते हैं। अब कहिए लेबर एंड इंडस्ट्रियल डिसप्यूट होगा या नहीं होगा?
+यह हो ही रहा है, सब परेशान हैं, कर्मचारी भी परेशान हैं, एम्प्लॉयर भी परेशान हैं।
+
+What does the new code propose? It proposes one single return and it is
+consolidating compliance burden and data base promoting ease of doing
+business. The new code makes things very simple and unifies everything
+together. Many interpretational ambiguities have been eliminated along with
+substantive reforms and dispute resolution procedures by providing for a
+single licence mechanism. By simplifying multiple laws only into three
+codes, the country under the guidance of hon. Prime Minister, Narendra
+Modiji, is moving towards 'One Nation One Code’ or we could also say ‘One
+
+Country One Licence’.
+24
+
+Sir, | would like to come to the Occupational Safety, Health and
+Working Conditions Code. The Code has amalgamated and rationalised the
+provisions of १3 labour enactments, factories, dock workers, building and
+other construction workers, plantation labour, contract labour, inter-state
+migrant workers, working journalists and other newspaper employees,
+motor transport workers, sales promotion employees, beedi and cigar
+workers, cine workers, cinema theatre workers. The Occupational Safety
+Code envisages safety standards for different sectors focussing primarily on
+health and working conditions; ventilation, drinking water; hours of work,
+over-time hours, leave, holidays; welfare provisions like canteen, creche,
+rest rooms, first-aid;..
+उपसभाध्यक्ष (श्री भुबनेश्वर कालिता)ः विवेक जी, आप मास्क पहन लीजिए।
+SHRI VIVEK THAKUR: ..duties of employers, employees, manufacturers;
+registration of establishments including deemed registration; licence for
+contract workers, factories, beedi and cigar workers etc. This Code
+facilitates the ease of doing business and ensures minimisation of
+registration and compliances. It also ensures digitisation of compliances
+along with streamlining ambiguities and duplication of information. The
+
+Code expands ambit to cover a large set of establishments and enhances
+25
+
+the coverage of safety and health provisions to all sets of establishments,
+including the service sector. Sir, there is a very big problem in the labour
+industrial relationship, that of Inspector Raj. This Code proposes delinking
+of inspectors from certain specific geographical regions. The Code
+envisages the concept of ‘inspector cum facilitator'’. He may also be
+assigned duty outside his jurisdiction by the appropriate Government
+through a randomised computer system. The inspector may also seek
+information and documents online from establishments. This will encourage
+transparency and would discourage formation of nexus between inspector
+and employer of a particular region. The Code provides for special
+provisions for inter-state migrant labourers and streamlines management of
+contract labour. उपसभाध्यक्ष महोदय, 4 तारीख को सत्र आरम्भ होने के पहले मैंने
+बिहार में लगातार विभिन्न पंचायतों में प्रवास किया, वर्चुअल नहीं, रियल।
+
+(LP/2K_ पर जारी)
+
+-555/१छति-।?/26/77.45
+
+श्री विवेक ठाकुर (क्रमागत) : जो वापस आए, उन ग्रामीणों की, श्रमिकों भाइयों की
+बातचीत में प्रधान मंत्री जी के प्रति ऐसा विश्वास और ऐसी आस्था दिखी, जिसे पूरी
+दुनिया ने देखा, आज उसका पूरा वर्णन करना मुश्किल है। केंद्र के जितने निर्णय उनके
+
+पास पहुंचे, उन्होंने उनके प्रति जो संतोष व्यक्त किया, वह अद्भुत रहा। उन्हें चाहे रेल
+26
+से पहुंचाना हो, गैस की उपलब्धता हो, गरीब कल्याण योजना के तहत अनाज की
+उपलब्धता हो, वन नेशन-वन राशन कार्ड योजना हो, it was a very overwhelming
+feeling of all the initiatives taken by the hon. Prime Minister.
+
+Sir, it is important to note, based on what the whole country witnessed
+with regard to migrant labour, Chapter-Xl of the Code which envisages
+specific provisions to provide for licensing of contractors and maintenance
+of records of migrant workers. Provisions under this Chapter also
+encapsulate the concept of elimination of discrimination in employment or
+occupation and the basic idea of united India. This would enhance the
+coverage of inter-State migrant workers for the purpose of benefits like
+housing, education, etc. This encompasses the Government’s ideology of
+"सबका साथ-सबका विश्वास" |
+
+Gender equality and special provision to extend compensation to
+grandparents in case of demise of a worker have also been incorporated in
+the Code.
+
+सर, इसमें महिला सशक्तिकरण का बहुत फोकस रहा है। Sir, Chapter-X of
+the Code encompasses a special provision relating to employment of
+women. The Code promotes gender equality and is in tune with demands
+
+from various forums. The point to be noted here is that women are
+27
+
+permitted to work beyond 7 pm and before 6 am, subject to safety, holidays,
+working hours or any other condition as prescribed by the appropriate
+Government, subject to taking consent from woman worker. At present,
+women are prohibited at night for mines, factories, plantation, 0600 and
+cigar. The explicit consent of woman worker is an essential pre-condition of
+such permission.
+
+The Code will play a pivotal role in reshaping the economic structure of
+society in the post-COVID era. For planned, progressive and purposeful
+development of society, proper implementation of a beneficial legislation and
+regulating employer-employee relationship is a condition precedent.
+
+Sir, with your permission, | would like to throw light on the Industrial
+Relations Code — referred as IR Code, 2020. Sir, the Industrial Relations
+Code, 209, intends to subsume three industrial Acts — the Industrial
+Disputes Act,  ।94/, the Trade Unions Act,  १926 and the _ Industrial
+Employment (Standing Orders) Act, १946 — and simplifies a lot of
+interpretational issues faced in the archaic Acts dealing with industrial
+disputes and facilitating a healthy trust-based mechanism of handling
+
+industrial relations and disputes.
+28
+
+Sir, codification of above labour laws by consolidation of relevant
+provisions at one place aims at facilitating implementation and removing
+multiplicity of definition and authorities without compromising the available
+safeguard.
+
+The Code also proposes to bring transparency and accountability in
+the enforcement of labour laws which would lead to better industrial
+relations and thus higher productivity. The Code provides for revamping
+adjudication procedures. Many, many unnecessary and_= archaic
+adjudication procedures in the erstwhile Acts have been streamlined in the
+Code and, thus, facilitating an early resolution of industrial disputes.
+
+It also provides for statutory benefits like social security, wages, etc.,
+at par with the regular employees to fixed-term employees. Sir, this is a very
+significant step.
+
+Sir, there are a lot of key takeaways. In short, | would like to throw
+some light on legal consolidation and the removal of ambiguities. What is
+
+the definition of ‘industry?’
+
+(CONTD. BY PK/2L)
+
+PK-AKG/2L/.50
+29
+
+SHRI VIVEK THAKUR (CONTD.): The sub-Clause 2(m) of the new code
+encapsulates the amended definition of the term ‘industry’. ‘Industry’
+means any systematic activity carried on by cooperation between employer
+and his workers, whether such workers are employed by such employer
+directly or through any agency including a contractor, for the production,
+supply or distribution of goods or services with a view to satisfy human
+wants or wishes, not being wants or wishes which are merely spiritual or
+religious in nature. However, it does not include institutions owned or
+wholly or substantially engaged in any charitable, social or philanthropic
+services, sovereign functions, domestic services and any other activities as
+may be notified by the Central Government. This definition is elaborative
+and includes all the components of the “Triple Test” and also removes all
+the interpretational ambiguities in the erstwhile definition of the term
+‘Industry’ as defined under the Industrial Disputes Act of 947.
+
+Then, | come to the definition of ‘strike’. There is a concept of ‘Mass
+Casual Leave’. The definition of ‘strike’ is being amended to include ‘Mass
+Casual Leave’ also within its ambit (sub-Clause 2(zf) in the Code). It is
+very important for India to get out of the warp, as | speak, that we are stuck
+
+in. It is what the youthful, progressive India wants.
+30
+
+On the judicial reforms in the IR Code, it is very important to note a few
+things. Various substantive adjudication procedures have been
+streamlined in the Code. Presently, about 23,000 cases are pending in 22
+Central Government Industrial Tribunals, also referred as CGITs, which
+include about 5,000 cases, which were transferred after the merger of two,
+the Employees Provident Fund Appellate Tribunals with CGITs. Now, a
+two-member Industrial Tribunal has been proposed -- with second member
+from the administrative side -- in place of a single member Labour Court or
+Industrial Tribunal at present. It is observed that cases remain pending for
+years and years due to vacancies in the Industrial Tribunals arising out of
+leave, resignation, transfer and death of a single member leading to delay in
+disposal of cases and having adverse impact on the labour welfare. It is
+proposed that a bench of the Tribunal may consist of two members, that is,
+judicial and administrative member. A bench consisting of two members,
+that is, judicial and administrative, shall adjudicate cases relating to
+discharge, dismissal, retrenchment, closure, strike, application and
+interpretation of standing orders. The remaining cases can be decided
+either by a judicial member or an administrative member of the Tribunal in
+
+the manner as prescribed. This flexibility has been provided to ensure
+3
+
+speedy disposal of cases by the Tribunal. There is a huge social impact.
+But if | mention a few, a provision that a fixed-term employee will get all
+statutory benefits like social security, wages, etc., at par with the regular
+employees who are doing work of same or similar nature has also been
+inserted. This will enhance trust between the employer and employees and
+will enhance productivity and credibility for sure. A clause has been added
+that termination of the service of a worker as a result of completion of
+tenure of fixed-term employment would not be retrenchment. This clarity
+will reduce the huge problem of interpretation issues and litigation between
+employee and employer.
+
+Then, a very noble and a new concept has been introduced, a ‘Re-
+skilling Fund’. A Re-skilling Fund is a very new initiative for training of
+retrenched employees which is proposed from the contribution to be made
+by an industrial establishment for an amount equal to 5 days’ wages or
+such other days as may be notified by the Central Government, to this Fund
+for every worker retrenched. The retrenched employee would be paid १5
+days’ wages from the Fund within 45 days from the date of retrenchment.
+This will ensure skill enhancement and capacity building for the retrenched
+
+employee and enhance his or her future employability.
+32
+
+(Contd. by PB/2M)
+
+PB-SCH/2M/.55
+
+SHRI VIVEK THAKUR (CONTD.): Sir, with your due permission, | would like
+to throw some light on the Code on Social Security.
+
+Sir, this Code replaces nine laws related to social security. These
+include the Employees' Provident Fund Act, 952; the Maternity Benefit Act,
+96]; and the Unorganized Workers' Social Security Act, 2008. It
+consolidates the whole social security framework.
+
+Establishments above a certain specified size have to provide benefits
+such as provident fund and insurance. These are mandatory for employees
+above a wage level which will be notified.
+
+The Code also proposes to extend the coverage of Employees' State
+Insurance to all establishments employing ten or more employees and to the
+employees working in establishments with less than ten employees on
+voluntary basis and also to plantation-related industry like tea, coffee,
+spices, etc.
+
+As regards other workers, the Government aims to frame social
+security schemes including gig workers and workers in unorganized sectors.
+
+Sir, every day in our daily lives we are seeing delivery boys and girls of, say,
+33
+Zomato, Swiggy, Amazon, Flipkart or the Ola-Uber drivers. Randomly we
+call through the App any time of the day, Sir, and it is delivered or their
+vehicle is at your doorstep. Even this class has been covered which was
+untouched so far. It is a very innovative initiative.
+
+Under this Code, the Government will notify various social security
+schemes for workers. The Code has proposed the establishment of several
+bodies to administer the schemes.
+
+These include a Central Board to administer the provident fund
+schemes and national and State-level Social Security Boards to administer
+schemes for unorganized workers.
+
+This Code envisages to include a vast segment of workers with the
+ambit of social security schemes.
+
+With such a comprehensive and detailed decision taken, Sir, we could
+say that the country is moving towards 'One Code One Nation’ and it is
+important.
+
+It is important to eliminate dualities and ambiguities from existing
+labour laws so that the industry is in a better position to leverage the full
+
+potential of the market in the country without any fear.
+34
+
+The labour laws should foster an enabling environment so far as
+employment practices are concerned.
+
+Sooner we overcome ‘compliance mindset’, better is our chances of
+enhancing global competitiveness in manufacturing as well as service
+sector.
+
+But, very importantly, Sir, it is time for a reset under the new Covid
+era. It is the correct time that the Central Government has focused on
+coalescing all the existing labour laws into one unified piece of legislation
+with specific sections covering labour-management relations, wages, social
+security, safety at work place, welfare provisions, terms and conditions of
+employment, recognition of trade unions, provisions regarding collective
+bargaining and, above all, enforcement of international labour standards.
+Such a legislative marvel will indeed be a model for the State Governments.
+
+Sir, without an iota of doubt, one can say that these are the initiatives
+towards an Atmanirbhar Bharat in absolute terms. Moreover, such a
+legislation will be effective only if it is universally applicable covering all the
+workers in formal as well as informal sectors. And, for sure, the Government
+
+aims to seek the same as per the provisions of all these three Codes,
+35
+including the earlier Code on Wages which stands implemented as the hon.
+Minister has also referred in his speech.
+It is indeed a necessity to develop a consensus on labour issues rather
+than continuing with an ad hoc approach to amend a few provisions of
+labour laws just to please the industry.
+
+(Contd. by 2n/SKC)

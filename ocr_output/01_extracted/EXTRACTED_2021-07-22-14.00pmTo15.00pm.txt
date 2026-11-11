@@ -1,0 +1,155 @@
+--- Page 1 ---
+
+PK-SCH/C/2.00
+
+The House reassembled at two of the clock,
+MR. DEPUTY CHAIRMAN in the Chair
+
+MR. DEPUTY CHAIRMAN: Statement by the hon. Minister, Shri Ashwini
+Vaishnaw. .... Please, please. ..... Please
+read the Statement. ......
+
+STATEMENT RE. ALLEGED USE OF SPYWARE PEGASUS TO
+COMPROMISE PHONE DATA OF SOME PERSONS AS REPORTED IN
+MEDIA 0९१8 JULY, 202
+इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्री (श्री अश्वनी वैष्णव) : माननीय उपसभापति
+
+महोदय, मैं सदन में Spyware Pegasus के द्वारा......
+MR. DEPUTY CHAIRMAN: Mr. Minister, you lay it on the Table of the
+House.
+श्री अश्वनी वैष्णव: माननीय उपसभापति महोदय, इस स्टेटमेंट को सदन के पटल
+पर,...(व्यवधान]... Hon. Deputy Chairman, Sir, | rise to make a statement on
+reported use of spyware Pegasus to compromise phone data of some
+persons. ......
+
+A highly sensational story was published by a web portal on the 8""
+
+July, 202],. Many over the top allegations have been made around this story.
+2
+
+Hon. Deputy Chairman, Sir, the Press reports have appeared a day before
+the Monsoon Session of Parliament. This cannot be a coincidence.
+...... In the past, similar claims were made regarding the use
+of Pegasus on WhatsApp. Those reports had no factual basis and were
+categorically denied by all parties, including in the Supreme Court. The
+Press reports of 8" July, 2027, also appear to be an attempt to malign the
+Indian democracy and its well-established institutions. ..¢Interruptions)...We
+cannot fault those who haven't read the news story in detail. And, | request
+all hon. Members of the House to examine the issues on facts and logic.
+
+Sir, with your permission, | may be permitted to lay the rest of my
+statement on the Table.
+
+* "The basis of this report is that there is a consortium which has got
+access to a leaked database of 50,000 phone numbers. The allegation is
+that individuals linked to those phone numbers were being spied upon.
+However, the report says that: "The presence of a phone number in the
+data does not reveal whether a device was infected with Pegasus or subject
+to an attempted hack. Without subjecting a phone to this technical analysis,
+it is not possible to conclusively state whether it witnessed an attack attempt
+
+or was sucessfully compromised." Therefore, the report itself clarifies that
+3
+presence of a number does not amount to snooping. Hon. Deputy
+Chairman, Sir, let us examine what NSO, the company which owns the
+technology has said. It said:
+
+"NSO Group believes that claims that you have been provided with, are
+based on misleading interpretation of leaked data from basic information,
+
+*Laid on the Table.
+such as HLR Lookup services, which have no bearing on the list of the
+
+customers targets of Pegasus or any other NSO products.
+
+Such services are openly available to anyone, anywhere, and anytime, and
+are commonly used by governmental agencies as well as by private
+companies worldwide. It is also beyond dispute that the data has nothing to
+do with surveillance or with NSO, so there can be no factual basis to
+suggest that a use of the data somehow equates to surveillance.
+
+NSO has also said that the list of countries shown using Pegasus is incorrect
+and many countries mentioned are not even our clients. It also said that
+most of its clients are Western countries."
+
+It is evident that NSO has also clearly rubbished the claims in the
+report.
+
+Hon. Deputy Chairman, Sir, let us look at India’s established protocol
+
+when it comes to surveillance. | am sure my colleagues in the Opposition
+4
+who have been in the Government for years would be well aware of these
+protocols. Since they have governed the country, they would also be aware
+that any form of illegal surveillance is not possible with the checks and
+balances in our laws and our robust institutions.
+
+In India, there is a well-established procedure through which lawful
+interception of electronic communication is carried out for the purpose of
+national security, particularly, on the occurrence of any public emergency or
+in the interest of public safety, by agencies at the Centre and States. The
+requests for these lawful interceptions of electronic Communication are
+made as per relevant rules under the provisions of Section 5(2) of the Indian
+Telegraph Act, 7885, and Section 69 of the Information Technology Act,
+2000.
+
+Each case of interception or monitoring is approved by the competent
+authority. These powers are also available to the competent authority in the
+State Governments as per IT (Procedure and Safeguards for Interception,
+monitoring and Decryption of Information) Rules, 2009. There is an
+established oversight mechanism in the form of a review committee headed
+by the Union Cabinet Secretary. In case of State Governments, such cases
+
+are reviewed by a committee headed by the Chief Secretary concerned.
+5
+The law also provides an adjudication process for those adversely affected
+by any incident. The procedure, therefore, ensures that any interception or
+monitoring of any information is done as per due process of law. The
+
+framework and institutions have withstood the test of time.
+
+Hon. Deputy Chairman, Sir, in conclusion, | humbly submit that:
+
+The publisher of the report states that it cannot say if the
+numbers in the published list were under surveillance.
+
+The company whose technology was allegedly used has denied
+these claims outrightly.
+
+And the time tested processes in our country are well-
+established to ensure that unauthorised surveillance does not
+occur.
+
+Hon. Deputy Chairman, Sir, when we look at this issue through the
+
+prism of logic, it clearly emerges that there is no substance behind this
+
+sensationalism.
+
+Thank you, hon. Deputy Chairman, Sir."
+
+(Ends)
+(Interruptions )..
+6
+
+श्री उपसभापति : माननीय सदस्यगण, यह असंसदीय परम्परा कृपया हम लोग न
+करें।...... यह रिपोर्ट ले हो गई है, जिस रिपोर्ट पर आप सब सुनना चाहते
+थे।...... जो आपके लिए महत्त्वपूर्ण मुद्दा था, उस मुद्दे पर आप सवाल-जवाब
+करने का अवसर पा रहे हैं।...... पर आप उस पर बहस नहीं होने देना चाहते
+हैं।...... यह कौन सी लोकतांत्रिक प्रक्रिया है?......
+Reports of the Department-related Parliamentary Standing Committee on
+Labour. _ ..... Hon. Minister, Ashwini Vaishnawy/ has laid his
+Statement.  .... SY कोई सवाल-जवाब नहीं करना चाहते हैं?
+...... प्लीज़......
+Reports of the Department-related Parliamentary Standing Committee on
+Labour, Shri Vivek Thakur. ...<Interruptions).. Reports of the Committee on
+Welfare of Other Backward Classes, Shri Narayana Koragappa.
+....
+
+The House stands adjourned to meet at 00 hours on Friday, the 237
+
+July, 202.
+
+The House then adjourned at two minutes past
+two of the clock til eleven of the clock on
+Friday, the 23" July, 2027.

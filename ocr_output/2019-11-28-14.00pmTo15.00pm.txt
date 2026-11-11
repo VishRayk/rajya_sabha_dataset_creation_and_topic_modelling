@@ -1,0 +1,1158 @@
+
+
+--- Page 1 ---
+
+Uncorrected/ Not for Publication-28..209
+
+HK-PRB/2B/2.00
+
+The House reassembled after lunch at two of the clock,
+MR. DEPUTY CHAIRMAN in the Chair
+
+MR. DEPUTY CHAIRMAN: Shrimati Nirmala Sitharaman to lay
+Supplementary Demands for Grants, 2079-20.
+SUPPLEMENTARY DEMANDS FOR GRANTS, 209-20
+
+THE MINISTER OF FINANCE (SHRIMATI NIRMALA SITHARAMAN): Sir, |
+lay on the Table, a statement (in English and Hindi) showing the
+Supplementary Demands for Grants, 209-20 (November, 209).
+
+(Ends)
+
+श्री उपसभापति : माननीय सदस्यगण, Calling Attention शुरू करने से पहल मैं
+प्रोसीज़र के बारे में पुनः बताना AEM, क्योंकि पिछली बार Calling Attention शुरू
+होने के बाद अनेक माननीय सदस्यगण चेयर के पास आए और उन्होंने प्रोसीज़र पता
+करना शुरू fal जो माननीय सदस्य Calling Attention raise करते हैं, उन्हें पहले
+सिर्फ List of Business में दिए गए text को पढ़ना है। उसके बाद माननीय मंत्री जी का
+स्टेटमेंट होता है, जो आपके बीच वितरित होता है। फिर इसे raise करने वाले पहले
+सदस्य जो होंगे, वे बोलेंगे। उसके बाद जिन्होंने अपना नाम दे रखा है, वे बोलेंगे, लेकिन
+इसमें बोलने का अर्थ है कि आपको इसमें सिर्फ clarification HFT है। आप सिर्फ
+clarification ही माननीय मंत्री जी से पूछ सकते हैं और इस सबके बाद माननीय मंत्री
+जी का जवाब होता है। यह पूरी चर्चा एक घंटे F conclude होती है।
+
+--- Page 2 ---
+
+Uncorrected/ Not for Publication-28..209
+
+श्री भूपेन्द्र यादव: सर, clarification के लिए तीन मिनट का समय होगा न?
+श्री उपसभापति : हां, clarification के लिए तीन मिनट का समय और शुरू करने के
+लिए आरंभ में पांच मिनट का समय होगा।
+
+CALLING ATTENTION TO REPORTED USE OF SPYWARE PEGASUS TO
+COMPROMISE PHONE DATA OF SOME PERSONS THROUGH
+WHATSAPP
+SHRI DIGVIJAYA SINGH (MADHYA PRADESH): Sir, | call the attention of
+
+the hon. Minister of Electronics and Information Technology to the reported
+use of spyware Pegasus to compromise phone data of some persons
+
+through WhatsApp.
+
+THE MINISTER OF ELECTRONICS AND INFORMATION TECHNOLOGY
+(SHRI RAVI SHANKAR PRASAD): Mr. Deputy Chairman, Sir, | rise to
+make a statement on reported use of spyware Pegasus to
+compromise phone data of some persons through Whatsapp.
+Hon. Member of Parliament, Shri Digvijaya Singh, has given
+notice regarding Calling Attention Motion that seeks to draw
+
+attention to this subject.
+
+On 37* October, 209, there was news in Indian media
+reporting breach of data of few Indians via WhatsApp through a
+
+spyware named Pegasus developed and marketed by an Israel
+
+--- Page 3 ---
+
+Uncorrected/ Not for Publication-28..209
+
+based company, namely, NSO. The news also reported about a
+lawsuit filed by WhatsApp on 3* October, 2079 in a Court at
+California, USA alleging that the Israeli NSO Group had targeted
+some ,400 WhatsApp users globally with this soyware and had
+violated US and California laws as well as WhatsApp's terms-of-
+service. The news report conveyed that more than 00 persons in
+India might have been affected by this Spyware. It has also been
+alleged by WhatsApp in their submission filed before the Court
+that the NSO group has sold Pegasus spyware to Government
+
+and private agencies.
+
+In this matter, the Ministry of Electronics and Information
+Technology took cognizance of the news reports and sought a
+report from the WhatsApp through an email sent to them on °
+November and seeking WhatsApp response by 4th November.
+WhatsApp sent a mail on 2 November, 2079 communicating the
+aspects relating to exploitation of a vulnerability in their platform by
+a spyware called Pegasus, developed by Israeli agency named
+
+NSO. As per WhatsApp, they had communicated this vulnerability
+
+to CERT-In on 20" May, 209 after it was detected and fixed in
+
+--- Page 4 ---
+
+Uncorrected/ Not for Publication-28..209
+
+mid May 2079.
+
+According to WhatsApp, during April-May 2079, NSO used
+WhatsApp servers, located in the United States and elsewhere, to
+send malware to approximately  ,400 mobile phone users
+globally. It has been alleged that spyware was designed to
+intercept and extract information and communications from mobile
+phones and devices. As per WhatsApp, Pegasus was designed to
+be installed remotely on mobile devices using the Android, iOS,
+
+and BlackBerry Operating Systems.
+
+(Contd. by DPS/2C°)
+
+DPS-GS/2C/2.05
+
+SHRI RAVI SHANKAR PRASAD (CONTD.): The NSO/Pegasus
+exploited vulnerabilities in operating systems and applications and
+used other malware delivery methods, like spear phishing
+messages containing links to malicious code. According to media
+reports Pegasus could be surreptitiously installed on a victim's
+
+phone without the victim taking any action.
+
+--- Page 5 ---
+
+Uncorrected/ Not for Publication-28..209
+
+Now, about the response by Ministry of Electronics and IT and
+CERT-In. CERT-In published a vulnerability note CCIVN-209-
+0080) on May 7, 209 regarding buffer overflow vulnerability in
+WhatsApp based on its’ vulnerability tracking process. A
+vulnerability note was published on the Common Vulnerabilities
+and Exposures (CVE) Database in USA on May १4, 209 based on
+
+WhatsApp reporting to CVE.
+
+On May 20, 20i9, WhatsApp reported an incident to CERT-
+In, wherein it mentioned that WhatsApp identified and promptly
+fixed a vulnerability that could enable an attacker to insert and
+execute code on mobile devices and that the vulnerability can no
+longer be exploited to carry out attack. As CERT-In had already
+issued the vulnerability note, no further action was deemed
+
+warranted.
+
+During high level engagements like meetings of CEO, Mr.
+Will Cathcart and VP Policy Mr. Nick Clegg of WhatsApp that took
+place with the Ministry on 26™ July, 2079 and 0 September,
+2079, no mention was made by the high level WhatsApp team
+
+regarding this vulnerability.
+
+--- Page 6 ---
+
+Uncorrected/ Not for Publication-28..209
+
+On September 5, 20i9, WhatsApp wrote to CERT-In
+providing update to the security incident reported in May 2079 and
+stated that while the full extent of this attack may never be
+known, WhatsApp continues to review the available information.
+It also mentioned that based on WhatsApp log data available,
+WhatsApp believed that the attackers may have attempted to
+reach the devices of approximately one hundred and twenty one
+
+users in India.
+
+Based on news and information in media about this breach,
+CERT-In sought submission of information from WhatsApp on
+November 9, 20I9, including a need to conduct an audit and
+inspection of WhatsApp's security systems and processes. The
+response from WhatsApp was received on November 8, 2079
+and further clarifications and technical details have been sought
+on 26" November, 20I9. CERT-In has also sent a notice to NSO
+Group on 26" November, 2079 seeking details about the malware
+
+and its impact on Indian users.
+
+As per media reports dated 20" November, 20I9, WhatsApp
+
+has regretted that they did not meet the Government's
+
+--- Page 7 ---
+
+Uncorrected/ Not for Publication-28..209
+
+expectations on pro active engagement in this sensitive issue
+
+related to user privacy and security.
+
+The Government is committed to ensure safety and security
+of messaging on platforms like WhatsApp and others. There are
+adequate provisions in the Information Technology Act and
+relevant rules and regulations, which give power and authority to
+do so. Work is also in progress to strengthen the Information
+
+Technology (Intermediaries Guidelines) Rules 2074.
+
+The Government is very clear that India's digital ecosystem
+and digital economy is growing and has great promise. The
+Government's efforts shall always be to make India's digital
+economy worth $ 4 trillion in coming few years. Digital players,
+both Indian and foreign, are welcome to contribute in the growing
+digital market but they need to acknowledge and understand that
+safety and security of Indians is indeed of prime importance. They
+must erect appropriate security walls to ensure this. Failing which
+
+appropriate action as permissible in law will be taken.
+
+(Ends)
+
+--- Page 8 ---
+
+Uncorrected/ Not for Publication-28..209
+
+श्री विग्विजय सिंह (मध्य प्रदेश) : धन्यवाद सर, मैं केवल प्रश्न पूछूंगा। मेरा प्रश्न है कि
+व्हाट्सएप हैकिंग के पूरे मामले में तीन ही सम्भावनाएं बनती हैं | सरकार ने कानूनी तौर
+पर जासूसी कराई या सरकार की जानकारी के बगैर गैर कानूनी तौर पर जासूसी हुई
+या सरकार ने खुद गैर-कानूनी जासूसी कराई। सरकार ने अब तक तो यह नहीं माना है
+कि कानूनी तौर पर जासूसी हुई है।
+
+सर, मेरा पहला सवाल है कि क्या सरकार या उसकी fret एजेन्सियों ने खुद
+IR कानूनी तौर पर Pegasus spyware खरीदा और इस्तेमाल किया? यदि हां, तो
+यह स्पष्ट तौर पर सुप्रीम कोर्ट के उस फैसले का उल्लंघन है, जिसमें प्राइवेसी को
+फंडामेंटल राइट माना गया है। देश के नागरिकों के फंडामेंटल राइट्स के वॉयलेशन के
+लिए क्या कोई internal enquiry का आदेश सरकार ने दिया है? अगर नहीं, तो
+सरकार ने किस आधार पर यह निष्कर्ष निकाल लिया कि उसकी कोई एजेंसी इसमें
+शामिल नहीं थी?
+
+साथ ही, अगर सरकार शामिल नहीं थी और सारी जासूसी विदेशी इज़राइली
+कम्पनी NSO ने की, तो फिर यह सीधा-सीधा नेशनल सिक्योरिटी का मामला है। यह
+सरकार नेशनल सिक्योरिटी पर बढ़-चढ़कर दावे करती है, तो मंत्री जी कृपया सदन
+को बताएं कि राष्ट्रीय सुरक्षा में इस हमले को आज तक सीरियसली क्यों नहीं लिया
+गया? उपसभापति जी, यह मामला इसलिए जरूरी है कि अब cyber warfare का
+
+जमाना है।
+
+--- Page 9 ---
+
+Uncorrected/ Not for Publication-28..209
+
+(RPM/2D पर जारी)
+
+RPM-KSK/2D/2.0
+श्री दिग्विजय सिंह GPAMTA): महोदय, किसी देश के हितों को और उसकी सुरक्षा को
+
+cyber war के जरिए जितना नुकसान पहुंचाया जा सकता है, उतना बड़ा नुकसान
+
+पारम्परिक युद्ध से भी संभव नहीं है और अगर सरकार को लगता है कि यह दूर की बात
+है, तो कृपया सरकार सदन को बताए कि पिछले महीने Kudankulam Nuclear
+Power Plant पर साइबर अटैक हुआ था, उसमें कौन शामिल था और देश की nuclear
+security को इससे कितना खतरा हो गया था?
+
+उपसभापति महोदय, मीडिया में खबरें आने के बाद सरकार ने क्या कार्रवाई की
+और हमने खबर देखी थी कि सरकार ने WhatApp से सवाल पूछे हैं कि क्या हुआ,
+लेकिन WhatsApp ने तो जासूसी नहीं की, उसका तो इस्तेमाल हुआ है। जासूसी तो
+Israel की कंपनी NSO ने Pegasus spyware के मार्फत की है। सरकार ने जो किया है,
+वह कुछ ऐसा है कि कोई चोरी हुई, चोर ने किसी की गाड़ी इस्तेमाल की, चोर का पता
+भी है, लेकिन पुलिस सारी पूछताछ गाड़ी के मालिक से कर रही है, लेकिन चोर,
+जिसका नाम व पता मालूम है, उससे पूछने की हिम्मत नहीं है। इसलिए मेरा सवाल है
+कि क्या सरकार ने NSO के खिलाफ किसी enquiry का आदेश दिया है? यदि दिया है,
+
+तो उसमें क्या हुआ?
+
+--- Page 10 ---
+
+Uncorrected/ Not for Publication-28..209
+
+महोदय, मेरा तीसरा सवाल है कि WhatsApp 4 Toronto University की जिस
+Citizen Lab से जांच कराई थी, क्या सरकार ने उससे जानकारी ली है और उसकी
+enquiry में क्या मिला था? अगर नहीं, तो सरकार ने अब तक क्यों नहीं पूछा है?
+
+मेरा चौथा सवाल है कि माननीय मंत्री जी सदन को बताएं कि WhatsApp की
+मार्फत किस-किस व्यक्ति का फोन हैक हुआ था? कौन-कौन से पत्रकार, social
+activist, सांसद, पूर्व मंत्री, जज और सरकारी अफसर थे, जिनके फोन हैक हुए? क्या
+WhatsApp 4 affected लोगों की कोई लिस्ट सरकार को सौंपी है? अगर हां, तो इसे
+सदन को बताएं और अगर नहीं दी है, तो सरकार बताए कि इस मामले में वह क्या
+कदम उठा रही है।
+
+महोदय, WhatsApp और दूसरी messaging कंपनियों के साथ क्या सरकार
+की formal data sharing की व्यवस्था है? मेरा पांचवा प्रश्न है कि NSO कंपनी ने
+बयान दिया था कि वह सिर्फ सरकारी एजेंसीज को ये spyware बेचती है। माननीय
+मंत्री जी सदन को बताएं कि सरकार की किस एजेंसी ने इसे खरीदा है और इस पर
+कितनी राशि खर्च हुई है और वह किस हैड से खर्च की गई है।
+
+महोदय, पिछले तीन साल में NSO कंपनी के representative Pegasus
+spyware बेचने के लिए किस-किस राज्य सरकार के मुख्य मंत्री, मंत्री, senior police
+अधिकारियों से मिले थे और इसमें कितनी बीजेपी wes स्टेट्स हैं? विशेष रूप से
+
+छत्तीसगढ़ और महाराष्ट्र की सरकारों से NSO कंपनी के अधिकारियों की कब-कब
+
+--- Page 11 ---
+
+Uncorrected/ Not for Publication-28..209
+
+मीटिंग हुई और उनमें कया प्रस्ताव हुए और बाद में क्या फैसले हुए? गैर-कानूनी हैकिंग
+में इन सरकारों का क्या रोल था?
+
+महोदय, मेरा अगला सवाल है कि भीमा GRA केस में प्रफुल्ल पटेल जी से
+जुड़े केस में किन-किन लोगों के फोन हैक किए गए हैं? क्या उन लोगों से मिली
+जानकारी को पुलिस ने सील कवर में या वैसे ही सबूत के तौर पर कोर्ट में पेश किया है,
+यदि हां, तो वे सबूत क्या हैं? यह इसलिए जरूरी है कि हमारी जानकारी के अनुसार
+Pegasus spyware न सिर्फ फोन हैक करता है, बल्कि उसमें कोई भी documents,
+message, video या audio file को plant भी कर सकता Sl क्या सरकार यह दावा
+करती है कि इन केसेस में शामिल लोगों के फोन में Pegasus spyware की मार्फत
+कोई फर्जी material plant करके उसे कोर्ट में सबूत के तौर पर पेश नहीं किया गया है?
+
+उपसभापति जी, यह जानकारी इसलिए भी जरूरी है, क्योंकि भीमा कोरेगांव
+मामले में एक फर्जी चिट्ठी में मेरा नाम भी डाला गया था। वह तो सौभाग्य से जिस
+मोबाइल नंबर का जिक्र इस चिट्ठी में था, वह मैं सालों पहले छोड़ चुका था और मैं
+WhatsApp का इस्तेमाल भी नहीं करता हूं, इसलिए Yess पूरा नहीं हो पाया, लेकिन
+और लोग शायद इतने lucky नहीं होंगे।
+
+महोदय, सबसे ज्यादा जरूरी दो सवाल हैं- सरकार अभी तक दावा करती है कि
+उसे कुछ नहीं मालूम है, लेकिन आज ही की मीडिया की रिपोर्ट के अनुसार केवल
+WhatsApp ही नहीं, बल्कि गूगल का इस्तेमाल भी surveillance के लिए हुआ Sl गूगल
+
+ने साफ-साफ कहा हे कि करीब 500 भारतीय users को Government-backed
+
+--- Page 12 ---
+
+Uncorrected/ Not for Publication-28..209
+
+attackers ने target किया है और उनके एकाउंट हैक किए él यह खुलासा गूगल की
+अधिकृत एजेंसी Threat Analysis Group (TAG) ने किया है। अब इस पर सरकार को
+सफाई देनी चाहिए।
+
+महोदय, मेरा आखिरी सवाल और मेरा आरोप है कि सरकार को पूरे मामले का
+पता था, उसके टॉप HSA को सब जानकारी थी। बाकायदा प्लान करके Pegasus
+खरीदा गया और गैर कानूनी तौर पर उसका इस्तेमाल हुआ। खुद माननीय गृह मंत्री ने
+Facebook कंपनी, जो कि WhatsApp की owner है, उसके भारत में सर्वोच्च
+अधिकारियों के साथ कई महीने पहले मीटिंग की थी और Pegasus spyware के बारे
+में पूरी चर्चा की थी। मेरी सरकार से मांग है कि उन मीटिंग्स के मिनट्स सरकार सदन
+से साझा करे। मेरी मांग है कि सरकार मिनट्स और Facebook कंपनी द्वारा बनाए
+Race, दोनों को सदन के सामने रखे, ताकि सरकार अपने मिनट्स को एडिट कर
+सदन को गुमराह न कर सके।
+
+महोदय, अगर माननीय मंत्री जी राष्ट्रीय सुरक्षा के कवच के पीछे छुप कर सदन
+से जानकारी छुपाना चाहते हैं, तो मेरी सभी पार्टियों से अपील है कि इस संवेदनशील
+मामले पर UPC का गठन किया जाए और वह इसकी जांच करे, क्योंकि यह मामला
+हमारे Fundamental Rights और National Security का मामला है, धन्यवाद।
+
+(समाप्त)
+
+MR. DEPUTY CHAIRMAN: Now, Shri M. Shanmugam.
+
+--- Page 13 ---
+
+Uncorrected/ Not for Publication-28..209
+
+SHRI M. SHANMUGAM (TAMIL NADU): — Sir, it is learnt that the
+Government of India has bought the Israeli soyware called Pegasus.
+
+THE MINISTER OF ELECTRONICS AND INFORMATION TECHNOLOGY
+(SHRI RAVI SHANKAR PRASAD): Sir, Shri Digvijaya Singh has asked
+many questions. | have taken note of some of them. He has spoken very
+fast. माननीय सदस्य ने She 0-5 सवाल पूछ लिए हैं, इसलिए मेरा निवेदन है
+---(प्यवधान)...
+
+SHRI DIGVIJAYA SINGH: | will give a copy to the Minister. | can lay it on
+the Table of the House with the permission of the Chair.
+
+श्री रवि शंकर प्रसाद सिंह: माननीय दिग्विजय सिंह जी, आपका भाषण रिकॉर्ड हो
+चुका है।
+
+(Followed by 2E — DPK)
+
+DPK-LP/2.5/2E
+
+SHRI M. SHANMUGAM: Sir, Pegasus was supposed to snoop on Indian
+journalists, activists, lawyers and political leaders. This disclosure made in
+law suit filed in US Federal Court, San Francisco in which WhatsApp came
+
+on record saying that Israeli soyware was being used for surveillance in India
+
+--- Page 14 ---
+
+Uncorrected/ Not for Publication-28..209
+
+for the past two weeks. Is it a fact? If so, it is alarming and threat on privacy
+of our country.
+(Ends)
+SHRI MD. NADIMUL HAQUE (WEST BENGAL): Thank you, Sir;
+"कोई आसेब है, साया है या जादूगर है,
+जाने क्या बात है कि हर शख्स के दिल में डर है।"
+
+cot Boyle 9 2 tls बेर पका (55 gS"
+"ap Se ds 25 Gast 9S CUS Se
+
+Sir, | would like to draw the attention of the hon. Minister to the
+following issues. Sir, it has been claimed that WhatsApp informed officials at
+the Indian Computer Emergency Response team back in May about the
+vulnerabilities in its software. However, recent reports have revealed that the
+team at CERT-In apparently published a vulnerability note on May 77, 2079,
+i.e., three days before WhatsApp approached them. The severity rating of
+the breach was ‘high’ according to the note, which has since been taken
+down. So, my question is this. Why did the Government fail to act on this
+urgent note by the team at CERT-In at that time? Also, why has this note
+since been taken down? Sir, for the record of the House, will the Minister
+state the exact date on which the Government was made aware about the
+
+vulnerability of WhatsApp that could be exploited through the use of
+
+--- Page 15 ---
+
+Uncorrected/ Not for Publication-28..209
+
+Pegasus or any other software? Sir, my next question is this. Has the
+Government launched an investigation to find out who could have bought a
+spyware meant only for Governmental agencies to spy on Indian citizens?
+Sir, in reply to a question in Lok Sabha, the Minister said that any
+interception or monitoring or decryption can be done only by authorized
+agencies as per due process of law. So, my last question is: Did the
+Government in any way permit the interception, monitoring or decryption of
+
+data through the use of Pegasus spyware? सर, एक शेर है ts wh SU ou
+
+"कैसा अजीब शोर है बस्ती में आजकल,
+
+हर घर से आ रही है सदा जागते Vel"
+
+«JS a! Us isi) ८02 oe one Las"
+
+"g2) Ble las 2 oy! oS 22
+Thank you very much, Sir.
+
+(Ends )
+SHRI K.K. RAGESH (KERALA): Hon. Deputy Chairman, Sir. The Israeli
+spyware, Pegasus, developed by NSO, was used to snoop. This is a serious
+issue. It was used to snoop political and social activists and also the leaders
+of various political parties and even journalists were snooped by using this
+particular soyware. Facebook has already confirmed that they had informed
+the question of security and the issue of snooping to the Government twice,
+
+in May and in September also. So, | want to know from the hon. Minister as
+
+--- Page 16 ---
+
+Uncorrected/ Not for Publication-28..209
+
+to why you hide the information that you got from Facebook. What steps
+have you taken immediately after getting the information? And why you did
+not caution the WhatsApp users about this security threat and the issue of
+snooping? Sir, the Minister was saying that the reply of the Facebook was
+vague. It was reported in media. | am requesting the Minister to table the
+reply of Facebook. If you do not have anything to hide, why can’t you table
+the reply of Facebook? | am requesting the Government to table the reply of
+Facebook. And, Sir, the owner of the Pegasus software, NSO, had said that
+
+they were selling the soyware only to Government or Government agencies.
+
+(CONTD. BY GSP/2F)
+
+GSP-AKG/2F/2.20
+
+SHRI K.K. RAGESH (CONTD.): Then, how did it come to India? Which
+Government agency brought Pegasus software to India? Was it brought by
+the Government directly or through any other agency? Sir, it is a very
+serious issue that those people who were targeted were journalists, social
+activists, political leaders, former Ministers or former Judges, who were, in
+
+fact, fighting against the Government. They were raising their voice against
+
+--- Page 17 ---
+
+Uncorrected/ Not for Publication-28..209
+
+the Government. Why a particular section was targeted, Sir? Why were the
+people, who were fighting against the Government, targeted? How can one
+believe that the Government has no role in bringing the software for
+snooping on the political leaders in our country? How can we believe this
+when all the circumstances are indicating so? | think, we are still living in a
+democratic society and not a State where surveillance... (Time-bell)... Sir,
+one minute.
+
+Right to Privacy is a Fundamental Right under Article 2] of our
+Constitution. In 20I7, the Supreme Court held that the Right to Privacy is a
+fundamental right. Where is the data protection law? For the last one year,
+the data protection law draft is lying with the Government. Why is the
+Government not bringing forward the data protection law? | am requesting
+the Government to immediately bring forward the data protection law with
+comprehensive provisions to ensure that Right to Privacy is treated as a
+Fundamental Right. Thank you.
+
+(Ends)
+प्रो. मनोज कुमार झा (बिहार) : ऑनरेबल डिप्टी चेयरमैन सर, मैंने बड़े गौर से Gat कि
+सौ लोगों में मेरा नाम है कि नहीं, मैं हूं नहीं, इसलिए बिनाका गीतमाला में मैं अभी उन
+तथाकथित राष्ट्रविरोधी तत्वों में नहीं आया हूं, तो थोड़ा एहसास-ए-कमतरी भी है।
+
+--- Page 18 ---
+
+Uncorrected/ Not for Publication-28..209
+
+Sir, when many of my colleagues, even from the BJP, the Treasury
+Benches, speak to me, they do not speak to me on any other forum; they
+speak to me on Telegram, Signal or WhatsApp. This tells you the story as to
+where we are heading. This is number one. The second important point is
+that there is a new love for Israeli mode of surveillance and Israeli mode of
+governance. | have no objection. You have chosen it. But, you know, if it is
+normalized in our context, in our public life, there is no permanent fix
+position there. You would be here and then you would be bringing the
+Calling Attention Motion that we are under surveillance and so on and so is
+under surveillance. At that time also, we will stand with you, and, today, we
+want you to stand with us.
+
+Thirdly, Sir, | was reading the statement of the |.T. Minister as well as
+his responses given earlier. There is a bit of contradiction. Why do | say so?
+Sir, there is no convincing answer in spite of the fact that, we are told,
+WhatsApp informed you twice. Correct me, if | am wrong, while you
+answer, Sir.
+
+Sir, the next point which | wish to raise is, how elastic is the idea of
+threat to national security? Sir, is it like a chewing gum that you can take it
+
+from that corner to this corner? Anybody, even people fighting against
+
+--- Page 19 ---
+
+Uncorrected/ Not for Publication-28..209
+
+hunger deaths, are brought under this. Bhima Koregaon is live example.
+So, what are we talking about when we talk about national security? Sir, the
+worrisome issue about Pegasus software is that it not only goes for
+interception and decryption, it also goes for creation and planting. What are
+you planning to have as a safeguard? If my device is hacked -- so far,
+thankfully, it has not been because | have not joined that list of Binaka
+Geetmala -- it exposes all of us. All of us are vulnerable. My colleague, Mr.
+Ragesh, was speaking about data protection.
+
+Finally, Sir, if the surveillance or web camera becomes the reality of
+the day, | tell you we all shall be impacted. Nobody shall be free. Freedom
+has to be protected; privacy has to be protected. If! am caught by what |
+hold as a view -- which may not be in sync with your view -- it is not anti-
+national. But what has suddenly emerged, Sir? Forgive me, | am saying
+this, | and you are political adversaries, but, as | have said it n'th times in this
+Parliament, we are not political enemies. (Time-bell)
+
+Lastly, सर, यह software बहुत बुरी चीज है। इस तरह के और भी software हैं।
+कुछ भी नहीं बचेगा, हम आजादी से बात नहीं कर पाएँगे। मुल्क को महफूज़ रखने के
+और भी तरीके हैं। Snooping, मैं समझ रहा हूँ कि जिस भी राजनीतिक दल या
+
+--- Page 20 ---
+
+Uncorrected/ Not for Publication-28.4.209
+व्यवस्था के चरित्र में आ जाए, उसमें उनके अपने लोग भी सुरक्षित नहीं होते हैं। जय
+हिन्द!
+(समाप्त)
+(2जी/पीएसवी पर आगे)
+
+PSV-YSR/2.25/2G
+
+श्री वीर सिंह (उत्तर प्रदेश): माननीय उपसभापति महोदय, WhatsApp भारत सहित
+विश्व के 80 देशों और लगभग .5 बिलियन लोगों द्वारा इस्तेमाल किया जाने वाला ऐप
+el इसकी पुष्टि WhatsApp ने की है। इसके सॉफ्टवेयर का इस्तेमाल फोन पर
+स्पायवेयर स्थापित करने के लिए किया गया था, जिससे देश में कथित तौर पर कुछ
+लोगों के फोन हैक हुए थे।
+
+महोदय, WhatsApp खुद को सुरक्षित संचार ऐप के रूप में बढ़ावा देता है,
+क्योंकि संदेश encrypted end-to-end होते हैं। Ve केवल Wo या प्राप्तकर्ता के
+डिवाइस पर एक सुपाठ्य रूप में प्रदर्शित किया जाना चाहिए, लेकिन महत्त्वपूर्ण बात
+यह है कि यह उल्लंघन दिखाता है कि ऑपरेटिंग सिस्टम कितने कमज़ोर हैं।
+
+मैं माननीय मंत्री जी से जानना चाहता हूँ कि ऐप में ऐसे हमलों के खिलाफ सुरक्षा
+प्रदान करने के लिए सरकार क्या कार्रवाई कर रही है, जिससे हमारा फोन स्पायवेयर
+के खिलाफ बेहतर संरक्षित हो सके और हैकिंग में शामिल लोगों के खिलाफ भी क्या
+किसी प्रकार की कोई कार्रवाई हो रही है? क्‍या सरकार लोगों का डेटा संरक्षित करने
+
+हेतु भी कोई कानून लाने का प्रस्ताव कर रही है? धन्यवाद।
+
+--- Page 21 ---
+
+Uncorrected/ Not for Publication-28..209
+
+(समाप्त)
+MR. DEPUTY CHAIRMAN: Shri V. Vijayasai Reddy. He is not there.
+Shrimati Kahkashan Perween.
+श्रीमती कहकशां परवीन (बिहार): उपसभापति महोदय, मैं माननीय मंत्री जी से दो
+सवाल करना चाहती हूँ।
+पहला सवाल यह है कि सोशल मीडिया को नियंत्रित करने के लिए जो कानून
+बने हुए हैं, क्या माननीय मंत्री जी को लगता है कि ये कानून पर्याप्त हैं? दूसरा, अलग-
+अलग देशों में प्राइवेसी को संरक्षित रखने के लिए विधि का निर्माण किया गया है। जैसे,
+यूरोपियन यूनियन ने GDPR बनाया है, लेकिन भारत में अभी भी एक व्यापक विधि का
+निर्माण बाकी है। आखिर उसे कब तक पूरा कर लिया जायेगा?
+(समाप्त)
+BY जि Ge ple Ge te gee जाए Lee GID (जनों Gagug छनटड-द /व yin
+-U# Gile LS Js
+
+com tg “9 एड ga Dl US 5 8 ld SS Le Ub gs AS रत I जन 3५
+
+Usa gua SAI Sil 6 | yas gd Son भी cy il ral aS a us 9S io UG _jie ale us
+
+Ons सन = LS US Gla i IS aay Dal US gS) GES S Qo gil
+
+Oke BIS dos Suly SU! Ge Gell ue Gole OSG) पर ba Lee 23 Ob 5
+WS ils WS tg पाई न 2-2२ ७2
+
+(25 aid)
+
+श्री भूपेन्द्र यादव (राजस्थान): माननीय उपसभापति महोदय, सबसे पहले तो मैं
+
+माननीय मंत्री जी को बधाई देना Trea fe उन्होंने अपने वक्तव्य के अन्त में सरकार
+
+--- Page 22 ---
+
+Uncorrected/ Not for Publication-28..209
+
+का जो संकल्प व्यक्त किया है कि "उचित सुरक्षा उपाय करने चाहिए और इसमें विफल
+होने पर कानून में अनुज्ञेय उचित कार्रवाई की जाएगी", यह एक तरीके से इस सरकार
+का लोगों के प्राइवेसी के अधिकार में हस्तक्षेप न करने का संकल्प है। लेकिन आपके
+माध्यम से मैं मंत्री जी से कहना चाहूंगा कि उन्होंने अपने वक्तव्य में जो कहा है कि
+"Information Technology Rules, 207। को मजबूत करने का कार्य प्रगति पर है",
+उसके बारे में वे सदन को जानकारी दें।
+
+दूसरा विषय उन्होंने कहा है कि "WhatsApp के अनुसार, पेगासस को एंड्रॉइड,
+आईओएस और ब्लैकबेरी ऑपरेटिंग सिस्टम का उपयोग करके मोबाइल उपकरणों पर
+दूरस्थ रूप से स्थापित करने के लिए डिजाइन किया गया है।" तो एक किस्म का
+टेक्नोलॉजी की दृष्टि से उपयोग करते हुए हमारे बाकी संसाधनों में या बाकी जानकारी
+में यह विषय आ सकता el इसके सम्बन्ध में भी सरकार ने जो संकल्प व्यक्त किया है,
+उसको मंत्री जी यदि और विस्तार से बतायें तो अच्छा रहेगा।
+
+तीसरा विषय मैं यह कहना चाहूंगा कि पिछली सरकारों के समय में भी, हम
+अगर पिछले 0-75 सालों के घटनाक्रमों को देखें, तो मुझे ध्यान में है कि अप्रैल, 200 में
+Outlook में एक बड़ा आर्टिकल आया था और संसद में भी हंगामा हुआ था। उस समय
+सरकार के द्वारा काफी सारी spying या जासूसी की गयी थी। पूर्व में चंद्रशेखर जी की
+सरकार के समय भी हमें ध्यान में है कि एक बड़ा उदाहरण था। पूर्व सरकार में एक
+
+वित्त मंत्री ने अपनी ही सरकार के मंत्री पर bugging करने का आरोप लगाया था। इस
+
+--- Page 23 ---
+
+Uncorrected/ Not for रिपणां0०क0ा-28.7.209
+
+प्रकार के जो उदाहरण Ue हैं, इनको देखते BY, इन अनुभवों के आधार पर सरकार
+भविष्य में कया कार्रवाई कर सकती है, इस पर भी मंत्री जी संज्ञान देंगे, तो अच्छा रहेगा।
+
+एक चौथा विषय है, जो कम्युनिस्ट पार्टी के हमारे एक सदस्य ने उठाया था, मैं
+आपके माध्यम से कहना चाहता हूँ कि 2। नाम एक पर्टिकुलर विचाराधारा के तहत एक
+पर्टिकुलर विचारधारा के जर्नलिस्ट ने ही क्‍यों ओपन किये? इसलिए यह कोई
+विचारधारा की लड़ाई नहीं है, व्यक्तियों के अधिकारों से लड़ने के लिए, स्वतंत्रता से
+लड़ने के लिए, उनके विचारों को बढ़ाने के लिए है। लेकिन माननीय मंत्री जी इस बारे में
+स्पष्ट करें कि क्या एक सिलसिलेवार तरीके से विषय को उठाया गया है या यह वास्तव
+में प्राइवेसी का विषय था? इसके बारे में भी अगर वे जानकारी देंगे, तो ज्यादा अच्छा
+विषय रहेगा।
+
+माननीय दिग्विजय सिंह जी ने एक विषय उठाया, मैं भी उसका समर्थन करता
+
+(2एच/वीएनके पर जारी)
+
+-YSR/BHS-VNK/2H/2.30
+
+श्री भूपेन्द्र यादव (क्रमागत) : दिग्विजय सिंह जी ने छत्तीसगढ़ सरकार का जो विषय
+उठाया कि 5 नवम्बर, 209 को सर्वाच्च न्यायालय में जस्टिस अरुण मिश्रा की बेंच के
+द्वारा इस पर observation किया गया। 5 नवम्बर, 20I9 को छत्तीसगढ़ की जो वर्तमान
+सरकार है, इसके संबंध में सुप्रीम कोर्ट ने एक observation किया था कि पुलिस
+अधिकारियों के फोन टैप किए जा रहे हैं, - ऐसा कोई भी राज्य सरकार करे, वह किसी
+
+--- Page 24 ---
+
+Uncorrected/ Not for Publication-28..209
+
+भी पार्टी की सरकार हो...(समय की घंटी)...। अभी छत्तीसगढ़ की वर्तमान सरकार के
+बारे में जो विषय उठाया गया है, अगर इसके बारे में भी माननीय मंत्री जी बताएंगे, तो
+अच्छा रहेगा।
+(समाप्त)
+SHRI ४. VIJAYASAI REDDY (ANDHRA PRADESH): Sir, the Supreme
+Court, in 207, has declared privacy as a Fundamental Right and intrinsic to
+Article 27. In this background, | have to raise four points for clarifications.
+Sir, hacking of Whatsapp data by Israeli Pegasus has really shaken the
+country. It became more serious when it was proven that the phones of
+more than two dozen journalists, activists, lawyers and politicians were
+targeted. | understand that the Government is committed to protect the
+privacy of Indians and is bringing forth the Data Protection Bill but the Data
+Protection Authority of India, as per the Bill, is not made independent. It is
+because the Bill says that the Authority would work subject to the
+provisions. Therefore, how can the Fundamental Rights of the citizens have
+such a less protection? The third point, which | would like to bring to your
+kind notice, is on the data localization. Personal data can be better
+
+protected if it is stored within the country.
+
+--- Page 25 ---
+
+Uncorrected/ Not for Publication-28..209
+
+(THE VICE-CHAIRMAN, PROF. M. V. RAJEEV GOWDA, in the Chair)
+
+Sir, my fourth point is this. The Data Protection Bill is largely based on
+the lines of the Data Protection Law of the European Union but the
+European Union law does not allow individual's information or data to be
+shared by the country.
+
+With these, | conclude by saying that the data theft is not in
+accordance with the judgement of the Supreme Court and it goes against
+the Fundamental Rights of the citizens of the country. Thank you very
+much. (Ends)
+
+SHRI P. WILSON (TAMIL NADU): Hon. Minister, in your statement, you
+have not denied that no Government organization has purchased this
+software. When the Whatsapp, in the lawsuit filed before the U.S. Federal
+Court in San Francisco, claimed that Israeli NSO Group Technologies has
+spied ,400 Whatsapp group users including India through a software called
+Pegasus, the NSO technologies has given a reply stating that it has sold
+only to Government agencies. Therefore, the pleadings of the Whatsapp in
+the lawsuit, aS soon as the reply was filed by the NSO technologies, points
+
+out that the Government agencies in India have purchased this software.
+
+--- Page 26 ---
+
+Uncorrected/ Not for Publication-28..209
+
+Your statement is very vague. It does not say that your Government
+agencies have not purchased this. Therefore, | want your reply on this.
+Furthermore, are you taking any steps to get yourself impleaded in the
+lawsuit filed by the Whatsapp group before the San Francisco court? |
+would like to remind you of the judgement of the hon. Supreme Court.
+Thirteen judges have clearly said that the Right to Privacy is a Fundamental
+Right. A Fundamental Right to Privacy without strict legislative safeguards
+and stiff penalties would not get the respect it deserves. | would also like to
+point out that in the judgement rendered by the hon. Supreme Court, it calls
+for the Government to create a data protection regime to protect the privacy
+of individual. Hon. Law Minister, you are well aware that under Section 43 of
+the Information Technology Act, 2000, no data can be stolen. The pleadings
+filed before the San Francisco court points out against the Indian
+Government agencies. We want a reply on this. Thank you.
+(Ends)
+
+(Followed by RL/2J)
+
+RK-RL/2J/2.35
+
+श्री राकेश सिन्हा (नाम निर्देशित) : उपसभाध्यक्ष महोदय, जो राइट टू प्राइवेसी है, यह
+
+एक फंडामेंटल राइट है। यह कोई राजनीतिक विषय नहीं है। हमने भारतीय लोकतंत्र
+
+--- Page 27 ---
+
+Uncorrected/ Not for Publication-28..209
+
+में देखा है कि 80 और 90 के दशक में लोग इस बात के डर से परेशान होते थे कि
+किसका टेलीफोन रिकॉर्ड हो रहा है, किसकी चिद्ठियाँ पकड़ी जा रही हैं। आज
+लोकतंत्र में गाड़ी इतनी आगे बढ़ी है कि अब कम से कम देश के भीतर इस बात का
+खतरा नहीं है कि सरकारें लोगों के टेलीफोन रिकॉर्ड कर रही हैं। WhatsApp की जहाँ
+तक बात है, मैं आपको बताना चाहता हूँ कि WhatsApp, गूगल वगैरह, ये सब मीडिया
+कंपनी नहीं हैं। They are companies और मीडिया कंपनी और कंपनी में अंतर होता
+है। जब कोई कंपनी होती है, तो उसे आइडेंटिटी बताना जरूरी होता है। वह मीडिया
+कंपनी की तरह व्यवहार नहीं कर सकती। इसमें तीन महत्त्वपूर्ण पक्ष हैं, उन पर ध्यान
+देने की आवश्यकता है। मैं मंत्री जी से जानना भी are कि पिछले तीन दशकों से,
+जब से यह साइबर सिस्टम आया, भारत को knowledge process outsourcing में तो
+expertise दिया गया, पूरी दुनिया की outsourcing यहाँ से होती रही है, लेकिन
+knowledge domain develop नहीं किया गया, तो भारत सरकार पिछले वर्षो में
+knowledge domain develop करने के लिए क्या कोशिश कर रही है?
+
+दूसरा, ये कंपनियां, जो विदेशों में स्थित हैं, चाहे गूगल है या WhatsApp है,
+इनके पास व्यक्तिगत जीवन से लेकर सार्वजनिक जीवन के डेटा का स्टॉक है। उनके
+पास हमारे व्यक्तिगत जीवन की सारी जानकारियां है। हमारे बारे में जो जानकारी
+हमारे परिवार को नहीं है, वह जानकारी उनके पास है, तो क्या इन नौ साम्राज्यवादी
+कंपनियों के समानांतर भारत में भी WhatsApp, गूगल का parallel डेवलेप करने की
+
+कोई कोशिश हो रही है, इस दिशा में कदम बढ़ाया जा रहा है? एक और सवाल मैं
+
+--- Page 28 ---
+
+Uncorrected/ Not for Publication-28..209
+
+इसके साथ जोड़ना चाहता हूँ कि हमारे पास साइबर सिक्योरिटी सिस्टम में रिसर्च के
+लिए जितना फंड होना चाहिए - एफबीआई के पास nine hundred million dollar का
+फंड है। उसमें से एक बड़ा chunk साइबर सिक्योरिटी सिस्टम को जाता है, तो RAT
+आगे आने वर्षो में भारत सरकार, नरेन्द्र मोदी जी की सरकार, जिसकी प्राथमिकता
+साइबर सिक्‍योरिटी है और हमने पिछले वर्षों में देखा है कि पहले की तुलना में हमने
+साइबर सिक्‍योरिटी में अपने आप को अधिक प्रोटेक्ट किया है, तो क्‍या इस दिशा में
+बजट बढ़ाने की सरकार की कोई मंशा है! मैं एक सवाल और पूछना चाहता हूँ, जो
+सवाल आम नागरिकों के मन में है कि जब वे WhatsApp पर या किसी और माध्यम से
+बातें करते हैं, अपना मेसेज शेयर करते हैं, यदि उसे हैक किया जाता है, ऐसे हैकर को
+exemplary punishment देने के लिए सरकार कौन-से कानून बना रही है? जब तक
+exemplary punishment नहीं दिया जाएगा, तब तक इस तरह की कोशिश होती
+रहेंगी। मुझे एक बात में थोड़ी आपत्ति हुई। माननीय दिग्विजय सिंह जी Here के बहुत
+वरिष्ठ नेता हैं और सांसद हैं -- सर, जब हम षड्यंत्र सिद्धांत के तहत जासूसी कंपनियों
+को भारतीय राज्य के साथ जोड़ देते हैं, तो इससे उन्हें प्रतिष्ठा मिलती है। एक छोटी-
+सी जासूसी कंपनी ने कोई जासूसी की, तो भारत सरकार ने उसे expose किया और
+उस पर कार्रवाई कर रही है। जो ऐसे गैर-राजनीतिक विषय हैं, उन पर एक आम
+सहमति बनाकर हम ऐसे लोगों से लड़ सकते हैं, वरना इनमें कठिनाई आती है और
+उनको प्रतिष्ठा मिलती है। इसके साथ मैं अंत में यह कहना Gem fo भारत सरकार
+
+इस दिशा में कदम बढ़ाए, जैसे चाइना ने WhatsApp, गूगल का parallel क्रिएट किया
+
+--- Page 29 ---
+
+Uncorrected/ Not for Publication-28..209
+
+है, चूँकि भारत दुनिया के देशों की नजरों में है, दुनिया की कंपनियों की नजरों में हैं।
+इस दिशा में हमारा कदम बढ़ रहा है। हम इसका एक समानांतर तैयार करें, यही
+इसका एक अंतिम और सुरक्षित समाधान है।
+
+(समाप्त)
+SHRI P. BHATTACHARYA (WEST BENGAL): Sir, | have only one question.
+The hon. Minister in his statement has said very correctly, a very important
+point, "It has been alleged that spyware was designed to intercept and
+extract information and communications from mobile phones and devices."
+How could it be possible without the permission of the Government or the
+agencies? We have so many telephone players there. Without their
+permission and help how could it be possible? | would like to know this from
+the hon. Minister.
+
+(Ends)
+
+(Followed by DC/2kK)
+
+DC-DS/2K/2.40
+
+THE MINISTER OF ELECTRONICS AND INFORMATION TECHNOLOGY
+(SHRI RAVI SHANKAR PRASAD): Hon. Vice-Chairman, Sir, | am grateful
+
+for a very enlightened debate that has happened on the whole issue. | will
+
+--- Page 30 ---
+
+Uncorrected/ Not for Publication-28..209
+
+try my best to reply to all the questions raised. ...(Interruptions)... Am |
+supposed to wait? ...(Interruptions)...
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): We are getting a
+request from Shri Ravi Prakash Verma.
+SHRI RAVI SHANKAR PRASAD: As you wish.
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): Thank you for
+yielding.
+श्री रवि प्रकाश वर्मा (उत्तर प्रदेश) : सर, बहुत ही important issue सामने आया है,
+जिसमें इस बात के समाचार आए थे कि आईटी के माध्यम से, सॉफ्टवेयर के माध्यम से
+बहुत-से हिन्दुस्तानी लोगों, almost ,200 के आसपास नाम बताए जा रहे थे, उनके
+फोन hack किए गए, उनका data hack किया गया।
+
+सर, एक और भी चीज़ सामने आई है। अभी एक किताब सामने आई है, जिसमें
+यह disclosure हुआ है कि पूरी दुनिया में, especially, developing countries में
+espionage का एक बहुत बड़ा नेटवर्क है। मैं समझता हूँ कि इस चीज़ की dimension
+को देखते हुए कि पूरी दुनिया में पॉलिटिकल लोगों का, इकोनॉमिक लोगों का और जो
+भी ऑनरेबल लोग हैं, उनका बड़े व्यापक पैमाने पर डेटा इकट्ठा किया जा रहा है। मैं यह
+जानना चाहता हूँ कि ऐसे कौन-कौन लोग हैं, जो इसमें इन्वॉल्व हैं और हम अपने पूरे
+सिस्टम को उनसे कैसे immune कर पाएँगे
+
+--- Page 31 ---
+
+Uncorrected/ Not for Publication-28..209
+
+सर, मुझे एक जानकारी यह मिली थी कि जब हमारा अमेरिका के साथ '2+2'
+Agreement हुआ था, उसमें एक COMCASA Agreement हुआ Al उस एग्रीमेंट के
+अंतर्गत हमारा जितना भी नेट सिस्टम है, हमारे जो भी नेट यूजर्स हैं, they have been
+exposed to some agencies of some other countries, maybe, American. सर,
+इन हालात में डेटा की जो privacy and secrecy है और हिन्दुस्तान की जो बहुत-सी
+vital secrecy भी है, जिसके अंदर सब लोग इन्वॉल्व होते हैं, कहीं न कहीं उनको
+जानकारियाँ हैं, उनके नेट पर बहुत कुछ रहता है, आर्मी की establishments हैं --
+अभी पता लगा था कि आर्मी की establishment को hack किया गया था, अभी यह भी
+पता लगा कि हमारा जो कुडनकुलम न्यूक्लियर स्टेशन है, उसको भी hack किया गया
+था, यानी इसके security dimensions बड़े ही व्यापक हैं। मैं आदरणीय मंत्री जी से
+पूछना चाहता हूँ कि माननीय मंत्री जी, हम अपने देश को कैसे assure करेंगे? Thank
+you. (Ends)
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): | think we have
+concluded. Now, the Minister. Thank you for yielding and giving him an
+opportunity.
+THE MINISTER OF ELECTRONICS AND INFORMATION TECHNOLOGY
+(SHRI RAVI SHANKAR PRASAD): Sir, | am grateful for all the very incisive
+questions. | will try my best to reply to them. But, first, let me give a brief
+
+background to the whole issue. And the whole issue is, we live in a digital
+
+--- Page 32 ---
+
+Uncorrected/ Not for Publication-28..209
+
+world. In this world, information is power, communication is power. Take
+the case of India. With a population of १30 crore, we are home to 20 crore
+mobile phones, nearly १24 crore Aadhaar cards. Today, digital payment,
+digital delivery of services, digital skilling, digital literacy, digital governance
+are all becoming very important segment of our growths. | can share with
+you that our UPI, today, is a global phenomenon; success of Aadhaar is now
+a global phenomenon. Therefore, it is digital ecosystem and Digital India
+talks of digital inclusion, bridging the digital divide in digital haves and digital
+have-nots. And | must say, it is not our Government. Yes, our hon. Prime
+Minister has taken a great lead. Many State Governments are doing a great
+job. As an IT Minister, | know as to how many initiatives of not only the BUP
+Government, but also of the non-BJUP Governments have been taken over
+the years in bringing in digital inclusion. | was examining one particular
+platform, eNAM, which is available for farmers to purchase their products
+digitally and about । crore 65 lakh farmers have recorded. There is other
+platform called GeM, where you can purchase any property straight away by
+going on that platform. All the tendering, etc., have gone. Therefore, the
+digital ecosystem of India has done facilitation, empowerment and inclusion.
+
+That we need to understand. And for me, the biggest movement is, when |
+
+--- Page 33 ---
+
+Uncorrected/ Not for Publication-28..209
+
+see, | have a common service centre platform; it was hardly 80,000 and it
+has gone to nearly 3.75 lakh, where by operating a laptop, they are giving
+digital delivery of services in the hinterland of India and rural parts of India.
+And your own interest in technology is too well-known, Vice-Chairman, Sir.
+We all Know that. Therefore, technology facilitates, technology empowers
+and technology also develops.
+
+(Contd. by RSS/2L)
+
+RSS-MZ/2L/2.45
+
+SHRI RAVI SHANKAR PRASAD (CONTD.): But, there are problems also.
+And, therefore, courts have risen to the occasion. For instance, in the
+Aadhaar Act, | have had many discussions on the floor of this House, Sir.
+We have taken enough precautions that even if |, as an IT Minister, can
+permit a disclosure of any Aadhaar card? biometrics, | can also be hauled
+up. Such a tough law we have made, and courts have also upheld it.
+
+Let us take the case of privacy which many Members have raised.
+Therefore, | would like to take up that question on a larger level. The
+Supreme Court has upheld privacy as a fundamental right, and we all have
+accepted that. India is almost in the forefront of the global discourse on
+
+privacy when nine judges of India's Supreme Court held privacy to be a
+
+--- Page 34 ---
+
+Uncorrected/ Not for Publication-28..209
+
+fundamental right. But, Sir, with all respect to the Members who are asking
+questions, | would like to flag it here, the Supreme Court has also stated that
+a terrorist has no right to privacy; and the Supreme Court in the same
+judgment has also stated that a corrupt person has no right to privacy.
+Therefore, that is our Government's commitment to the freedom of speech
+and expression on social media. | am a great supporter of social media
+myself. About 36 lakh people follow me; many crores follow up my leader.
+Many of you are also being followed up. They ask questions from me. They
+also criticise me. They also appreciate and shower at times, abuses also.
+But, | would say it is a kind of acknowledgement of the rights of the people
+of India. They are asking questions. We welcome that. When | see in the
+remote part of India, in a rural India, a rickshawala or a thelawala or a farmer
+using a smart phone, it is a sign of empowerment of India. Therefore,
+technology has brought empowerment. We need to understand that. But,
+Sir, while technology creates opportunity, technology also creates
+challenges, and this privacy was the first challenge which the Supreme
+Court has already held. But, Sir, one thing we all need to understand. We all
+work under the overarching system of our Constitution where fundamental
+
+right freedoms are there, but, fundamental right freedom is also subject to
+
+--- Page 35 ---
+
+Uncorrected/ Not for Publication-28..209
+
+reasonable restrictions. Rageshji raised that issue; Bhupenderji also
+indicated that. Others also touched that. Article 9() gives the freedom of
+speech and expression, assembly association, movement, etc, etc. But,
+Article 9(2) to (6) clearly says, in the interest of sovereignty and integrity of
+India, public order, friendly relations with foreign country, these can be
+reasonably controlled. Now, how do we balance this competing interest of
+privacy and security of the country? That is an important issue, Sir, and any
+Government, this Government or that Government or anyone else need to
+be alive to that. 4 एक बात बड़ी विनम्रता से HEM fh देश की सुरक्षा की तुलना
+च्विंगम से की गई थी। आज 28 तारीख है, दो दिन पहले हमने 26/7 मनाया है। हम
+लोग कभी मुम्बई के उस हमले को भी याद करें, जिसमें सैकड़ों लोग मारे गए थे। उसमें
+भी इसी डिजिटल टेक्नोलॉजी का प्रयोग हुआ था। आपको मालूम है कि मोबाइल पर वे
+क्या बात कर रहे थे, उनको क्या इंस्ट्रक्शंस दिए जा रहे थे। क्या हम उन मारे गए लोगों
+के अधिकार को भूल जाएं? यह बहुत ज़रूरी है। इसलिए अगर देश रहता है तो
+डेमोक्रेटिक कंट्री में भी, there are provisions. हमारे यहां प्रोविज़जन क्या हे, whether
+it is Section 5 of the Telegraph Act or whether it is Section 69 of the IT Act,
+there is a clear provision, 4 सब बातों पर आ रहा हूं, Rife मेरे उत्तर में भी बहुत-
+सी बातें आ रही हैं। सर, मुझे बोलने दें, मैंने किसी को नहीं रोका था। Section 69 of the
+
+IT Act and Section 5 of the Telegraph Act clearly contains a provision that in
+
+--- Page 36 ---
+
+Uncorrected/ Not for Publication-28..209
+
+the interest of sovereignty and integrity of India, intercepts can be made of
+people, including their computer resource, but, this has to be authorized.
+And how will it be authorized? ॥ case of Government of India, by the Home
+Secretary; and in case of State Government, by the State Home Secretary;
+and it shall be reviewed by a Review Committee, which in the case of the
+Government of India, shall consist of the Cabinet Secretary, the Law
+Secretary and the IT Secretary, and in case of the State Government, the
+Chief Secretary, the Law Secretary and their Secretary IT. Therefore, there
+is a proper oversight there. That is how you undertake the security of the
+country and intercepts of it.
+
+(Contd. by KGG/2M)
+
+KGG-DN/2.50/2M
+
+SHRI RAVI SHANKAR PRASAD (conid.): | wish to make it very clear कि हम
+भारत की सुरक्षा के लिए यह काम करेंगे, क्योंकि यह देशहित में है और हम यहां पर
+देश की जनता के अधिकारों का भी सम्मान करेंगे, यह बात समझना बहुत जरुरी है।
+Sir, with this background, | must clarify; there were a lot of questions
+on the data protection law. It is a work in progress. We shall very soon be
+
+bringing it in Parliament. It is a robust law. Raviji, | want to say that we had
+
+--- Page 37 ---
+
+Uncorrected/ Not for Publication-28..209
+
+the widest consultation possible including from eminent people, from all
+over the country. When we come to you, you will surely feel that India's data
+protection law is of a robust nature; there is going to be a proper balancing
+of privacy and protection also.
+
+Sir, | want to make one thing very clear in response to Raviji's
+concern. India will never compromise on its data sovereignty. | want to
+make it very clear. भारत अपनी डेटा संप्रभुता के साथ कभी कोई समझौता नहीं
+करेगा। अगर आज भारत दुनिया के लिए डिजिटल इकोनॉमी बन रहा है, तो हम एक
+बात साफ कहते हैं कि आप भारत आइए, आप business कर सकते हैं, लेकिन जो
+अति सेंसेटिव डेटाज़ हैं, जो सेंसेटिव डेटाज़ हैं, उन पर भारत अपना अधिकार रखेगा।
+मैं अभी इसके बारे में विस्तार से नहीं बोलुंगा, जब data protection law आएगा, तो
+उसके बारे में बोला जाएगा। तब हम उस पर विस्तार से बताएंगे। But, | am very clear
+that India will never compromise on our data sovereignty. | said it here, |
+have said it in may international conferences also. | recently said the same
+thing in the Law Ministers' Conference that this is our position. सर, अब
+उसके background में यह specific issue आया है, तो मैंने बहुत सारे मित्रों के बहुत
+सारे प्रश्नों का उत्तर दे दिया है। अब यह जो specific issue आता है, हम इस पर एक
+बात कहना चाहते Sl सर, Whatsapp से हमारी बातचीत चलती है और जब mob
+
+lynching की घटनाएं हुई थीं, तो हमने उनसे साफ-साफ कहा था कि यह क्या है कि
+
+--- Page 38 ---
+
+Uncorrected/ Not for Publication-28..209
+
+एक ही दिन, एक ही इलाके में, एक ही विषय पर लाखों messages circulate होते हैं।
+यह क्यों हो रहा है? उनका जवाब था कि हमारा encrypted है, हम छू नहीं सकते।
+मैंने उनसे कहा कि ऐसा कुछ नहीं चलेगा। You don't need rocket science that on
+the same day, on the same issue, in the same geographical area, lakhs and
+lakhs of messages are circulated! सर, हमें इस सदन को बताते हुए प्रसन्नता हो
+रही है कि हमारे आग्रह और हमारे दबाव पर उन्होंने कहा कि अब पांच से अधिक
+messages circulate नहीं होंगे। अगर कुछ लोग उससे अधिक messages circulate
+करने की कोशिश कर रहे हैं, तो उस पर केवल टिक होगा। सर, भारत की शिकायत
+थी कि हमारे पास उनका grievance officer नहीं है।
+
+श्री आनन्द शर्मा: वह भी बना दिया गया SI
+
+श्री रवि शंकर प्रसाद : वह भी उन्होंने बना दिया है। Whatsapp ने अपना office भी
+यहां स्थापित कर लिया और हमें सदन को बताते हुए खुशी हो रही है कि जब भारत
+सरकार ने यह स्टैंड लिया, तो आज आस्ट्रेलिया, इंग्लैंड और अमेरिका ने भी कहा कि
+भारत ने जो traceability का विषय उठाया है, हम उस विषय में भारत के साथ Sl सर,
+यह traceability का विषय क्या है? They say कि हमारा message encrypted है,
+हम उसका स्वागत करते हैं। एक doctor अपने patient से क्‍या बात कर रहा है, एक
+वकील अपने FASC से क्‍या बात कर रहा है, पार्टी के लोग क्या मैसेज भेज रहे हैं, यह
+हमारा विषय नहीं है, लेकिन अगर किसी मैसेज से violence होता है, terrorism होता
+
+है, provocation of communal violence होता है, तो उसका origin क्या है, आपको
+
+--- Page 39 ---
+
+Uncorrected/ Not for Publication-28..209
+
+यह बताना UST! किसने उसे circulate किया, यह अलग विषय है, लेकिन शुरू
+किसने किया, this is an important issue. इस पर हमारी उनसे बहस चल रही है
+और हमने साफ-साफ कहा है कि आप सबको मत बताइए, लेकिन law enforcing
+agencies को आपको बताना पड़ेगा कि who was the origin of the whole nuisance
+into violence. सर, मैं आपको बताना चाहता हूं कई बार कई चीज़ें पाकिस्तान से शुरू
+होती el मैं सिक्योरिटी के कारण से विस्तार से इसके बारे में हाउस में नहीं बोल
+पाऊंगा, लेकिन ये विषय मेरे सामने आते हैं, इसलिए यह खुराफात किसने शुरू की,
+यह बताना पड़ेगा। जो देश में फैलता है, जिससे हिंसा होती है, इस बारे में हमारी उनसे
+बहस चल रही है और आज मैं सदन में बहुत साफ-साफ कहना चाहता हूं कि The
+Government shall be very firm. We don't want to breach your encryption.
+But as far as any specific case of serious breach of law and order leading to
+mayhem and violence is concerned, you will have to share the origin of that
+message. यह बात उनसे चल रही है, वह हम कर रहे हैं। जब यह सब चल रहा था,
+तो इसी बीच मई में vulnerability का विषय आया था। हमारी जो certain संस्था है, वे
+सारी चीज़ों को देखते हैं, उन्होंने तुरंत कहा कि इसके बारे में आप बताइए। उनसे मैंने
+जवाब में कहा, मैं दोबारा नहीं पढ़ंगा कि आपकी बात हमें मालूम हुई, हमने अपनी
+vulnerability को address कर लिया है। That | have already said and | don't
+want to repeat it.
+
+SHRI ANAND SHARMA: You read it and we heard it.
+
+--- Page 40 ---
+
+Uncorrected/ Not for Publication-28..209
+
+(2N/Followed by SSS)
+
+PRB-SSS/2N/2.55
+
+श्री रवि शंकर प्रसाद (HARTA): सर, उसके बाद उनके दो बड़े-बड़े पदाधिकारी हमसे
+मिलने आए थे। उनके International Vice-President और CEO, जैसा मैंने बताया था।
+इन दोनों ने कभी यह चिंता व्यक्त नहीं की कि हमारी कुछ गड़बड़ी है। मुझे एक चीज़
+बताई जाए कि हमारी vulnerability की वे address करते हैं, वे कहते हैं कि हमने उसे
+address कर लिया और उसके बाद उनके दो-दो बड़े पदाधिकारी आते हैं और एक तो
+जो उनके Policy Vice-President हैं, वे इंग्लैंड के former Deputy Prime Minister,
+Mr. Nick Clegg हैं। जब इस स्तर पर बात होती है और वे इस विषय पर चर्चा नहीं
+करते हैं, तो मुझे विश्वास करना चाहिए कि उन्होंने अपनी vulnerability को address
+कर लिया Sl उसके बाद अमेरिका में एक केस होता Sl Mr. Vice-Chairman, Sir, if
+it is a coincidence, then, it is a too much of a coincidence that when the
+Government of India is pressing for traceability of offensive messages,
+America, Australia and England are joining that battle. Then suddenly a
+case is filed. | don't know whether it was by design or it was by accident or
+it was coincidence, | will not make any judgment. But this happened. सर, में
+बता दूं कि वहां से हमें आज तक किसी का नाम नहीं दिया गया है। हमने CERT-In को
+नोटिस दिया है, इसका जिक्र किया गया है और एक नोटिस उनको दुबारा भेजा है।
+
+CERT-In ने साफ कहा है कि हम आपके पूरे सिस्टम का ऑडिट करेंगे। उन्होंने अपना
+
+--- Page 41 ---
+
+Uncorrected/ Not for Publication-28..209
+
+regret दिया है और उसे अखबार में भी दिया है और मेरे पास उसकी कॉपी भी है कि
+'We regret we could not have meaningful engagement with the
+Government.’ लेकिन हमने कहा है कि हम आपके पूरे processes ऑडिट BA
+उन्होंने उसका जवाब दिया है। हमने उनसे एक subsequent जवाब मांगा है। मैं
+आपकी जानकारी के लिए बताना ae कि हमने NSO को भी एक नोटिस भेजा है।
+यह भी हमारे जवाब में लिखा है। आप एक बात समझें कि NSO और WhatsApp में
+अमेरिका में एक लड़ाई चल रही है। It is their private battle where coincidentally
+names have come, including some of Indians. How can the Government of
+India wish to join a private battle between two companies? Yes, the
+Government of India is firm with Whatsapp, which we are doing, -- seeking
+reply will take action -- and also with NSO company. We have sent notice,
+which we have sent here as well. सर, ऐसी परिस्थिति में हमसे सवाल पूछा जा
+रहा है कि आप क्या-क्या कर रहे Sl हमने जो किया है, वह आपको बता रहे हैं और
+आगे और भी करेंगे। सर, एक और FS coincidence की बात है, जिसकी चर्चा भूपेन्द्र
+oH FT at ott fe कुछ ही प्रकार के लोगों की information मीडिया में कहां से आई?
+आई.टी. एक्ट में प्रोविज़न है, जिसमें कोई चाहे, तो शिकायत कर सकता है। सेक्शन
+6७ में, जिसमें पांच लाख का फाइन और तीन साल की सजा का प्रोविज़न है। इसमें
+आप FIR कर सकते हैं, under Section 66(a) to (6) if in Case your privacy is
+
+breached. Not even a single FIR has been filed till date, as per the intimation
+
+--- Page 42 ---
+
+Uncorrected/ Not for Publication-28..209
+
+to us. No complaint is made in the IT Ministry till date by anyone. But
+suddenly we find that the names come in the media and thereafter it
+becomes a political issue and yes, Bhupenderji is absolutely right, a majority
+of them are those who have a different political agenda. That is their right,
+but how is it कि कुछ ऐसे ही लोगों का नाम आता है, जिनका नरेन्द्र मोदी जी के
+खिलाफ एक अलग ही view है। ऐसा है, तो है - यह उनका अधिकार है। ॥ ॥ 5 2
+coincidence, it is too much of a coincidence. इस बात को समझने की
+आवश्यकता है। अभी तक WhatsApp ने हमें 2। नाम नहीं दिए Sl हमारा दृष्टिकोण
+बहुत ही साफ है कि जिसको भी शिकायत है, वह केस करे, पांच लाख का damage
+ले, तीन साल के लिए जेल भिजवाए। भारत सरकार उस inquiry में पूरी मदद करेगी।
+But the Government should not be involved into any phishing inquiry, Sir,
+क्योंकि मुझे भी अपने देश के नागरिकों के सम्मान की बात करनी है। बार-बार बात की
+गई कि आपने यह खरीदा कि नहीं और दिग्विजय जी, बड़े आदर से मैं deny करना
+चाहता हूं कि Pegasus की कोई मीटिंग गृह मंत्री जी के साथ हुई थी, जिसका आपने
+पूरा ब्यौरा मांगा है।
+
+श्री विग्विजय सिंह : मैं WhatsApp की मीटिंग की बात कर रहा El
+
+श्री रवि शंकर प्रसाद : हां, WhatsApp की मीटिंग तो हुई थी।
+
+श्री विग्विजय सिंह : मुझे केवल इतना बता दें कि क्या NSO से भारत सरकार ने
+
+Pegasus spyware खरीदा है, हां या नहीं ?
+
+--- Page 43 ---
+
+Uncorrected/ Not for Publication-28..209
+
+श्री रवि शंकर प्रसाद : मैंने खुद कहा कि WhatsApp के लोग हमसे मिलते हैं, तो गृह
+मंत्री जी से भी मिले होंगे। After all, WhatsApp का दुनिया में सबसे बड़ा ऑपरेशन
+हिंदुस्तान में है।
+
+(20/GS पर जारी)

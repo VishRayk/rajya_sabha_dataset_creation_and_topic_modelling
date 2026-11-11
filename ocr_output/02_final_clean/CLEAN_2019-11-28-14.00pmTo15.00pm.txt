@@ -1,0 +1,300 @@
+
+
+DC
+
+THE MINISTER OF ELECTRONICS AND INFORMATION TECHNOLOGY
+(SHRI RAVI SHANKAR PRASAD): Hon. Vice-Chairman, Sir, | am grateful
+
+for a very enlightened debate that has happened on the whole issue. | will
+
+try my best to reply to all the questions raised. ... Am |
+supposed to wait? ...
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): We are getting a
+request from Shri Ravi Prakash Verma.
+SHRI RAVI SHANKAR PRASAD: As you wish.
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): Thank you for
+yielding.
+श्री रवि प्रकाश वर्मा (उत्तर प्रदेश) : सर, बहुत ही important issue सामने आया है,
+जिसमें इस बात के समाचार आए थे कि आईटी के माध्यम से, सॉफ्टवेयर के माध्यम से
+बहुत-से हिन्दुस्तानी लोगों, almost ,200 के आसपास नाम बताए जा रहे थे, उनके
+फोन hack किए गए, उनका data hack किया गया।
+
+सर, एक और भी चीज़ सामने आई है। अभी एक किताब सामने आई है, जिसमें
+यह disclosure हुआ है कि पूरी दुनिया में, especially, developing countries में
+espionage का एक बहुत बड़ा नेटवर्क है। मैं समझता हूँ कि इस चीज़ की dimension
+को देखते हुए कि पूरी दुनिया में पॉलिटिकल लोगों का, इकोनॉमिक लोगों का और जो
+भी ऑनरेबल लोग हैं, उनका बड़े व्यापक पैमाने पर डेटा इकट्ठा किया जा रहा है। मैं यह
+जानना चाहता हूँ कि ऐसे कौन-कौन लोग हैं, जो इसमें इन्वॉल्व हैं और हम अपने पूरे
+सिस्टम को उनसे कैसे immune कर पाएँगे
+
+सर, मुझे एक जानकारी यह मिली थी कि जब हमारा अमेरिका के साथ '2+2'
+Agreement हुआ था, उसमें एक COMCASA Agreement हुआ Al उस एग्रीमेंट के
+अंतर्गत हमारा जितना भी नेट सिस्टम है, हमारे जो भी नेट यूजर्स हैं, they have been
+exposed to some agencies of some other countries, maybe, American. सर,
+इन हालात में डेटा की जो privacy and secrecy है और हिन्दुस्तान की जो बहुत-सी
+vital secrecy भी है, जिसके अंदर सब लोग इन्वॉल्व होते हैं, कहीं न कहीं उनको
+जानकारियाँ हैं, उनके नेट पर बहुत कुछ रहता है, आर्मी की establishments हैं --
+अभी पता लगा था कि आर्मी की establishment को hack किया गया था, अभी यह भी
+पता लगा कि हमारा जो कुडनकुलम न्यूक्लियर स्टेशन है, उसको भी hack किया गया
+था, यानी इसके security dimensions बड़े ही व्यापक हैं। मैं आदरणीय मंत्री जी से
+पूछना चाहता हूँ कि माननीय मंत्री जी, हम अपने देश को कैसे assure करेंगे? Thank
+you. (Ends)
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): | think we have
+concluded. Now, the Minister. Thank you for yielding and giving him an
+opportunity.
+THE MINISTER OF ELECTRONICS AND INFORMATION TECHNOLOGY
+(SHRI RAVI SHANKAR PRASAD): Sir, | am grateful for all the very incisive
+questions. | will try my best to reply to them. But, first, let me give a brief
+
+background to the whole issue. And the whole issue is, we live in a digital
+
+world. In this world, information is power, communication is power. Take
+the case of India. With a population of १30 crore, we are home to 20 crore
+mobile phones, nearly १24 crore Aadhaar cards. Today, digital payment,
+digital delivery of services, digital skilling, digital literacy, digital governance
+are all becoming very important segment of our growths. | can share with
+you that our UPI, today, is a global phenomenon; success of Aadhaar is now
+a global phenomenon. Therefore, it is digital ecosystem and Digital India
+talks of digital inclusion, bridging the digital divide in digital haves and digital
+have-nots. And | must say, it is not our Government. Yes, our hon. Prime
+Minister has taken a great lead. Many State Governments are doing a great
+job. As an IT Minister, | know as to how many initiatives of not only the BUP
+Government, but also of the non-BJUP Governments have been taken over
+the years in bringing in digital inclusion. | was examining one particular
+platform, eNAM, which is available for farmers to purchase their products
+digitally and about । crore 65 lakh farmers have recorded. There is other
+platform called GeM, where you can purchase any property straight away by
+going on that platform. All the tendering, etc., have gone. Therefore, the
+digital ecosystem of India has done facilitation, empowerment and inclusion.
+
+That we need to understand. And for me, the biggest movement is, when |
+
+see, | have a common service centre platform; it was hardly 80,000 and it
+has gone to nearly 3.75 lakh, where by operating a laptop, they are giving
+digital delivery of services in the hinterland of India and rural parts of India.
+And your own interest in technology is too well-known, Vice-Chairman, Sir.
+We all Know that. Therefore, technology facilitates, technology empowers
+and technology also develops.
+
+
+
+RSS
+
+SHRI RAVI SHANKAR PRASAD : But, there are problems also.
+And, therefore, courts have risen to the occasion. For instance, in the
+Aadhaar Act, | have had many discussions on the floor of this House, Sir.
+We have taken enough precautions that even if |, as an IT Minister, can
+permit a disclosure of any Aadhaar card? biometrics, | can also be hauled
+up. Such a tough law we have made, and courts have also upheld it.
+
+Let us take the case of privacy which many Members have raised.
+Therefore, | would like to take up that question on a larger level. The
+Supreme Court has upheld privacy as a fundamental right, and we all have
+accepted that. India is almost in the forefront of the global discourse on
+
+privacy when nine judges of India's Supreme Court held privacy to be a
+
+fundamental right. But, Sir, with all respect to the Members who are asking
+questions, | would like to flag it here, the Supreme Court has also stated that
+a terrorist has no right to privacy; and the Supreme Court in the same
+judgment has also stated that a corrupt person has no right to privacy.
+Therefore, that is our Government's commitment to the freedom of speech
+and expression on social media. | am a great supporter of social media
+myself. About 36 lakh people follow me; many crores follow up my leader.
+Many of you are also being followed up. They ask questions from me. They
+also criticise me. They also appreciate and shower at times, abuses also.
+But, | would say it is a kind of acknowledgement of the rights of the people
+of India. They are asking questions. We welcome that. When | see in the
+remote part of India, in a rural India, a rickshawala or a thelawala or a farmer
+using a smart phone, it is a sign of empowerment of India. Therefore,
+technology has brought empowerment. We need to understand that. But,
+Sir, while technology creates opportunity, technology also creates
+challenges, and this privacy was the first challenge which the Supreme
+Court has already held. But, Sir, one thing we all need to understand. We all
+work under the overarching system of our Constitution where fundamental
+
+right freedoms are there, but, fundamental right freedom is also subject to
+
+reasonable restrictions. Rageshji raised that issue; Bhupenderji also
+indicated that. Others also touched that. Article 9() gives the freedom of
+speech and expression, assembly association, movement, etc, etc. But,
+Article 9(2) to (6) clearly says, in the interest of sovereignty and integrity of
+India, public order, friendly relations with foreign country, these can be
+reasonably controlled. Now, how do we balance this competing interest of
+privacy and security of the country? That is an important issue, Sir, and any
+Government, this Government or that Government or anyone else need to
+be alive to that. 4 एक बात बड़ी विनम्रता से HEM fh देश की सुरक्षा की तुलना
+च्विंगम से की गई थी। आज 28 तारीख है, दो दिन पहले हमनेमनाया है। हम
+लोग कभी मुम्बई के उस हमले को भी याद करें, जिसमें सैकड़ों लोग मारे गए थे। उसमें
+भी इसी डिजिटल टेक्नोलॉजी का प्रयोग हुआ था। आपको मालूम है कि मोबाइल पर वे
+क्या बात कर रहे थे, उनको क्या इंस्ट्रक्शंस दिए जा रहे थे। क्या हम उन मारे गए लोगों
+के अधिकार को भूल जाएं? यह बहुत ज़रूरी है। इसलिए अगर देश रहता है तो
+डेमोक्रेटिकंट्री में भी, there are provisions. हमारे यहां प्रोविज़जन क्या हे, whether
+it is Section 5 of the Telegraph Act or whether it is Section 69 of the IT Act,
+there is a clear provision, 4 सब बातों पर आ रहा हूं, Rife मेरे उत्तर में भी बहुत-
+सी बातें आ रही हैं। सर, मुझे बोलने दें, मैंने किसी को नहीं रोका था। Section 69 of the
+
+IT Act and Section 5 of the Telegraph Act clearly contains a provision that in
+
+the interest of sovereignty and integrity of India, intercepts can be made of
+people, including their computer resource, but, this has to be authorized.
+And how will it be authorized? ॥ case of Government of India, by the Home
+Secretary; and in case of State Government, by the State Home Secretary;
+and it shall be reviewed by a Review Committee, which in the case of the
+Government of India, shall consist of the Cabinet Secretary, the Law
+Secretary and the IT Secretary, and in case of the State Government, the
+Chief Secretary, the Law Secretary and their Secretary IT. Therefore, there
+is a proper oversight there. That is how you undertake the security of the
+country and intercepts of it.
+
+
+
+KGG
+
+SHRI RAVI SHANKAR PRASAD (conid.): | wish to make it very clear कि हम
+भारत की सुरक्षा के लिए यह काम करेंगे, क्योंकि यह देशहित में है और हम यहां पर
+देश की जनता के अधिकारों का भी सम्मान करेंगे, यह बात समझना बहुत जरुरी है।
+Sir, with this background, | must clarify; there were a lot of questions
+on the data protection law. It is a work in progress. We shall very soon be
+
+bringing it in Parliament. It is a robust law. Raviji, | want to say that we had
+
+the widest consultation possible including from eminent people, from all
+over the country. When we come to you, you will surely feel that India's data
+protection law is of a robust nature; there is going to be a proper balancing
+of privacy and protection also.
+
+Sir, | want to make one thing very clear in response to Raviji's
+concern. India will never compromise on its data sovereignty. | want to
+make it very clear. भारत अपनी डेटा संप्रभुता के साथ कभी कोई समझौता नहीं
+करेगा। अगर आज भारत दुनिया के लिए डिजिटल इकोनॉमी बन रहा है, तो हम एक
+बात साफ कहते हैं कि आप भारत आइए, आप business कर सकते हैं, लेकिन जो
+अति सेंसेटिव डेटाज़ हैं, जो सेंसेटिव डेटाज़ हैं, उन पर भारत अपना अधिकार रखेगा।
+मैं अभी इसके बारे में विस्तार से नहीं बोलुंगा, जब data protection law आएगा, तो
+उसके बारे में बोला जाएगा। तब हम उस पर विस्तार से बताएंगे। But, | am very clear
+that India will never compromise on our data sovereignty. | said it here, |
+have said it in may international conferences also. | recently said the same
+thing in the Law Ministers' Conference that this is our position. सर, अब
+उसके background में यह specific issue आया है, तो मैंने बहुत सारे मित्रों के बहुत
+सारे प्रश्नों का उत्तर दे दिया है। अब यह जो specific issue आता है, हम इस पर एक
+बात कहना चाहते Sl सर, Whatsapp से हमारी बातचीत चलती है और जब mob
+
+lynching की घटनाएं हुई थीं, तो हमने उनसे साफ-साफ कहा था कि यह क्या है कि
+
+एक ही दिन, एक ही इलाके में, एक ही विषय पर लाखों messages circulate होते हैं।
+यह क्यों हो रहा है? उनका जवाब था कि हमारा encrypted है, हम छू नहीं सकते।
+मैंने उनसे कहा कि ऐसा कुछ नहीं चलेगा। You don't need rocket science that on
+the same day, on the same issue, in the same geographical area, lakhs and
+lakhs of messages are circulated! सर, हमें इस सदन को बताते हुए प्रसन्नता हो
+रही है कि हमारे आग्रह और हमारे दबाव पर उन्होंने कहा कि अब पांच से अधिक
+messages circulate नहीं होंगे। अगर कुछ लोग उससे अधिक messages circulate
+करने की कोशिश कर रहे हैं, तो उस पर केवल टिक होगा। सर, भारत की शिकायत
+थी कि हमारे पास उनका grievance officer नहीं है।
+
+श्री आनन्द शर्मा: वह भी बना दिया गया SI
+
+श्री रवि शंकर प्रसाद : वह भी उन्होंने बना दिया है। Whatsapp ने अपना office भी
+यहां स्थापित कर लिया और हमें सदन को बताते हुए खुशी हो रही है कि जब भारत
+सरकार ने यह स्टैंड लिया, तो आज आस्ट्रेलिया, इंग्लैंड और अमेरिका ने भी कहा कि
+भारत ने जो traceability का विषय उठाया है, हम उस विषय में भारत के साथ Sl सर,
+यह traceability का विषय क्या है? They say कि हमारा message encrypted है,
+हम उसका स्वागत करते हैं। एक doctor अपने patient से क्‍या बात कर रहा है, एक
+वकील अपने FASC से क्‍या बात कर रहा है, पार्टी के लोग क्या मैसेज भेज रहे हैं, यह
+हमारा विषय नहीं है, लेकिन अगर किसी मैसेज से violence होता है, terrorism होता
+
+है, provocation of communal violence होता है, तो उसका origin क्या है, आपको
+
+यह बताना UST! किसने उसे circulate किया, यह अलग विषय है, लेकिन शुरू
+किसने किया, this is an important issue. इस पर हमारी उनसे बहस चल रही है
+और हमने साफ-साफ कहा है कि आप सबको मत बताइए, लेकिन law enforcing
+agencies को आपको बताना पड़ेगा कि who was the origin of the whole nuisance
+into violence. सर, मैं आपको बताना चाहता हूं कई बार कई चीज़ें पाकिस्तान से शुरू
+होती el मैं सिक्योरिटी के कारण से विस्तार से इसके बारे में हाउस में नहीं बोल
+पाऊंगा, लेकिन ये विषय मेरे सामने आते हैं, इसलिए यह खुराफात किसने शुरू की,
+यह बताना पड़ेगा। जो देश में फैलता है, जिससे हिंसा होती है, इस बारे में हमारी उनसे
+बहस चल रही है और आज मैं सदन में बहुत साफ-साफ कहना चाहता हूं कि The
+Government shall be very firm. We don't want to breach your encryption.
+But as far as any specific case of serious breach of law and order leading to
+mayhem and violence is concerned, you will have to share the origin of that
+message. यह बात उनसे चल रही है, वह हम कर रहे हैं। जब यह सब चल रहा था,
+तो इसी बीच मई में vulnerability का विषय आया था। हमारी जो certain संस्था है, वे
+सारी चीज़ों को देखते हैं, उन्होंने तुरंत कहा कि इसके बारे में आप बताइए। उनसे मैंने
+जवाब में कहा, मैं दोबारा नहीं पढ़ंगा कि आपकी बात हमें मालूम हुई, हमने अपनी
+vulnerability को address कर लिया है। That | have already said and | don't
+want to repeat it.
+
+SHRI ANAND SHARMA: You read it and we heard it.
+
+
+
+PRB
+
+श्री रवि शंकर प्रसाद (HARTA): सर, उसके बाद उनके दो बड़े-बड़े पदाधिकारी हमसे
+मिलने आए थे। उनके International Vice-President और CEO, जैसा मैंने बताया था।
+इन दोनों ने कभी यह चिंता व्यक्त नहीं की कि हमारी कुछ गड़बड़ी है। मुझे एक चीज़
+बताई जाए कि हमारी vulnerability की वे address करते हैं, वे कहते हैं कि हमने उसे
+address कर लिया और उसके बाद उनके दो-दो बड़े पदाधिकारी आते हैं और एक तो
+जो उनके Policy Vice-President हैं, वे इंग्लैंड के former Deputy Prime Minister,
+Mr. Nick Clegg हैं। जब इस स्तर पर बात होती है और वे इस विषय पर चर्चा नहीं
+करते हैं, तो मुझे विश्वास करना चाहिए कि उन्होंने अपनी vulnerability को address
+कर लिया Sl उसके बाद अमेरिका में एक केस होता Sl Mr. Vice-Chairman, Sir, if
+it is a coincidence, then, it is a too much of a coincidence that when the
+Government of India is pressing for traceability of offensive messages,
+America, Australia and England are joining that battle. Then suddenly a
+case is filed. | don't know whether it was by design or it was by accident or
+it was coincidence, | will not make any judgment. But this happened. सर, में
+बता दूं कि वहां से हमें आज तक किसी का नाम नहीं दिया गया है। हमने CERT-In को
+नोटिस दिया है, इसका जिक्र किया गया है और एक नोटिस उनको दुबारा भेजा है।
+
+CERT-In ने साफ कहा है कि हम आपके पूरे सिस्टम का ऑडिट करेंगे। उन्होंने अपना
+
+regret दिया है और उसे अखबार में भी दिया है और मेरे पास उसकी कॉपी भी है कि
+'We regret we could not have meaningful engagement with the
+Government.’ लेकिन हमने कहा है कि हम आपके पूरे processes ऑडिट BA
+उन्होंने उसका जवाब दिया है। हमने उनसे एक subsequent जवाब मांगा है। मैं
+आपकी जानकारी के लिए बताना ae कि हमने NSO को भी एक नोटिस भेजा है।
+यह भी हमारे जवाब में लिखा है। आप एक बात समझें कि NSO और WhatsApp में
+अमेरिका में एक लड़ाई चल रही है। It is their private battle where coincidentally
+names have come, including some of Indians. How can the Government of
+India wish to join a private battle between two companies? Yes, the
+Government of India is firm with Whatsapp, which we are doing, -- seeking
+reply will take action -- and also with NSO company. We have sent notice,
+which we have sent here as well. सर, ऐसी परिस्थिति में हमसे सवाल पूछा जा
+रहा है कि आप क्या-क्या कर रहे Sl हमने जो किया है, वह आपको बता रहे हैं और
+आगे और भी करेंगे। सर, एक और FS coincidence की बात है, जिसकी चर्चा भूपेन्द्र
+oH FT at ott fe कुछ ही प्रकार के लोगों की information मीडिया में कहां से आई?
+आई.टी. एक्ट में प्रोविज़न है, जिसमें कोई चाहे, तो शिकायत कर सकता है। सेक्शन
+6७ में, जिसमें पांच लाख का फाइन और तीन साल की सजा का प्रोविज़न है। इसमें
+आप FIR कर सकते हैं, under Section 66(a) to (6) if in Case your privacy is
+
+breached. Not even a single FIR has been filed till date, as per the intimation
+
+to us. No complaint is made in the IT Ministry till date by anyone. But
+suddenly we find that the names come in the media and thereafter it
+becomes a political issue and yes, Bhupenderji is absolutely right, a majority
+of them are those who have a different political agenda. That is their right,
+but how is it कि कुछ ऐसे ही लोगों का नाम आता है, जिनका नरेन्द्र मोदी जी के
+खिलाफ एक अलग ही view है। ऐसा है, तो है - यह उनका अधिकार है। ॥ ॥ 5 2
+coincidence, it is too much of a coincidence. इस बात को समझने की
+आवश्यकता है। अभी तक WhatsApp ने हमें 2। नाम नहीं दिए Sl हमारा दृष्टिकोण
+बहुत ही साफ है कि जिसको भी शिकायत है, वह केस करे, पांच लाख का damage
+ले, तीन साल के लिए जेल भिजवाए। भारत सरकार उस inquiry में पूरी मदद करेगी।
+But the Government should not be involved into any phishing inquiry, Sir,
+क्योंकि मुझे भी अपने देश के नागरिकों के सम्मान की बात करनी है। बार-बार बात की
+गई कि आपने यह खरीदा कि नहीं और दिग्विजय जी, बड़े आदर से मैं deny करना
+चाहता हूं कि Pegasus की कोई मीटिंगृह मंत्री जी के साथ हुई थी, जिसका आपने
+पूरा ब्यौरा मांगा है।
+
+श्री विग्विजय सिंह : मैं WhatsApp की मीटिंग की बात कर रहा El
+
+श्री रवि शंकर प्रसाद : हां, WhatsApp की मीटिंग तो हुई थी।
+
+श्री विग्विजय सिंह : मुझे केवल इतना बता दें कि क्या NSO से भारत सरकार ने
+
+Pegasus spyware खरीदा है, हां या नहीं ?
+
+श्री रवि शंकर प्रसाद : मैंने खुद कहा कि WhatsApp के लोग हमसे मिलते हैं, तो गृह
+मंत्री जी से भी मिले होंगे। After all, WhatsApp का दुनिया में सबसे बड़ा ऑपरेशन
+हिंदुस्तान में है।
+
+

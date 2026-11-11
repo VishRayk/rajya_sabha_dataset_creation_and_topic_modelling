@@ -1,0 +1,159 @@
+--- Page 30 ---
+
+30
+
+THE VICE-CHAIRMAN (SHRI BHUBANESWAR KALITA): Thank you, Mr.
+Prabhu. Next speaker is Shri S.R. Balasubramoniyan. ......
+
+All right. Next speaker, Shri A. Vijayakumar.
+
+(Followed by SK/TY)
+
+SK-BKS/7Y/0.50
+
+SHRI A. VIJAYAKUMAR (TAMIL NADU): Mr. Vice-Chairman, Sir, the Bill
+seeks to provide a legal framework for bilateral netting of qualified financial
+contracts which are over the counter derivatives contracts. Netting refers to
+offsetting of all claims arising from dealings between two parties to
+determine the net amount payable or receivable from one party to another.
+The Bill allows for enforcement of netting for qualified financial contracts.
+The qualified financial contracts means any bilateral contract notified as a
+QFC by the relevant authority. The authority can be RBI, SEBI, IRDAI,
+PFRDA or IFSCA. The relevant authority may, by notification, designate any
+entity regulated by it as a qualified financial market participant to deal in
+QFCs. This would include entities such as non-banking finance companies,
+insurance companies and pension funds. The provisions of the Bill will apply
+to QFCs between two qualified financial market participants. The Bill
+
+provides that netting of QFCs is enforceable if the contract has a netting
+3
+agreement. A netting agreement is an agreement that provides for the
+netting of amounts involving two or more QFCs. A netting agreement may
+also include collateral arrangement. A collateral arrangement is a form of
+security provided for one or more QFCs in a netting agreement. It may
+include a pledge of assets or an arrangement to transfer the title to a
+collateral or a third-party guarantor. The inclusion of non-qualified financial
+contracts in a netting agreement will not invalidate the enforceability of
+netting of QFCs under the agreement. Close-out netting refers to the
+termination of all obligations arising out of relevant QFCs. The process may
+be initiated by a party to the QFC in the case of a default, that is, failure to
+honour the obligations of a QFC by the other party, or a termination event,
+as specified in the netting agreement that gives one or both parties the right
+to terminate transactions under the agreement. In case where one party to
+agreement is placed under administration, the consent of such party or the
+administration practitioner is not required. Administration refers to
+imposition of moratorium, proceedings of winding up, insolvency or
+bankruptcy among others. The administration practitioner is the entity that
+administers the affairs of the party. The parties to a QFC must ensure that
+
+all obligations Owed by one party to the other under the contract are
+32
+
+replaced by a single net amount. The netting will have the effect of
+liquidating present and future obligations arising out of QFCs to which the
+netting agreement applies. The net amount payable or receivable under the
+close-out netting would be determined in accordance with the netting
+agreement entered into by the parties, if one exists, or through agreement
+between the parties or through arbitration. Unless the agreement specifies
+otherwise, collateral provided under a collateral arrangement may be
+liquidated without consent from any entity. Close-out netting is enforceable
+against an insolvent party and against the person providing collateral, if
+applicable. Close-out netting is also enforceable against a party placed
+under administration, notwithstanding any _ injunction, moratorium,
+insolvency, resolution, winding up or order of a court issued under any law.
+The administration practitioner cannot render ineffective any transfer of
+cash, collateral or other interests made in connection with a netting
+agreement between the insolvent party and the non-insolvent party to a
+QFC. That is why | request that the Central Government can, by notification,
+amend the list of authorities and Acts which regulate entities that are party
+toa QFC. Therefore, | support this Bill. Thank you.
+
+(Ends)
+33
+
+THE VICE-CHAIRMAN (SHRI BHUBANESWAR KALITA): Thank you. The
+next speaker is Shri V. Vijayasai Reddy, not present. The next speaker is
+
+Shri Sujeet Kumar.
+
+(Followed by 3१/2)
+
+YSR-PSV/0.55/Z
+
+SHRI SUJEET KUMAR (ODISHA): Sir, this is a very welcome and major
+step to implement much-needed financial reforms in our country. |
+particularly commend hon. Finance Minister and her team for bringing this
+Bill barely a couple of months after the Economic Survey of 2079-20 which
+advocated the benefits of enabling financial contracts netting in India.
+
+Sir, netting is a very common practice in advanced economies. Most
+of the advanced financial jurisdictions such as the U.S.A., the U.K., Japan,
+Singapore and Canada have legal provisions in place for netting
+agreements. But, as of now, bilateral netting of financial contracts is not
+allowed in India. And this has had a huge negative impact on banks and
+financial market transactions.
+
+As hon. Member Suresh Prabhu // pointed out, establishing this legal
+framework will bring huge liquidity in the financial market and also much-
+
+needed innovation and innovative instruments in the financial market. It will
+34
+also reduce credit risk and regulatory capital burden of banks and free up
+capital which is otherwise locked up in bilateral transactions for productive
+uses. According to the RBI estimates, close to Rs.2,000 crore is locked up
+because of non-availability of this legal financial framework.
+
+Sir, to conclude, all | will say is that this is a very important milestone
+which will improve the financial health of our nation by bringing in much-
+needed liquidity, by reducing transaction cost and by boosting investor
+confidence.
+
+| wholeheartedly support and welcome this Bill.
+
+(Ends)
+THE VICE-CHAIRMAN (SHRI BHUBANESWAR KALITA): Shri V. Vijayasai
+Reddy; not present. Shri Swapan Dasgupta; not present. The next
+speaker is Shri Kanakamedala Ravindra Kumar.
+SHRI KANAKAMEDALA RAVINDRA KUMAR (ANDHRA PRADESH): Sir, |
+am thankful to the Chair for permitting me to speak on the Bill.
+
+It is said that bilateral netting refers to offsetting claims arising from
+dealings between two parties to determine the net amount payable or
+receivable from one party to the other. It is expected that once the Bill
+
+becomes an Act, it will be beneficial to dispute settlement and the process
+35
+
+of dispute settlement will become a very smooth process. It is further
+expected that a law on bilateral netting of financial transactions would
+further develop financial market in India. It has been informed that such
+legal framework exists in around fifty countries. The Bill has been drafted on
+the basis of the International Swaps and Derivatives Association. It has also
+been informed that the estimated savings will be around Rs.46,000 crore
+annually.
+
+In view of this, | support the Bill. | welcome the Bill. | congratulate
+hon. Finance Minister on bringing this Bill. Thank you, Sir.
+
+(Ends)
+SHRI MAHESH PODDAR (JHARKHAND): Sir, | am thankful to you for
+giving me an opportunity to debate on this futuristic Bill for our financial
+sector.
+
+The Bilateral Netting of Qualified Financial Contracts Bill, 2020 put forth
+by the Government introduces an extremely important framework to the
+Indian financial system. Bilateral netting is a standard practice in financial
+systems of developed economies around the world. This new law is a
+significant step towards enlisting financial system's potential to expand. The
+
+two elements are netting and qualified financial contracts (QFCs). Bilateral
+36
+
+netting of QFCs is a framework that allows two counter parties in a bilateral
+financial contract to offset claims against each other on a net basis rather
+than on a gross basis. | will give you just an example. If there are two
+counter parties 'X' and 'Y' in a contract. 'X' has an exposure of Rs.50 to
+'Y'. While 'Y' has an exposure of Rs.60 to 'B' which is a third party. The
+gross exposure in the contract is Rs.0.
+
+(Contd. by VKK/2A)

@@ -1,0 +1,957 @@
+
+
+--- Page 1 ---
+
+GS-NBR/20/3.00
+
+श्री रवि शंकर प्रसाद (क्रमागत)ः दुनिया में फेसबुक का सबसे बड़ा ऑपरेशन
+हिन्दुस्तान में है, ट्विटर का ऑपरेशन यहां पर है, तो ऐसी परिस्थिति में उनके लोग
+यहां पर आते Sl सर, अभी मैंने कहा कि उनको सिक्‍योरिटी के विषय में निर्देश दिया।
+उनके साथ बातचीत तो होनी ही चाहिए। इसमें an दिक्कत है, without
+compromising our integrity, data sovereignty and obligation to act to fight
+firmly in case of any violation of law? सर, अब वे मुझसे बार-बार पूछ रहे हैं कि
+आपने खरीदा कि नहीं खरीदा। हमने बार-बार कहा है कि एक Standard Operating
+Procedure है। अब आपकी कई प्रदेश सरकारों ने क्या किया, उसके बारे में तो हम
+रोज़ अखबारों में सुनते रहते हैं। किसी गैर भाजपा प्रदेश सरकार की बात भी आती है,
+तो क्‍या उनके लिए हम जिम्मेवार नहीं हैं?
+श्री आनन्द शर्मा : आपने जवाब दे दिया और हम समझ गए।
+श्री रवि शंकर प्रसाद : हमने जवाब साफ दे दिया है। आप सरकार में रहे हैं, लम्बे समय
+तक मंत्री रहे हैं, विदेश मंत्री भी रहे हैं, तो आप सरकार को समझते हैं, ऐसा मैं मानता
+al
+
+सर, हमारा स्पष्ट कहना है कि whenever the Government or its agencies
+which are authorized — | repeat it — if they have to do for the safety and
+security of India, they do so only as per the Standard Operating Procedure.
+सर, हमें गर्व है कि देश की सुरक्षा के लिए हमको यह काम करना चाहिए। सर, क्षमा
+करें, देश के लिए अधिकार की बात, बोलने के अधिकार की बात, निजता के अधिकार
+
+--- Page 2 ---
+
+की बात तो हम सभी करते हैं, लेकिन देश के लिए मरता कौन है? वही सुरक्षा के
+जवान, वही हमारे पुलिस, सीआरपीएफ और सेना के ऑफिसर्स और जवान। तो कभी-
+कभी हमें उनकी भी चिंता करनी चाहिए, जो न अपनी निजता की बात करते हैं, न
+right to speech की बात करते हैं - वे देश के लिए शहीद होते Sl इन दोनों को हमें
+बैलेंस करना पड़ेगा, क्योंकि पड़ोस में ऐसी ताकतें हैं, जो देश को कमजोर करना
+चाहती हैं।
+
+सर, बाकी बहुत सारी बातें कही गई। पॉलिटिकल सवाल किए गए, हम
+पॉलिटिकल सवाल पर तो नहीं जायेंगे। एक बात शायद किसी ने कही थी कि हम
+cyber security को मजबूत करने के लिए क्या काम कर रहे Sl सर, हमारे प्रधान मंत्री
+जी ने साफ कहा है कि cyber war is a bloodless war. पूरी दुनिया को cyber war
+पर acknowledge करके, जागरूक करने में हमारे प्रधान मंत्री जी ने एक बहुत बड़ी
+भूमिका निभाई है। सर, हम लोग देख रहे हैं कि एक-एक जगह cyber ऑडिटर, जजेज़
+की cyber ट्रेनिंग, पुलिस की cyber ट्रेनिंग, छोटे-छोटे सिस्टम में भी cyber सिक्योरिटी
+को आगे बढ़ाया जाए, चाहे वह वित्त विभाग हो या कोई और विभाग हो। सर, खासकर
+जो हमारा CERT-In है, वहां बहुत cyber security skilling का भी काम चलता है। यह
+सारा काम हम कर रहे हैं - और भी करने की जरूरत है। सबसे बड़ी बात यह है कि
+इसके लिए हमें प्रदेश सरकार को भी और active करने की जरूरत है। मैं उनके मंत्रियों
+की बैठक लेता हूं और उन्हें बताता हूं। It is a continuous process. सर, मैं इस बात
+को समझता हूं कि भारत में यह बहुत जरूरी है कि low-cost cyber security
+
+solutions आयें और मुझे इस सदन को बताते हुए बहुत खुशी हो रही है कि भारत का
+
+--- Page 3 ---
+
+StartUp मूवमेंट आज से तीन-चार साल पहले शुरू हुआ था और आज भारत में लगभग
+25,000 StartUps हो गए हैं, उनमें 24 ‘unicorn’ हैं। Sir, being a man of
+technology, you will be appreciating that ‘unicorn’ means having a turnover
+of US $ 7 billion. सर, यह 25 साल...
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): It is value.
+
+SHRI RAVI SHANKAR PRASAD: Yes, Sir. It is value of StartUp. 22 साल, 24
+साल, 25 साल के यंग बच्चे इतना अच्छा इनोवेशन का HA कर Ve हैं, उसमें वे
+cyber security का भी काम कर रहे हैं। सर, हमारे विभाग ने एक इंसेंटिव शुरू किया है
+कि जो original cyber security solutions लेकर आएगा, उसको एक करोड़ रुपये का
+हम इनाम भी देंगे। हम ये सब काम कर रहे हैं, हम और काम भी करेंगे। मैं इस हाउस
+को आश्वस्त करना चाहता हूं कि भारत की जनता की निजता, उसकी डिजिटल सुरक्षा
+के लिए, हम प्रतिबद्ध हैं। माननीय रवि प्रकाश वर्मा जी, मैं आपको आश्वस्त करना
+चाहता हूं कि कोई सरकार, अमेरिका सहित, भारत को झुका नहीं पायेगी, यह मेरा
+सदन को वायदा है। हम अपनी डिजिटल सम्प्रभुता पर कभी समझौता नहीं करेंगे और
+साथ ही साथ, अगर पड़ोसी देश या आतंकवादी या करप्ट लोग डिजिटल माध्यम से
+देश को तोड़ने की कोशिश करेंगे, तो उनके खिलाफ भी कार्रवाई होगी, बहुत-बहुत
+घन्यवाद।
+
+श्री विग्विजय सिंह : सर, माननीय मंत्री जी ने जो बात कही है, मैं उससे पूरी तरह से
+सहमत हूं कि जहां तक आतंकवाद, भ्रष्टाचार और अपराध है, इसको रोकने का
+
+आपको पूरा अधिकार है, कानूनी अधिकार है और हम सब इसका समर्थन करते हैं।
+
+--- Page 4 ---
+
+लेकिन मैं आपसे पूछना चाहता हूं और मेरा प्रश्न सीधा सा है कि व्हाट्सएप कहता है कि
+आपको जो शिकायत मिली है, क्या आपने उससे पूछा कि उनका जो. invasion
+व्हाट्सएप पर हुआ है, वह एनएसओ के Pegasus spyware के माध्यम से हुआ Sl यह
+जानकारी उन्होंने आपको दी है और यह आपने स्वीकार किया है। अब मैं आपसे केवल
+एक प्रश्न पूछ रहा हूं कि क्या एनएसओ से भारत की सरकार या भारत की कोई भी
+एजेंसी ने कोई बिज़नेस ट्रांजेक्शन किया है या चर्चा की है या उन्हें आमंत्रित किया है -
+
+इतना भर हमें बता दें।
+
+(आरपीएम/2पी पर आगे)
+PK-RPM/2P/3.05
+श्री रवि शंकर प्रसाद: हमने तो आपको पहले ही कहा था कि NSO को भी नोटिस दिया
+है।
+श्री दिग्विजय सिंह: आपने नोटिस दिया है, मैं तो आपसे एक प्रश्न पूछ रहा हूं। देखिए,
+
+नोटिस की बात में कोई दिक्कत नहीं है। Have you purchased....(Interruptions)..
+
+श्री रवि शंकर प्रसाद: आप एक मिनट बैठें। Sir, my reply is very simple. When |
+say that there is a proper operating procedure under which the security
+agencies are doing a tough job of keeping us secure, operate, that
+operating procedure has to be followed. Now, they want a specific thing. |
+have already replied very clearly and categorically in the case of national
+
+security. ..(Interruptions)..
+
+--- Page 5 ---
+
+SHRI DIGVIJAYA SINGH: Sir, the point is very clear. We are not challenging the
+Standard Operating Procedures as laid down by the law, the IT Act and the Telegraph
+Act. | am requesting the hon. Minister to answer one specific question, which | have an
+authority and a right given by the Chair. Has the Government of India negotiated any
+deal or executed any deal with an Israeli company, the NSO, which has developed the
+spyware Pegasus?
+
+THE MINISTER OF COMMUNICATIONS & ELECTRONICS AND INFORMATION
+TECHNOLOGY (SHRI RAVI SHANKAR PRASAD): Sir, | think, | have very specifically
+stated that the security agencies responsible for all these, follow-up of terrorist attacks,
+etc., follow a particular procedure. If it is in violation of that, there, we take action and
+we take tough action, and also impose a penalty. ...(Interruptions)..
+
+SHRI DIGVIJAYA SINGH: Sir, we are totally dissatisfied. The Government is misleading
+us. ..(Interruptions)..
+
+SHRI RAVI SHANKAR PRASAD: Sir,...(Interruptions).. No, no. ..(Interruptions).. One
+thing more. सर, आप एक बात बताएं ... (AGUA)...
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): The Minister is speaking.
+Kindly listen to him. ....(Interruptions)..
+
+श्री रवि शंकर प्रसाद: अगर दिग्विजय सिंह जी इतना समझते हैं कि आतंकवाद के खिलाफ
+सख्त कार्रवाई होनी चाहिए, तो मैं स्वागत करता हूं और आपसे निवेदन करता हूं कि आप
+इसका अतिक्रमण न करें। यह बात मैं आपसे बड़ी विनम्रता से कहना चाहता हूं।
+(interruptions). a8, मैं इस बारे में Gem fe यह गम्भीर विषय है। सुरक्षा के मामले पर
+
+सदन में संवेदनशीलता और समझदारी होनी चाहिए। ...(व्यवधान)...
+
+--- Page 6 ---
+
+SHRI DIGVIJAYA SINGH: We are not satisfied with the answer. ..(Interruptions)..
+The Government agencies are part of the national Government. The Government
+is bound to answer to the Rajya Sabha. ...(Interruptions)..  *
+
+SHRI RAVI SHANKAR PRASAD: No. This is wrong.
+
+SHRI DIGVIJAYA SINGH : *
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): Thank you Digvijaya
+Singhy/. ...(interruptions)..
+
+श्री रवि शंकर wee: सर, इस गंभीर विषय पर संवेदनशीलता होनी चाहिए और
+
+...(व्यवधान)...
+
+*Expunged as ordered by the Chair.
+
+SHRI DIGVIJAYA SINGH: They are compromising with the national security of the
+country. ..(Interruptions).. They are compromising with our fundamental right.
+..(Interruptions)..
+
+श्री रवि शंकर WATS: सर, यह गलत काम कर रहे हैं। ...(व्यवधान)...
+
+--- Page 7 ---
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): | have called = Shri
+Anand Sharma. The time for this discussion is over. So, we need to quickly
+wind this up.
+
+SHRI ANAND SHARMA (HIMACHAL PRADESH): Mr. Vice-Chairman, Sir, |
+thank the hon. Minister for the comprehensive statement that he has given. But
+the fundamental question still remains there. It is not a question of a service
+provider, that is, Google or Whatsapp. It is a larger issue. You are right that when
+it comes to authorised interceptions by identified Government agencies, there is
+an established procedure, which the Minister has explained, for the Central
+Government or the concerned State Governments, which has to be duly
+recorded.
+
+SHRI JAIRAM RAMESH: Just ask whether Pegasus was bought or not. Just ask
+him straight.
+
+SHRI ANAND SHARMA: Don’t tell me what to ask. Let me ask. | am asking.
+
+श्री रवि शंकर प्रसाद: आनंद शर्मा जी, जयराम रमेश जी आपको भी सिखाते हैं? हमें तो
+ये सिखाते थे, लेकिन आपको भी सिखाते हैं, यह तो बड़ा आश्चर्य है?
+
+SHRI ANAND SHARMA: My question to the Minister is very clear. Besides
+the authorised, what you have explained, have the Government agencies
+made an unauthorised use of this soyware. You have an information. That
+
+information should be given to the House, because that is the real question
+
+--- Page 8 ---
+
+—‘of the unauthorised’. Authorised will be recorded. Spying in this case is
+unauthorised.
+
+(Contd. by PB/2Q)
+
+PB-LP/2Q/3.0
+
+SHRI ANAND SHARMA (CONTD.): Secretaries will record the ‘authorize’.
+But the real concern is that it is being made use of without any
+authorization.
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): Thank you. Shri
+Bhupender Yadav.
+
+श्री भूपेन्द्र यादव: उपसभाध्यक्ष जी, मेरा यह प्रश्न है और मैं यह कहना भी चाहूंगा कि
+रूल 238 में बताया गया है कि हम कोई ऐसी बात न बोलें, जिसके तथ्य हमारे पास न
+हों। दिग्विजय सिंह जी ने जो बोला है, उसके तथ्य उनके पास नहीं हैं और इसलिए
+उन्होंने न्यायधीशों के विषय में जो बोला है, या दूसरा भी जो विषय बोला है, मुझे लगता
+है कि यह विषय तथ्यहीन है, इसलिए इसको expunge किया जाए।
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): We will examine
+that, and the Chair will take a decision. Any final responses, Mr. Minister?
+SHRI RAVI SHANKAR PRASAD: Sir, with great respect to this House and
+to the hon. Anand Sharmaji, | would like to say that we have already stated
+very clearly that any violation of the established procedure is actionable in
+
+law. Action will be taken. If anyone is having a problem, let them file the
+
+--- Page 9 ---
+
+FIR, let them file a formal complaint. And, Sir, to the best of my Knowledge,
+as he said, no ‘unauthorized instruction’ has been done. That's all.
+...(Interruptions)...
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): Prof. Manoj Jha.
+...(Interruptions)...
+
+SHRI DIGVIJAYA SINGH: * ...(Interruptions)...
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): Shri Digvijaya
+Singhji. ...(Interruptions).... | have recognized Shri Manoj Jha.
+
+...(Interruptions)...
+
+* Not Recorded.
+
+श्री रवि शंकर प्रसाद : सर, यह मैंने कभी नहीं Hell ..(व्यवधान).. दिग्विजय सिंह जी गलत
+बात कर रहे Sl ..(व्यवधान).. | ण॑65..(व्यवधान)..हम इसकी निंदा करते हैं।
+-- (व्यवधान )..
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): That will not go on
+record. ...(Interruptions)... That will not go record, the last statement.
+...(Interruptions)... Mr. Manoj Jha. ...(Interruptions)...
+
+SHRI DIGVIJAYAY SINGH: *
+
+PROF. MANOJ KUMAR JHA: Thank you hon. Deputy Chairman, Sir. | was just
+
+reading the scope of discussion in the Calling Attention Motion. With due respect,
+
+--- Page 10 ---
+
+Sir, that Calling Attention Motion is actually revolves on a nucleus, and, at the end
+of that, at the end of the discussion, you have to give either affirmation to the
+crucial question or say, ‘denial’. It cannot be somewhere in the grey area. That is
+my submission, Sir. Thank you.
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): Thank you. We shall
+now move on to further consideration of the following motion moved by Shri
+Anurag Singh Thakur on the 26" of November, 20/9. ...(Interruptions)...
+
+SHRI DIGVIJAYA SINGH: *
+SHRI RAVI SHANKAR PRASAD: *
+
+* Not Recorded.
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): None of this is
+going on record. ...(Interruptions)... None of this is going on record.
+...(interruptions)... Please, please. ...(Interruptions)...
+
+SHRI DIGVIJAYA SINGH: *
+
+श्री रवि शंकर प्रसाद: *
+
+THE VICE-CHAIRMAN (PROF. M.V. RAJEEV GOWDA): None of this is
+going on record. ...(Interruptions)... The Chit Funds (Amendment) Bill,
+209. Next speaker is, Shri Amar Shankar Sable. ....(Interruptions)... None
+of that is going on record. ....(Interruptions).. None of that is going on
+record. Shri Sable.
+
+THE CHIT FUNDS (AMENDMENT) BILL, 209 -- CONTD.
+
+--- Page 11 ---
+
+श्री अमर शंकर साबले (महाराष्ट्र) : उपसभाध्यक्ष जी, आपका बहुत-बहुत धन्यवाद।
+माननीय प्रधान मंत्री श्री नरेन्द्र मोदी ने "सबका साथ, सबका विकास और सबका
+विश्वास" की मन की बात की थी। उसी बात पर जनता ने भारी वोटों से जिताकर मोदी
+सरकार के ऊपर विश्वास जताया है। अतः उस विश्वास को बरकरार रखने के लिए
+माननीय वित्त मंत्री जी छोटे और गरीब निवेशकों के संरक्षण के लिए चिट फंड
+
+* Not Recorded.
+
+(संशोधन) विधेयक, 209 लेकर आए Sl मैं इसका समर्थन करता हूं और उन्हें
+धन्यवाद देता हूं। इस कानून के बनने के बाद चिट फंड कंपनियाँ उनके पास जमा रकम
+को किसी को भी देने का फैसला मनमाने तरीके से नहीं कर सकेंगी और चिट फंड
+कंपनियों को अपनी छवि सुधारने में भी मदद मिलेगी।
+
+(श्री उपसभापति पीठासीन हुए)
+महोदय, देश भर में चिट फंड के द्वारा बहुत दिनों से लोगों को ठगा जा रहा है।
+चिट की स्पेलिंग है chit यानी, उसका अर्थ होता है, promissory note,
+memorandum या शॉर्ट ऑफिशियल नोट। सर, चिट फंड एक ऐसा तंत्र है, जो किसी
+स्कीम में जमा और बचतों को मिश्रित करता है, जिसमें व्यक्ति का एक समूह किसी पूर्व
+निर्धारित समयावधि के लिए एक साथ होता है और उस अवघधि में feat के माध्यम से
+
+धन की कतिपय राशि का अभिदेय करता है और ऐसा प्रत्येक अभिदेयता लॉटरी द्वारा
+
+--- Page 12 ---
+
+या नीलामी द्वारा या निविदा द्वारा या किसी निर्दिष्ट अवधि में यथानिर्धारित अपनी बारी
+आने पर संग्रहित राशि प्राप्त करता है।
+
+इस ठगाई पर हिंदी फिल्मों में, दिल्‍ली का ठग, श्रीमान्‌ 420, हेराफेरी नं , न॑ 2,
+नं. 3, चालबाज, दो और दो पाँच, बंटी और बबली, गोलमाल जैसी अनेक eae बनी
+हैं।
+
+(2r/AKG पर जारी)
+
+AKG-SKC/2R/3.5
+
+श्री अमर शंकर साबले (क्रमागत) : पिक्चर बनाने वाले पिक्चर बनाते-बनाते थक गए
+हैं, लेकिन चिट फंड के माध्यम से ठगी करने वाले अभी तक थके नहीं हैं। अब गाँव-गाँव
+में चिट फंड के माध्यम से ठग पैदा हुए हैं। उनकी ठगी के कारण देश के विभिन्न राज्यों
+में ठगे गए बहुत से लोगों ने आत्महत्याएँ भी की हैं। पंजाब में एक गाँव 'छाजली' है।
+'पर्ल' कम्पनी उस गाँव के लोगों से दो करोड़ रुपए जमा करके रफूचक्कर हो गई। उस
+गाँव के १0 आदमियों ने आत्महत्याएँ कर ली हैं, क्योंकि उन्होंने अपने रिश्तेदारों के पैसे
+उस कम्पनी में लगवा दिए थे। अब social stigma है कि मेरे रिश्तेदारों में मेरी नाक
+कटेगी, इसके कारण 0 आदमियों ने आत्महत्याएँ की Sl इस 'पर्ल' कम्पनी की पंजाब
+और दिल्‍ली ही नहीं, बल्कि पूरे देश में बहुत बड़ी property है। देश में पाँच करोड़ लोग
+
+उस कम्पनी से प्रभावित हैं।
+
+--- Page 13 ---
+
+महोदय, मेरे गृह राज्य, महाराष्ट्र में भी भाऊसाहेब चव्हाण नामक व्यक्ति ने 0
+हजार करोड़ रुपए का चिट फंड घोटाला किया है। उसमें महाराष्ट्र, कर्नाटक, गुजरात
+और मध्य प्रदेश से 25 हजार लोगों ने पैसे लगा रखे थे। इस कम्पनी ने 30 महीने में पैसे
+दोगुना, तिगुना करने का वादा किया था और लोगों को निवेश के लिए उकसाया था।
+कुछ समय बाद वह चिट फंड कम्पनी लोगों का पैसा लेकर भाग गई। उसका सारा
+परिवार आज भी विदेश में है। लोगों का पैसा डूब गया, अब लोग कुछ नहीं कर Wad!
+महाराष्ट्र में पुणे में Ws ware’ और महेश मोतीवार की We जीवन' चिट फंड
+योजना थी। उन्होंने भी 20 लाख छोटे निवेशकों को ठगने का काम किया है। इस
+कम्पनी द्वारा तकरीबन 4.5 हजार करोड़ रुपए का घोटाला हुआ है। 'साई प्रसाद' के
+भापकर और 'समृद्ध जीवन' के महेश मोतीवार ने इसी पैसे से दो daca खरीदे और
+उन GACT के प्रभाव से लोगों को pressurize करने का काम किया। आखिर उनकी
+कम्पनी डूब गई और अब वे जेल में हैं। इस कम्पनी द्वारा 34 विभिन्न कम्पनियों के नाम
+से किसानों और गरीबों को ठगने का मामला पुलिस में दर्ज हुआ है।
+
+माननीय उपसभापति महोदय, पिछले दिनों दिनांक 2। अक्टूबर, 209 को
+मुम्बई, पुणे और ठाणे में 'गुडविन ज्वेलर्स' का ऐसा ही एक मामला सामने आया है,
+जिसमें कई ग्राहकों द्वारा सोने का निवेश किया गया था, क्योंकि उन्हें लालच दिखाया
+गया था। तकरीबन 743 निवेशक ठगी के इस जाल में आए हैं। महाराष्ट्र में इसकी 43
+ब्रांचेज़ हैं और पूरे देश में और भी करीब 34 ब्रांचेज़ थीं। 700 करोड़ रुपए का यह
+घोटाला सामने आया है। लोगों को ठगने वाली ऐसी कम्पनियों पर तुरंत कार्रवाई होनी
+चाहिए। ये लोग कई बार छूट जाते हैं, क्योंकि उन्हें आवश्यक कड़ी punishment नहीं
+
+--- Page 14 ---
+
+मिलती है। अमेरिका में एलेन स्टेनफोर्ड ने भी इसी प्रकार से दोगुना या तिगुना करने
+का वादा किया था, लेकिन वह दे नहीं सका। इसके कारण उस Vo स्टेनफोर्ड को
+अमेरिका में 85 साल की सजा हुई है। ऐसी कड़ी सजा का प्रावधान केन्द्र सरकार करे।
+देश से ब्रिटिशर्स ने जितना पैसा नहीं लूटा, आतंकवादियों की कार्रवाई से जितना
+आर्थिक नुकसान नहीं हुआ, उससे भी ज्यादा नुकसान इन cheaters लोगों ने अपनी
+चिट फंड कम्पनी बना कर किया है। चिट का spelling 'CHIT' है, उसे बदल कर
+‘CHEAT! यानी कि ठगना, उन्होंने ऐसा अर्थ निकाला है। यह जो चिट फंड कम्पनी है,
+लोगों को cheat करने की एक permission है, ऐसा भाव रखते हुए इन cheaters
+लोगों ने चिट फंड कम्पनियों के माध्यम से लोगों को HAA है।
+(2एस/पीएसवी पर जारी)
+
+HK-PSV/2S/3.20
+
+श्री अमर शंकर साबले (HAMA): महाराष्ट्र में तकरीबन i0 लाख छोटे निवेशक हैं,
+जिनमें किसान, मजदूर, मध्यम वर्ग के लोग हैं। इन लोगों ने विभिन्न गैर-पंजीकृत चिट
+फंड कम्पनियों में लगभग 0,000 करोड़ रुपये निवेश किये हैं। महाराष्ट्र में चिट फंड से
+सम्बन्धित 780 से अधिक वित्तीय घोटालों की शिकायतें आयी हैं। इन 780 शिकायतों में
+बिल्डर, चिट फंड व्यापारी और पोंजी योजनाओं के खिलाफ लोग शामिल हैं, जबकि
+आर्थिक अपराध शाखा ने केवल दो मामले ही दर्ज किये हैं। सरकार को इस तरह के
+विषयों पर ध्यान देने की आवयकता है और जल्द से जल्द चिट फंड कम्पनियों के
+खिलाफ कानूनी कार्रवाई होनी चाहिए। ...(समय की घंटी)...
+
+--- Page 15 ---
+
+महोदय, सेबी ने non-compliance के लिए 75 entities के खिलाफ पिछले 4
+सालों में केसेज़ दर्ज किये, जिनमें से 34 HST वर्ष 2075-76 में, 4 केसेज़ वर्ष 206-7
+में, १9 केसेज़ वर्ष 2077-78 में और १] केसेज़ वर्ष 2078-9 में दर्ज हुए हैं। इसके साथ-
+साथ सेबी ने 34 ऑर्डर्स, equity shares convertible securities को जारी करने के
+लिए भी पास किये हैं। ED ने पिछले 3 सालों में 27 केसेज़ की जाँच शुरू की है, जोकि
+चिट फंड एवं पोंजी स्कीम से सम्बन्धित हैं। भारत सरकार के कॉरपोरेट अफेयर्स
+मंत्रालय ने ...(समय की घंटी)...
+श्री उपसभापतिः अमर शंकर साबले जी, अभी 4 वक्ता और हैं, इसलिए आप समय देख
+लें।
+श्री अमर शंकर User: एक मिनट, सर।
+
+आज सरकार चिट फंड कम्पनियों के खिलाफ जिस तरह सक्रिय है, मेरा मानना
+है कि लाखों लोगों के खून-पसीने की कमाई वापस मिल सकती है। यह संशोधन
+अत्यन्त सही समय पर लाया गया है। इससे फर्जीवाड़े को रोकने में मदद मिलेगी, यही
+सोच है। मैं कहना gem fh जनता को बेहतर ढंग से शिक्षित एवं जागरुक करने की
+आवश्यकता है, ताकि वह वैध एवं फर्जी स्कीमों का अन्तर सही तरह से समझ सके और
+बड़े-बड़े वादों से सतर्कता Rad रहे, धन्यवाद।
+
+(समाप्त)
+प्रो. मनोज कुमार झा (बिहार): ऑनरेबल डिप्टी चेयरमैन सर, मुझसे ठीक पहले मेरे
+कुलीग साबले साहब कह रहे थे, तो लगा कि मेरी जुबान की ही कुछ बातें उनकी जुबान
+से आयीं। 'Chit' और ‘cheat' में मैं भी थोड़ा परेशान हो रहा था।
+
+--- Page 16 ---
+
+माननीय उपसभापति महोदय, अगर आप इस चिट फंड का इतिहास देखें, तो
+खास तौर पर मेरे कई सारे साथी सदस्य यहाँ मानेंगे कि १99। के बाद एक जो नव-
+उदारवादी बाजार व्यवस्था, जिसके समक्ष हमने यह तय कर लिया कि यह हमारे लिए
+मोक्ष का रास्ता देगा, हमारी तमाम बदहालियों को दूर करेगा- इसने कितना किया, FAT
+किया, वह इतिहास तय करेगा, लेकिन उसने समाज में एक चीज़ जरूर दी, जिसको
+हम कहते हैं- अचानक धनी बनने का सपना, अचानक आसमान की ऊँचाइयों पर
+पहुँचने का सपना। सर, Merton नामक एक समाज-वैज्ञानिक थे। उन्होंने कहा कि
+‘desire to excel’ एक ऐसा goal है, जो सबमें बराबर ढंग से बेटा होता है, लेकिन
+instrument to access, the processes unachieved limited होता है। जो साधन-
+सम्पन्न लोग हैं, अगर उनके अन्दर यह ख्वाहिश है कि मैं Hagar पर पहुँच जाऊँगा,
+तो सर, वे पहुँच जाते हैं, लेकिन जो साधन-सम्पन्न नहीं हैं, उनके पास भी यह ख्वाब है,
+वे तामीर करना चाहते हैं कि हम अचानक धनी हो जायें, मेरे पास दुनिया की सारी
+सुख-सुविधाएँ हो जायें, वैसे लोगों की vulnerability को capture करने के लिए यह
+चिट फंड है। इसको हमने एक तरह से legitimise किया।
+
+मुझे याद है, 2000 ईस्वी के दशक में मैं बड़े-बड़े शहरों में विज्ञापन देखता al
+मुझे याद है कि मेरे पटना के ही अधिकांश निम्न-मध्यम आय वर्ग के लोगों ने एक
+कम्पनी में पैसे जमा किये। एक बड़ी कम्पनी थी, जिसका मैं नाम नहीं लूँगा, उसका
+degre रसूखदारों से है और वे अभी भी कम रसूखदार नहीं हुए हैं। फिर
+unnecessary वह बात हो जायेगी और बात निकलेगी तो दूर तलक जायेगी। मेरा
+
+सिर्फ इतना कहना है कि उसमें हुआ क्या, आज तक वे व्यक्ति नहीं पकड़े गये। मुझे
+
+--- Page 17 ---
+
+खुशी है कि आप कोशिश कर रहे हैं, लेकिन ये कोशिशें आपको दो स्तर पर करनी
+होंगी। पहला स्तर यह है कि आप जो एक instrument बना रहे हैं, यह instrument-
+जैसे आप स्वच्छता के लिए "TAA" कहते हैं, तो आपको यह भी तय करना होगा
+कि यह एक जनान्दोलन भी होना चाहिए।
+
+(2टी/वीएनके पर जारी)
+
+VNK-DPS/2T/3.25
+
+प्रो. मनोज कुमार झा (HATA) : आपको एक campaign चलाना होगा। इसमें फंसता
+कौन है? इसमें संभवतः हम और आप नहीं HA, बल्कि इसमें वह व्यक्ति फंसता है,
+जिसके अंदर आपने वे सपने बुन दिए हैं कि तुम भी ऊपर जाओ। चूंकि वह ऊपर जा
+नहीं सकता है, क्योंकि उसके लिए सीढ़ियां नहीं हैं, इसलिए चिट फंड उसको कृत्रिम
+सीढ़ियां प्रदान करती है।
+
+सर, इस बिल में एक anomaly है, माननीय मंत्री महोदय इसको देख लेंगे। यह
+anomaly ऐक्ट की है, हो सकता है कि यह उसकी नज़र में न आया हो। Original Bill 4
+3 (i) है, जब आप उसका अमेंडमेंट लाते हैं, तो उसमें एक जगह 25,000 है और यहां
+आकर यह एक लाख हो जाता है। या तो 25,000 सही है या एक लाख सही है, यह
+आपको तय करना होगा। इसमें एक दूसरी anomaly भी है।
+
+सर, मैं एक आखिरी टिप्पणी करूंगा, इस टिप्पणी को आखिरी ही समझिएगा।
+हुआ यूँ कि हमारी पॉलिटिकल लाइफ से भी चिट फंड वालों ने बहुत सीखा है। हम भी
+कहते हैं कुछ, देते हैं कुछ, दिखाते हैं कुछ और हमारे लोगों के पास वह चीज पहुंचती
+है, तो वे कहते हैं कि यह तो वह नहीं है, जो मेनिफेस्टो में कहा गया था। सर, चिट फंड
+
+--- Page 18 ---
+
+वालों ने हमसे बहुत सीख लिया। वे जान गए हैं कि जब वे मेनिफेस्टो का पालन नहीं
+करके अगली बार फिर जीत सकते हैं, तो मेरा भी कोई कुछ करने वाला नहीं है। यह
+वह चीज है, जो हम सबके लिए है। आज हो सकता है, लग रहा होगा कि मैं तंज में बोल
+रहा हूँ। मैं तंज में इधर के लिए भी बोल रहा हूं - हमने भी किया होगा, आप आज कर रहे
+हैं। इसलिए चिट फंड वालों पर तभी लगाम कसेगी, जब हमारे सार्वजनिक, राजनीतिक
+जीवन में भी जो हम कहें, वह करके दिखाएं। हम सब्जबाग न दिखाएं, क्योंकि सब्जबाग
+दिखाना सबसे आसान होता है। इसमें दिक्कत यह है कि चिट फंड वाले तो फिर भी
+इसमें पकड़े जाएंगे, लेकिन हममें से तो कोई पकड़ा नहीं जाएगा - दो करोड़ की
+नौकरियों के लिए कुछ नहीं हुआ! जय हिन्द, सर। (समाप्त)
+
+SHRI KUMAR KETKAR (MAHARASHTRA): Mr. Deputy Chairman, Sir,
+after a lot of discussions on this subject, the only point that we must identify
+is that despite knowing that it is a fraud, it is cheating, it is a crime, millions
+of people are still falling for it. Going by the numbers that are available,
+every ninth person in the country, almost 5 crores are victims of this fraud,
+of this chit fund fraud. We have to first find out as to why people fall for such
+things. As my colleague Manoj Jhaj/ just said, it is the Slumdog Millionnaire
+or Kaun Banega Crorepati की psychology है और यह जो pscychology हे, यह
+क्यों बनती है? यह psychology इसलिए बनती है, क्योंकि समाज में बहुत inequality
+है, समाज में बहुत poverty है और उस poverty और inequality से बाहर आने के लिए
+
+लोगों के पास एक ही रास्ता है और वह पैसा मिलने का रास्ता है। That shows that
+
+--- Page 19 ---
+
+our total economic system is failure. It is a reflection of social, economic
+and cultural deprivation. It is not only the uneducated poor and illiterate fall
+for it, even the so-called urban educated literate people also go for chit
+funds. The reason partly is that they are in need but it is also little bit of
+greed. Essentially, it is the need, of the service people, shop-keepers, small
+teachers, etc. in rural areas as well as the urban areas. That need can be
+satisfied only by having money. The point, therefore, is that it is a reflection
+of the economic crisis. After demonetization, hundreds and thousands of
+jobs were lost, hundreds and thousands of small and medium-scale and
+micro industries were closed, the workers as well as the shop-keepers and
+the industry owners were driven to the wall, they did not have money. Sir,
+you will notice that though we have been discussing the chit fund issue from
+982, the increase in chit fund frauds is only for last about 0 to 5 years,
+mainly, after the so-called philosophy of reckless liberalization. | think we
+have to differentiate between the reckless liberalization and the liberalization
+that was introduced. Reckless liberalization is the current philosophy,
+current economic practice. So, let us not forget that it is the current
+economic policies that bring about this fascination for chit funds.
+
+(Contd. By KSK/2U)
+
+KSK/RK/3.30/2U
+
+--- Page 20 ---
+
+SHRI KUMAR KETKAR (CONTD.): If these current economic policies are
+not reversed, this will continue. | think, it was German playwright, Bertolt
+Brecht, who said, “Earlier, there were robbers and dacoits; now we have
+bankers”. In India, we have the chit funds. It is the Robber Baron
+capitalism, as it was known, in the United States and in Europe. That
+Robber Baron capitalism is playing havoc with our economy and our people.
+To control this Robber Baron capitalism, we have to understand the
+capitalism itself because capitalism has failed to deliver, and Robber Baron
+capitalism has taken over and this Robber Baron capitalism means chit
+funds. When the banking system fails, moneylenders take over. |
+remember, during banks’ nationalisation, after the banks were nationalised,
+the moneylenders were the most unhappy people. Banks were nationalised
+and loan was available for the small business persons at four per cent rate of
+interest. It was known as differential rate of interest. At that time, it was
+possible for the poor people, the poor shopkeeper, the poor trader, the poor
+craftsman to take loan from the bank at low interest. Moneylenders were
+angry because of banks’ nationalisation.
+
+Today, again, thanks to the reckless liberalization, that moneylender is
+
+very happy because moneylender is also partly replaced by the chit fund
+
+--- Page 21 ---
+
+operators. Since every ninth or tenth citizen of the country is affected by the
+chit funds, it is necessary to find out what exactly is happening to the
+society and to the economy, and what economy is doing to the society. As
+Thomas Piketty famously observed, the main problem is not only poverty --
+it is, of course, there -- but the main problem is widening inequality in the
+society. In widening inequality, the people who are on the other end of the
+poverty or inequality, always feel that they must catch up with somebody
+who is on the other side which is better, which is richer. Therefore, they
+want to become rich quickly. Chit funds provide them a perfect opportunity.
+Therefore, it is necessary to change this psyche of the people, and the
+psyche of the people will not be changed by involving or appointing
+psychologists, but by changing our economic policies and our economic
+structure.
+
+If our PSUs are getting sold, essentially, that also means that the
+Government is participating in chit fund type of earnings. Chit fund type of
+earning is easy money. PSU sale is easy money for the Government, which
+is also bankrupt. So, the question is: how to avoid this bankruptcy.
+Therefore, the question is not amending the laws or amending the Bills with
+regard to chit funds. Changing semantics or calling chit fund by other
+
+names like fraternity fund and rotating fund will not help because changing
+
+--- Page 22 ---
+
+the name will not change the structure and the character of the economy.
+The structure and the character of the economy will be changed only if the
+policies, like demonetization, flawed implementation of GST and flawed
+policies in banking, are reversed. Therefore, understanding chit fund is not
+merely a question of how to amend the Bill and stop chit fund frauds, but
+how to fix the economy and how to fix the economic laws and how to fix the
+economic policies.
+
+Registered and unregistered chit funds, both are equally responsible
+because as we know many of the chit funds, which are under scan, are essentially
+the registered chit funds. Those registered chit funds are doing exactly the same
+things which unregistered chit funds are doing. Therefore, it is necessary to
+identify the main issue, and that is the economy. Stop the policies which actually
+drive people to the wall, drive people to fight the poverty, drive people to survive
+and for that survival, they need money and they go for chit fund frauds. Ten per
+cent of the people may be going on greed, but ninety per cent of the people go for
+need, and that need is not being satisfied by the current policies. It is necessary
+to fix the economy first. Thank you, Sir.
+
+(Ends)
+
+(Followed by 2W — DPK/DS)
+
+DS-DPK/3.35/2W
+
+--- Page 23 ---
+
+श्री शिव प्रताप शुक्ल (उत्तर प्रदेश) : माननीय उपसभापति जी, अभी चिट फंड पर
+बहस हो रही है। इसके पहले भी बहुत-से माननीय सदस्यों ने इस पर अपने विचार
+व्यक्त किए sl मान्यवर, कहने को तो इसमें छोटे-छोटे निवेशकों को ठगा गया है,
+लेकिन इस ठगने के क्रम में यह पूरा का पूरा तंत्र एक लाख करोड़ रुपये का हो गया।
+अगर पूरे तौर पर देखा जाए, तो यह एक लाख करोड़ रुपया बहुत ही छोटे-छोटे लोगों
+से लिया गया। यह कहीं रिक्शे वाले से लिया गया है, कहीं खोमचे वाले से लिया गया
+है, जिनके पास ये लोग प्रत्येक दिन जाकर वसूली करने का काम करते रहे हैं। गरीबों
+को देखते हुए ही भारत सरकार ने, माननीय नरेन्द्र मोदी जी की सरकार ने यह निर्णय
+लिया कि कैसे इनको बचाया जा सके। इसको दिनांक 2.3.20i8 को लोक सभा में
+पुरःस्थापित किया गया, दिनांक 27.4.208 को वित्त संबंधी स्थायी समिति को दिया
+गया और फिर समिति ने दिनांक 9.8.20:8 को चिट फंड संशोधन विधेयक, 208 के
+संबंध में अपना ८2वाँ प्रतिवेदन प्रस्तुत किया।
+
+ARTE, इसमें लोगों को लुभाने का काम किया जाता है। कुछ जमाकर्ताओं से
+यह कहा जाता है कि तुम स्वयं इसके सदस्य बनो तथा और भी नए सदस्य बनाओ।
+तुम्हें अपना हिस्सा तो मिलेगा ही, हम तुम्हें कंपनी की तरफ से कमीशन का एजेंट बना
+देते हैं, तुम्हें कमीशन भी मिलेगा। ग्राहकों को परिपक्वता अवधि पूरी होने पर ब्याज
+सहित पैसा देने की बात भी कही जाती है और उनकी ओर से यह कहा जाता है कि हम
+इस पर higher Brat ST जो नए निवेशक बनते हैं, उन निवेशकों के आधार पर
+प्रारंभिक निवेशकों को थोड़ा-बहुत भुगतान किया जाता है, फिर धीरे-धीरे उनके मन में
+
+लालच आता है और फिर वही निवेशक आगे कमीशन एजेंट के रूप में काम करते हैं।
+
+--- Page 24 ---
+
+ये पैसे विभिन्न स्कीमों के तहत लगाए जाते हैं और फिर इस पैसे को लगाने के क्रम में
+आगे बढ़ाया जाता है। इसमें कंपनी "ए-जमापत्र" शब्दों के आधार पर सेबी और
+आरबीआई जैसे नियामकों से बच सके, इसके लिए कार्य किया जाता है। फिर, जैसे ही
+पुराने निवेशकों की संख्या नए निवेशकों से ज्यादा होती है, वह कंपनी तुरंत भाग जाती
+है। इस तरह से वह कंपनी लोगों को धोखा देने का काम करती है।
+
+मान्यवर, आज स्थिति यह है कि केवल ओडिशा, पश्चिमी बंगाल, त्रिपुरा, इन
+सब राज्यों में १94 एजेंसियाँ काम कर रही हैं।
+श्री उपसभापति : माननीय शिव प्रताप जी, कृपया समाप्त करें।
+श्री शिव प्रताप शुक्ल : मान्यवर, अभी तो मैंने शुरू किया है।
+श्री उपसभापति : आपको छोड़कर अभी तीन और स्पीकर्स हैं और 7 मिनट का समय है।
+श्री शिव प्रताप शुक्ल : हमसे तो उन्होंने 0 मिनट बताया था!
+MR. DEPUTY CHAIRMAN: Your party's time is almost over.
+श्री शिव प्रताप शुक्ल : ठीक है, मान्यवर। अब मैं खत्म कर रहा हूँ।
+
+मान्यवर, Rose Valley ने क्या किया? उसने 75,000 करोड़ रुपये का बिज़नेस
+
+किया। उसने वापस कितना दिया? 20 करोड़ रुपये। ओडिशा की Seashore Group
+
+ने क्या किया? उसने ,500 करोड़ रुपये का बिज़नेस किया, जबकि उसने वर्ष 2008 से
+लेकर 203 तक के लिए केवल १0 करोड़ रुपये दिए। Artha Tatwa Group ने वर्ष
+
+200 से लेकर वर्ष 202 तक 500 करोड़ रुपये लिए, जबकि उसने मात्र 30 लाख रुपये
+
+--- Page 25 ---
+
+लौटाए। MPS Greenery Developers Limited ने वर्ष 200 से लेकर 203 तक 500
+करोड़ रुपये लिए और केवल 25 लाख रुपये लौटाए। ...(समय की घंटी)... Micro
+Finance Limited ने 500 करोड़ रुपये का बिज़नेस किया, जबकि उसने 20 लाख रुपये
+लौटाए।
+MR. DEPUTY CHAIRMAN: There are three more speakers apart from you
+and only six minutes’ time is left.
+श्री शिव प्रताप शुक्ल : मान्यवर, मैं यह इस नाते कहना चाहता हूँ कि श्री नरेन्द्र मोदी
+जी की सरकार ने तो पूरे तौर पर व्यवस्था की कि निवेशकों का पैसा बच सके, लेकिन
+यहाँ यह भी हुआ है -- अगर सत्ता में बैठे हुए लोग ही उन लोगों को संरक्षण देंगे, जो
+छोटे-छोटे निवेशकों का पैसा लेते हैं, तो मुझे यह कहने में बड़ा कष्ट होगा कि अगर
+मंत्री या मुख्य मंत्री ही इन चिट फंड के लोगों के समर्थन में धरने पर बैठ जाएँ, तो फिर
+इस लोकतंत्र का क्या होगा? यह लोकतंत्र तब तक सुरक्षित रहेगा, जब तक नरेन्द्र
+मोदी और इस सदन के लोगों के जैसे लोग रहेंगे, जो कहेंगे कि हम इन निवेशकों के
+साथ खड़े हैं, ...(व्यवधान)... ... (समय की घंटी)...
+श्री उपसभापति : धन्यवाद, शिव प्रताप शुक्ल जी। ...(व्यवधान)...
+श्री शिव प्रताप शुक्ल : मान्यवर, छोटे-छोटे लोगों को ऐसे लोगों से बचाना चाहिए, जो
+संवैधानिक पदों पर रहते हुए भी वैसे लोगों के साथ आकर खड़े हों। बहुत-बहुत
+धन्यवाद।
+
+(समाप्त)
+
+(2एक्स/एमज़ेड पर जारी)
+
+--- Page 26 ---
+
+MZ-GSP/3.40/2X
+श्री उपसभापति : माननीय दिग्विजय सिंह जी।
+श्री दिग्विजय सिंह (मध्य प्रदेश) : उपसभापति महोदय, मैं मूल रूप से इस बिल का
+
+विरोध करता हूं और इसलिए करता हूं कि जितनी भी चिट ths, पॉन्ज़ी the स्कीम्स
+चल रही हैं, ये केवल गरीबों की गाढ़ी कमाई लूटने का एक माध्यम हैं, इनकी ज़रूरत
+ही नहीं है। मेरा युवा मंत्री जी से अनुरोध है कि फाइनेंशियल इन्क्लूजन का एक
+comprehensive plan बनाना चाहिए। Self helo group के माध्यम से महिलाओं में
+बचत की प्रवृत्ति रहती है और उनमें जो internal lending होती है, उसमें 95 परसेंट
+रिकवरी है। मेरी आपसे यह प्रार्थना है कि आप जो अमेंडमेंट लाए हैं, इसमें subscriber
+के पक्ष में क्या बात कही है? Subscriber & पक्ष में जहां आपको insurance का
+प्रावधान करना था, जो रिकमंडेशन थी, आपने उसका प्रावधान नहीं किया है। आपने
+middle men, foreman की मदद की है कि आप पांच परसेंट से साढ़े सात परसेंट बढ़ा
+दीजिए। यह ढाई परसेंट किसकी जेब से जाएगा? यह सब्सक्राइबर की जेब से जाएगा।
+इसलिए मेरा मूल रूप से इस अमेंडमेंट का भी विरोध है और चिट the एक्ट का भी
+विरोध है और मेरी आपसे प्रार्थना है, मैं इतना ही कहना चाहता हूं कि इसमें इस देश के
+गरीब मज़दूर, डेली वेजेज़ वाले, ठेले वाले, सब्जी वाले और रेढ़ी वाले लोगों से लुभावने
+Tae करके उन्हें आकर्षित किया जाता है। वे हज़ारों करोड़ रुपये जमा करके भाग
+TY आज आपके जितने भी रजिस्टर्ड चिट hs हैं, उससे दुगने अनरजिस्टर्ड चिट he
+हैं। यह लगभग 35 हज़ार करोड़ रुपये से 40 हज़ार करोड़ रुपये का व्यवसाय है। यह
+किसका पैसा है? यह सारा पैसा ग़रीब मज़दूर का है, जिसके पैसे की लूट हो रही है।
+
+--- Page 27 ---
+
+मंत्री जी, इसको रोकने की आवश्यकता है। इसका कोई मतलब नहीं है। मेरी आपसे
+प्रार्थना है कि एक नया रास्ता दिखाइए। माननीय प्रधान मंत्री जी हमेशा कुछ न कुछ
+नया करते Sl अगर कुछ नया करना है तो इसमें कीजिए। आपको चिट ws वालों की
+मदद करने की क्या ज़रूरत है? आप कह रहे हैं कि वीडियो कॉन्फ्रेंसिंग करेंगे- आप
+वीडियो कॉन्फ्रेंसिंग कहां-कहां करेंगे? जो जमा करने वाला मज़दूर है, वह कौन सी
+वीडियो कॉन्फ्रेंसिंग में चिट उठाने के लिए आने वाला है? इसलिए मेरा सख्त विरोध है
+और मेरी आपसे प्रार्थना है कि कुछ नया कीजिए, ग़रीब के लिए, मज़दूर के लिए
+कीजिए। Comprehensive financial inclusion की एक पॉलिसी व प्लान बनाइरएं और
+self help group को प्रोटेक्शन दीजिए- आरबीई के श्र प्रोटेक्शन दीजिए और स्टेट
+गवर्नमेंट के श्र प्रीटैक्शन दीजिए, यही मेरी आपसे प्रार्थना है, धन्यवाद।
+
+(समाप्त)
+MR. DEPUTY CHAIRMAN: Now, Shri G.V.L. Narasimha Rao. Just one
+minute. Time left is five minutes, and, there are three more speakers from
+your party.
+SHRI G.V.L. NARASIMHA RAO: Sir, then, | would rather not speak.
+MR. DEPUTY CHAIRMAN: Please speak.
+SHRI G.V.L. NARASIMHA RAO: Sir, if | have to speak for one minute, |
+
+would say, ‘Thank You’.
+
+--- Page 28 ---
+
+MR. DEPUTY CHAIRMAN: Please take two minutes. ...(Interruptions)...
+Not five minutes. Time left for the Party is five minutes, and, there are three
+more speakers. Please take two minutes.
+
+SHRI G.V.L. NARASIMHA RAO: Sir, | don't think, | will be able to do justice.
+Several Members of my Party have spoken. So, | would rather not speak.
+श्री उपसभापति : मैं आपकी भावना को समझता हूं, किंतु समय का बंधन है, जिसका
+मुझे पालन करना है।
+
+SHRI G.V.L. NARASIMHA RAO: All the important points have been made
+by my colleagues.
+
+श्री उपसभापतिः आप अपनी बात कहें।
+
+SHRI G.V.L. NARASIMHA RAO: | will need, at least, three minutes that we
+get in Zero Hour.
+
+MR. DEPUTY CHAIRMAN: Please speak.
+
+SHRI G.V.L. NARASIMHA RAO (UTTAR PRADESH): Sir, hon. Members
+have said that they oppose this Bill because this Bill does not address the
+concerns of the poor. Let me tell you what our Government has done over
+the last five years. Sir, 37.5 crore Jan Dhan accounts have been opened
+and one lakh crore rupees have been deposited in these Jan Dhan
+accounts. These are the moneys which would otherwise have gone into the
+
+chit funds. You did not provide for this inclusion. We provided an
+
+--- Page 29 ---
+
+opportunity to the poor people to save their money safely in bank accounts.
+Sir, .7 lakh crore of rupees were deposited in bank accounts.
+
+With regard to Direct Benefit Transfer Scheme, we transferred 7.7 lakh
+crore of rupees in their accounts so that they can invest and they can keep
+this money in their bank accounts. Sir, chits are used mainly to take credit
+from other subscribers. So, under Mudra yojana, last year, we provided Rs.
+3.2/ lakh crore to six crore people.
+
+(Contd. BY YSR/2Y)
+
+YSR-DN/3.45/2Y
+
+SHRI G.V.L. NARASIMHA RAO (CONTD.): Each year we have provided
+more than three lakh crore rupees. So, in a way, we obviated the need for
+people to look for unsafe instruments of investment. Under various social
+security schemes, we have allowed farmers, the unorganized labour, to get
+pension of Rs.3,000 in future by contributing money on a monthly basis
+now. These are the schemes that we have announced to obviate the need
+for people to go into unauthorised, irregular and untrustworthy funds.
+Certainly, our Government has done what needed to be done. In various
+other Governments, we have seen how ponzi schemes have robbed the
+poor of their savings. The trust factor that Mr. Derek O'Brien was talking
+
+about is missing in West Bengal. That is the reason why thousands of
+
+--- Page 30 ---
+
+crores of rupees, which was poor people's money, were lost in Saradha
+scam. The poor people's money was lost in the Rose Valley Scam and in
+the IMA jewellery scam. We have had AgriGold scam in Andhra Pradesh. In
+all these cases, public was robbed of thousands of crores of rupees. This
+Government had brought a Bill last year. Only a few months ago, we
+legislated on the Banning of Unregulated Deposit Scheme, 209. This is to
+punish the people who indulge in financial frauds and crimes. We have
+actually made it punishable up to ten years. The present Government has
+ensured that the poor people of this country do not have to deposit their
+money in unsafe and irregular deposit schemes. We have also provided for
+the punishment to culprits and perpetrators of those crimes. And those
+who have not provided similar legislative framework for the poor in the past,
+| think, they have no basis to oppose it now. Thank you, Sir.
+
+(Ends )
+डा. अनिल अग्रवाल (उत्तर प्रदेश) : धन्यवाद, उपसभापति जी। मैं चिट फंड अमेंडमेंट
+बिल, 209 के समर्थन में बोलने के लिए खड़ा हुआ हूं। महोदय, वर्तमान में चिट फंड
+एक्ट, 982 के माध्यम से जो चिट फंड में अपना पैसा लगाते हैं, उनको रेग्युलेट किया
+जाता रहा है। यह देखने में आया है कि वर्तमान में जो कानून चल रहा था, उसमें जो
+छोटे-छोटे गरीब भाई थे, उनके हितों की रक्षा करने में वह सफल नहीं हो पा रहा था।
+इसीलिए माननीय नरेन्द्र मोदी जी की सरकार ने इसमें अमेंडमेंट लाने का प्रस्ताव किया
+
+--- Page 31 ---
+
+और उसी के बारे में हम लोग यहां चर्चा कर रहे हैं। मुझे पूर्ण उम्मीद है कि यह जो बिल
+है, इसमें जो प्रावधान किए गए हैं, उससे हमारे छोटे इनवेस्टर भाइयों के हितों की रक्षा
+जरूर हो सकेगी।
+
+महोदय, इस बिल में दो-तीन महत्त्वपूर्ण बातें हैं, जो अभी तक शायद वक्ताओं ने
+नहीं कहीं, जो मैं कहना चाहूंगा। इस बिल में जो व्यक्तिगत धनराशि लगाने की बात थी,
+वह एक लाख रुपये थी, जिसको बढ़ाकर तीन लाख रुपये किया गया है। यह
+आवश्यक था, क्योंकि अगर इसको नहीं बढ़ाते, तो लोग गलत तरीके से इस बढ़ी हुई
+धनराशि का उपयोग करते और वे उसको account for Fel करते। इसी प्रकार से जो
+कंपनीज़ थीं, जिनके लिए भी अभी तक 6 लाख रुपये की धनराशि का प्रोविज़न था,
+उसको 8 लाख रुपये तक किया गया Sl सरकार यह चाहती है कि जो भी इन चिट
+फंड कंपनीज़ में इनवेस्टमेंट हो, वह पारदर्शी तरीके से हो, न कि इसके पीछे किसी भी
+प्रकार का ऐसा लेन-देन हो, जो कि books of account में न आए। इसमें एक और
+अच्छी बात की गई है, हालांकि आदरणीय दिग्विजय सिंह जी ने उस बात का विरोध
+किया है कि इसमें हमारे जो बीच के कमीशन एजेंट हैं, उनकी जो कमीशन की धनराशि
+है, उसको बढ़ाया गया है। आप इसको बिचौलिए के रूप में न देखें, आप इसको इस
+प्रकार से देखें कि इसमें अच्छे लोग आएंगे। अगर धनराशि ठीक दी जाएगी, तो अच्छे
+लोग आएंगे और वे लोग इसमें mediator का काम करेंगे, जिनकी साख होगी और जो
+अपने बिज़नेस के साथ, अपने कार्य के साथ justification कर पाएंगे।
+
+(2Z/PRB पर जारी)
+
+--- Page 32 ---
+
+PRB-VKK/2Z/3.50
+
+डा. अनिल अग्रवाल (क्रमागत)ः मुझे लगता है कि जो भी amendments सरकार लाई
+है, ये स्वागत योग्य हैं। हमारे यहां चिट फंड की शुरुआत बहुत पहले हुई थी। पहले
+छोटे-छोटे मोहल्‍्लों में लोग इसे कमेटी के रूप में चलाते थे। उसमें कई बार उनका धन
+वापस मिलता था और कई बार नहीं मिलता था। इसी प्रकार से कुछ रिक्शावालों से
+पैसा इकट्ठा करते थे। ...(समय की घंटी)...सर, मैं अपनी बात एक मिनट में समाप्त कर
+दूंगा। इस प्रकार की जो धनराशि थी, वह इकट्ठा होती थी और बाद में उसका
+सदुपयोग भी नहीं हो पाता था और जो उनको investment के समय रकम वापस करने
+का वायदा होता था, वह भी नहीं हो पाता था। मुझे लगता है कि सरकार जो
+amendment लाई है, इससे पारदर्शिता बढ़ेगी। इसमें एक important बात यह है कि
+जो minutes हैं, उनको अधिकतम दो दिन में साइन करना होगा और video
+conferencing के माध्यम से भी इसमें कार्यवाही होगी। मैं सरकार के इस बिल का
+समर्थन करता हूं और मेरे जो साथी विपक्ष में बैठे हैं, मैं उनसे भी अनुरोध करूंगा कि वे
+इसका समर्थन करें, धन्यवाद।
+
+(समाप्त)
+डा. अशोक बाजपेयी (उत्तर प्रदेश) : मान्यवर, कहने को चिट फंड बड़ी छोटी सी
+रकम है, लेकिन बिहारी के दोहे की तरह -
+
+"सतसैया के दोहरे, ज्यों नावक के तीर,
+देखन में छोटे लगे, बेधे सकल शरीर I"
+
+--- Page 33 ---
+
+ये छोटे-छोटे निवेश गरीब परिवारों के लिए एक बड़ा आधार थे। जब योजनबद्ध
+ढंग से उन्हें कोई बड़ा काम करना होता था - बेटी की शादी या व्यापार या कोई ऐसा
+कार्य, तो वे अपनी छोटी-छोटी पूंजी अंशदान में देते थे। इस तरह से चिट फंड के
+माध्यम से जब कभी उनका नम्बर आता था, लॉटरी में या उस तरीके से, जो भी पद्धति
+होती थी, उसमें उनका नाम निकलता था, तब उनको एकमुश्त धनराशि मिल जाती थी,
+जिससे वे अपना कारोबार चलाया करते थे। यह हमारे छोटे व्यापारों के लिए, छोटे
+लोगों के लिए, छोटे निवेशकों के लिए एक बड़ा माध्यम था। इस तरह की सुविधाएं
+उनको बैंकिंग के माध्यम से नहीं मिल पाती थीं। अपना योगदान देकर अपना ही पैसा
+समय पर उनको मिल जाता था। इस कारण इस चिट फंड की बड़ी स्वीकार्यता थी और
+इसकी आवश्यकता भी थी, लेकिन इसके नाम पर जिस तरह से लूट हुई और 2073 में
+एक बड़ा मामला प्रकाश में आया, जब शारदा चिट फंड घोटाला हुआ। उत्तर प्रदेश में
+सहारा चिट फंड घोटाला हुआ। जब हजारों करोड़ के घोटाले उजागर हुए, जहां
+जनता की गाढ़ी कमाई का और गरीबों का पैसा, जो धीरे-धीरे छोटी-छोटी पूंजी के
+माध्यम से इकट्ठा होता था, उनमें हजारों करोड़ रुपये के गबन हुए, तब सारे देश का
+ध्यान इस ओर गया। हमारी सरकार ने इस संबंध में कानून बनाने का निर्णय लिया कि
+इसको कैसे विनियमित किया जाए, जिससे इसमें लूट-खसोट और गरीब लोगों की
+गाढ़ी कमाई की लूट न हो सके। इसके लिए 20:8 में पार्लियामेंट में विधियक लाया गया
+और वह सुविचारित ढंग से लाया गया। इसके लिए एक बड़ी टास्क फोर्स बनाई गई,
+एडवाइज़री कॉउन्सिल बनाई गई और तमाम विद्वान लोगों ने सलाह दी कि इसको
+किस तरीके से regulate किया जाए। उसके बाद पार्लियामेंट में विधियक आया, फिर
+
+--- Page 34 ---
+
+पार्लियामेंट ने इसको फाइनेंस की स्टैंडिंग कमेटी को भेज दिया और उस कमेटी ने इस
+पर विचार किया। तब तक लोक सभा का विघटन हो चुका था। अब यह विधेयक
+दुबारा लोक सभा से पारित होकर राज्य सभा में आया है।
+
+मैं समझता हूं कि चिट फंड की जो आवश्यकता है, उसकी जो निरंतरता है, छोटे
+लोगों को उसकी बड़ी जरूरत भी है, उसे विनियमित किया जाए, उसमें लूट-खसोट के
+रास्ते बंद किए जाएं। राज्य सरकारों को भी उसके लिए अधिकार दिए गए हैं कि वे भी
+इस पर अंकुश लगा सकें और इसकी निगरानी कर सकें कि उनके यहां कौन-कौन सी
+चिट फंड कंपनियां इस तरह से पंजीकृत हैं। इसमें अंशधारकों के साथ-साथ उन
+कंपनियों के लिए, जैसे अनिल जी ने कहा, व्यक्तिगत मामलो में एक लाख से बढ़ाकर
+तीन लाख तक की व्यवस्था की गई है और फर्म के लिए 6 लाख से बढ़ाकर 8 लाख
+तक की व्यवस्था की गई है, जिसे वे इकट्ठा कर सकते हैं। इसके साथ-साथ जो इस
+चिट the society के मुखिया होंगे, उनको 5 परसेंट की जगह 7 We कमीशन की
+व्यवस्था की गई है। यह सरकार की मंशा है, इससे हम छोटे निवेशकों को लाभ दे
+सकेंगे। छोटे-छोटे जरूरतमंद लोगों की, छोटे व्यापारियों की समय पर सहायता हो
+सकेगी। ...(समय की घंटी)...इसीलिए यह चिट फंड का विधेयक लाया गया है। मैं
+समझता हूं कि आज समय की आवश्यकता है और हमारे देश की जिस तरह की
+अर्थव्यवस्था है, उसमें और साथ ही ग्रामीण अर्थव्यवस्था में भी इसकी बड़ी उपयोगिता
+है। इसको दृष्टि में रखते हुए यह बहुत ही सुविचारित और विधिक ढंग से तैयार किया
+गया विधेयक है। इसमें उन तमाम चीज़ों का ध्यान रखा गया है, जिनके माध्यम से
+गरीबों के पैसे की छीजन होती थी, इसमें उनको रोकने के उपाय दर्शाए गए हैं।
+
+--- Page 35 ---
+
+इसलिए मेरा सदन से भी आग्रह होगा कि इस विधेयक को सर्वमत से पारित करें,
+जिससे यह छोटे लोगों का सहारा भी बन सके, उनके साथ किसी तरह की धोखा-धड़ी
+न हो सके और उनका पैसा न डूब सके। आपने मुझे बोलने का समय दिया, आपका
+बहुत-बहुत धन्यवाद। (समाप्त)
+
+(3//095 पर जारी)
+
+-VKK/BHS-GS/3A/3.55
+
+वित्त मंत्रालय में राज्य मंत्री (श्री अनुराग सिंह ठाकुर) : धन्यवाद उपसभापति जी। मैं
+सबसे पहले तो सभी माननीय सांसदों का आभार प्रकट करना चाहता हूं, (SMA the
+Chit Funds (Amendment) Bill, 209 पर अपने बहुमूल्य सुझाव भी दिए और समर्थन
+भी दिया | देश के गरीबों को इस योजना के माध्यम से कहीं न कहीं एक ऑप्शन मिलता
+el यह उनके लिए एक source of finance भी हे और एक source of saving भी हे |
+यह क्यों source बना? क्योंकि शायद वर्षों तक एक बड़ी कमी banking Aa में रही
+होगी, वह भी इसका मूल कारण रहा होगा, उसके बारे में विस्तार से मैं बाद में बात
+करूंगा।
+
+माननीय उपसभापति जी, Chit Fund Act, 7982 में बदलाव लाने की
+आवश्यकता इसलिए भी पड़ी - यहां पर माननीय सांसदों ने बहुत सारी बातें कही हैं कि
+गरीब आदमी जिस बात को सोचकर इसमें पैसा लगाता था, वह कहीं न कहीं विश्वास
+में पैसा लगाता था, लेकिन जब पैसा लेने का समय आता था, तब वे कम्पनियां भाग
+जाती थीं। लेकिन सारी बातों में मुझे एक समस्या देखने को मिली है, एक बात का
+अभाव मैंने इस सदन में भी देखा और दूसरे सदन में भी देखा कि कहीं न कहीं
+
+--- Page 36 ---
+
+unregulated deposits, ponzi scheme और chit fund में हम अंतर नहीं समझ पा
+रहे हैं। हमने पिछले सत्र में ही unregulated deposit scheme के banning पर एक
+बिल, Bann ing of Unregulated Deposit Schemes पास किया था, सारे सदन ने
+
+आम सहमति के साथ उसे पास किया था। वह भी गरीब, gullible इन सब लोगों के हित
+में किया था और आज भी वही मंशा मैं यहां पर देख पा रहा हूं कि जिस तरह से यह
+बिल लोक सभा में पास हुआ, उसी तरह से यहां भी सब लोग गरीब के हित में निर्णय
+करना चाहते हैं। आखिरकार हमने इस बिल में किया क्या है? भट्टाचार्य जी ने मुझसे
+शुरुआत में ही कहा कि इसको आप सेलेक्ट कमेटी में भेजिए। सर, आखिरकार एक
+गरीब की आवाज कब सुनी जाएगी? एक तरफ हम कहते हैं कि हजारों करोड़ का
+उसके साथ घोटाला हो गया और दूसरी तरफ हम कहते हैं कि कानून बनाने में थोड़ा
+और इंतजार किया जाए। इसमें मेरा मानना यह है कि Key Advisory Group पहले
+बनाया गया, उसने अपने सुझाव दिए - ऐसा प्रस्ताव उन्होंने किया था कि compliance
+का burden भी ज्यादा न हो और chit fund के जो subscribers हैं, उनके धन को भी
+सुरक्षित रखा जाए। इसमें उनकी भी safety, security की बात कही गई है। जब
+Standing Committee on Finance ने अपनी 20di Report में मत दिया, तब भी
+उन्होंने कहा कि एक मजबूत कानून को बनाने की आवश्यकता Sl जो उन्होंने सुझाव
+दिए और Action Taken Report के बाद उन्होंने 35वीं Report में जो कहा, उन सब
+को ध्यान में रखकर, इस बिल को बनाकर, हम आपके बीच में लाए हैं। अब इसमें key
+points क्या हैं? 200। का जो inflation rate है, हमने उसको देखकर तब से इसको
+
+calculate किया है। हमने जो individuals हैं, उनके लिए एक लाख से बढ़ाकर तीन
+
+--- Page 37 ---
+
+लाख रुपये की limit की है और firms के लिए छह लाख रुपये से बढ़ाकर अठारह
+लाख रुपये की limit कर दी है और इसको inflation rate के साथ जोड़कर ही बढ़ाया
+गया है। माननीय दिग्विजय सिंह जी ने कहा कि पांच परसेंट से बढ़ाकर आपने सात
+WUC कमीशन foreman का कर दिया है। यह इसलिए जरूरी हो गया था, क्योंकि
+इसकी 982 के समय से limit तय थी | इसकी जिस तरह से compliance पहले के
+हिसाब से बढ़ी है, उसको शत-प्रतिशत पैसा जमा कराना पड़ता है, ताकि आपके जितने
+भी investors हैं, investors means जितने भी subscribers & - मैं इसको थोड़ा और
+विस्तार से बताता हूं कि जो unregulated deposit है, जिसके बारे में हम बात करते थे,
+जिसके बारे में माननीय सदस्यों ने deposit कराने की बात कही, इसमें deposit की
+बात नहीं है - यह subscri ption based हे, इसीलिए यह उससे अलग है। आपको
+regular interval पर पैसा देना है, उसकी chit निकाली जाती है and there is a share
+of discount और वह maximum share of discount 40 परसेंट है, उससे ज्यादा नहीं
+जा सकता। वह share of discount जो है, वह subscriber के बीच में proper बांटा
+जाता है।
+
+(RPM/3B पर जारी)

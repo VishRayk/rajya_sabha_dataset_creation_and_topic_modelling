@@ -1,0 +1,2 @@
+2025-11-01 16:19:08,112:INFO:Started Multilingual Speech Analysis Pipeline
+2025-11-01 16:22:47,675:WARNING:Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`

@@ -1,0 +1,997 @@
+)
+SHRI MD. NADIMUL HAQUE (WEST BENGAL): Mr. Vice-Chairman, Sir, |
+thank you for giving me the opportunity to speak on the Railway Budget.
+Sir, Urdu Poet, Mirza Ghalib, has said, and | quote:
+"तेरे वादे पर जिए हम, तो ये जान झूठ जाना,
+कि खुशी से मर न जाते, अगर ऐतबार होता।"
+ऐसा लगता है कि यह रेल बजट एक ऐसी ट्रेन है, जिसके departure से पहले ही
+लेट होने की घोषणा कर दी गई है। Sir, the Indian Railways has played a critical
+role in the social and economic development of the country by ensuring
+access to cheap and affordable public transport for the masses. Moreover,
+Sir, it has grown significantly and is among the largest networks in the world.
+लेकिन सर, जैसा मैंने कहा कि इसमें बहुत सारे वादे किए गए हैं और जब वादे पूरे नहीं
+होते हैं, तो काफी तकलीफ होती है। रेलवे की तरफ से अभी तक पैसेंजर ट्रैफिक और
+नंबर ऑफ रूट्स में भारी इजाफा हुआ है, लेकिन इसके साथ-साथ कदम से कदम
+मिला कर चलने में हमारा infrastructure कामयाब नहीं है। देखा जाए, तो आज़ादी के
+बाद रेलवे में 40 हजारूट किलोमीटर का इजाफा हुआ है, जबकि इसी दौरान चीन में
+50 हजारूट किलोमीटर का इजाफा किया गया है। पिछले तीन दशकों में double या
+multiple ट्रैक 52 फीसदी बढ़ा है, इसके बावजूद 2074-25 H overall रेलवे में सिर्फ 30
+फीसदी ट्रैक ही double या multiple किए जा सके Sl सर, growth की इस धीमी
+रफ्तार की वजह से आज रेलवे एक saturation point पर पहुँच गई Sl 7,279 सेक्शंस
+में सिर्फ 40 फीसदी ट्रैक ऐसे हैं, जो सौ फीसदी line capacity utilization G ज्यादा पर
+चल रहे हैं। यहाँ तक कि 80 फीसदी ट्रैफिक सिर्फ 40 फीसदी ट्रैक तक ही महदूद है।
+इसका नतीजा यह हुआ है कि हर जगह congestion है, लिहाजा न नई गाड़ियाँ शुरू
+की जा सकती हैं और न ही मौजूदा ट्रेनों की रफ्तार बढ़ाई जा सकती है।
+
+सर, हम स्मार्ट सिटीज़ की बात सुनते आ रहे हैं, लेकिन अब रेल बजट में स्मार्ट
+ट्रेन की भी बात कही गई है। मंत्री जी स्मार्ट्रेन चलाना चाहते हैं, जिनमें कुछ खास
+सहूलियतें होंगी, जैसे कि bio-toilets, vending machines, accessible dustbin,
+Rel उन्होंने सीनियर सिटिजन्स का ख्याल रखते हुए उनका रिजर्वेशन कोटा
+पचास फीसदी बढ़ा दिया है और कहा है कि लेडी मुसफिरों की सुरक्षा को भी ध्यान में
+रखेंगे। उन्होंने कहा कि e-ticketing system को improve किया गया है और अब
+2,000 की जगह 7,200 टिकट्स प्रति मिनट फरोख्त किए जा सकते हैं। प्रभु जी ने
+‘Clean My Coach’ service शुरू करने का वादा भी किया है और उन्होंने कहा है कि
+हम अगले दो साल में स्विस चैलेंज मॉडल के तहत चार सौ स्टेशनों में पीपीपी मोड के
+जरिए सुधार लाएँगे। सर, यहाँ पर एक clarification की जरूरत है। पिछले साल
+इन्होंने चार सौ स्टेशनों को "आदर्श स्टेशन स्कीम" के तहत आदर्श स्टेशन बनाने की
+बात कही थी। अब ये नए चार सौ स्टेशंस हैं या वे ही चार सौ स्टेशंस हैं, मुझे यह पूछना
+है? लेकिन यहाँ यह कहना जरूरी है कि पीपीपी मोड अब तक बहुत ज्यादा कामयाब
+नहीं रहा है, लिहाजा रेलवे को इस साल पीपीपी मोड से आमदनी होगी, यह तय नहीं
+किया जा सकता है।
+सर, पिछली बार भी कहा गया था कि चार सौ स्टेशनों पर वाई-फाई की सुविधा
+दी जाएगी और इस साल एक सौ स्टेशनों पर वाई-फाई की सुविधा देने की बात कही
+गई है। मुझे लगता है कि यह प्रपोजल भी लगभग एक ही है।
+
+
+SCH
+
+श्री मो. नदीमुल हक (HAMA) : सेफ्टी इश्यूज पर कहा जा सकता है कि पिछले साल
+की बनिस्बत इस साल 20 फीसदी हादसे कम हुए हैं। यह अच्छी बात है कि मंत्री जी
+साबिक़ वज़ीरे रेल, ममता बनर्जी के विज़नको लागू करके, सारे unmanned
+railway crossings पर गैंगमेन को बैठाकर, Mission Zero Accident में कामयाबी
+हासिल करना चाहते हैं। SSA VSH roll-on and roll-off की बात भी कही है, यह भी
+Vision 20-20 में ममता बनर्जी जी ने ही कहा था। इसके लिए मैं उनका धन्यवाद करता
+el
+सर, यह सब तो ठीक है, लेकिन उन्होंने अपनी स्पीच में यह वाज़ेह नहीं किया कि यह
+सब होगा कैसे? उनके पास कोई कंक्रीट प्लान नहीं है, ऐसे में रेलवे के प्रोजेक्ट्स
+इम्प्लिमेंट कैसे होंगे? माना जा रहा है कि Seventh Central Pay Commission की
+
+रिकमडेशंस लागू होने के बाद रेलवेज़ के pay and pension के खर्च में १9 फीसदी
+इज़ाफा होगा। यह तो प्रोजेक्शन है, लेकिन जब पिछली बार Sixth Pay Commission
+
+लागू किया गया था, असल में देखा जाए तो वह आंकड़ा 32 फीसदी पर जाकर रुका
+
+था।
+छीन O yga le A जी पल pie अर ete 2 8”
+"Wigs lie! दी tle ८ ye “न gd AS
+wt cle + अकसर BS Os पर एसी जार BI Ga dy त२ AS _र ES Ld
+seach ० Si gS SIS iy Sy
+
+Sir, the Indian Railways has played a critical role in the social and economic
+development of the country by ensuring access to cheap and affordable
+public transport for the masses. Moreover, Sir, it has grown significantly and
+is among the largest networks in the world.
+eae 9a 25 up 25 8 2 re 5 2 ke Se Ue Ul ASUS 25 Os Le Ce I
+own SG Gel ps Gob Se shy प्र he HIS AIS Scop Die Ud 2
+न ald ngile: agile ES Ul OSGI नर जि Le! Cole Ue Gs 2 Cl सन 23 Sas
+Soll i pile San नर 37 Gd पाल कद full ail Iles ue pile SLs ad
+
+50 Use Cae Gl99 el San पर जि तीज IS jie gS Gy) 3 30 0 Ue 2 phy जे
+52 Sasi एन जीन b JS Ce U stiles Cui ees "27 LS US Adio! IS fie जद Gy) 232
+
+gad 30 pe दर 2 shy Sloss) Use 2074-5 duash -S ठग पर Wp अर
+nas ७ Uy as Ul कर nis S ce नाग Se नि DS dee Sh bb JS वर Sa
+>> oe Sas 29 -2 SS aie » saturation point SY! 2 sky <i ps
+११२2 = line capacity utilization Grad ss son ul Sof जन Gulla
+“2 39 gt SS Gated 40 Ca pre Ka पे Gitte 8058 - Ole सर 2) de
+ऊ F504 GOSS CE A Nd «congestion Ss 20 S 22 le ae a IS Ul
+"२ Sule le FU) CS ust ०399 छह 3 ol on aa
+
+Cs lau) Us Css hy ol Gl ‘—o २: oN Gui (5 Bre Cs lau) तर su
+428 Ux OF son ale We एक Cla! Ge Gots - 2 GB GS Sb Ge S oi
+accessible dustbin «cde Situs «Obi gol S ous Sig एंव नि Geld
+ile US brs dy IS ol pi हर) SUS WS Goi jee is 5 Ugh न nes
+ZS (2७६) Ue OLS Gee S Glia CS Us rile GAY AS US 55) 2 Lal jp Ged
+M559 Ke GS ये अत Gl 5 22 US 5 uel उप हनन OSS GI SUS 23 Ul
+Clean my Coach 23 जे 36२ 2 -un ABule DS Gh, Ge ७5. OS 7200
+Use Sle 59 LIS ar nS 22 US 23 Us) 23 22 US gs one 9 IS DS ट 9b Uy
+OLY lass pw) — 5 90 titi Us CU piel न Oa a5 — als gis Ut pus
+
+
+ee Oe «2? Us) छीन leas रे 9 GS CS IS SUI Le Ube पिन
+Ol od CoS GL ७ 9 (bts) OS jal Gad Saal til Gh alt? 6S & gids
+
+Ula Ou tn कह बुर — Sou Cpt ps _)-> og lu On (plait ps _2> _) a
+2 shy lad sb) Gad Gills onl Ge SIS रे eae 2 Boyne lS
+en CEN us OHA —_ nw «gg (gital ce liS 5 90 wu Sls cpl 9
+cole छ Gl yes फर ld ly रे Ushi) जन le SLE LE US Ge Ob Ghee 2
+PANES (gas 20 She Gul Gus a 8 dls ex nS a US La Us A 5 ul colds
+एज Fy ag “ ah ee ch) 259 Gels Ga Got SS 2 OL Gel तर रे “97 AS
+Zs « SS SY 5S 44 Sunmanned railway crossing cis" «Sle ६ Gye" SAS 22
+
+-भेन्ठ 92 33 ol 3 2 Sal 23 seth ने le LS eels lads Ge (SS 5
+
+_ wl td US st os छनि-2२ Lee Ube oii 93 ~ ti g ORs ai + a ts oe OLS
+
+न GOS al gaa IS छठ Uae il
+Gas nr पर Cad eels तने ee eel जी 2 Usd! OSG! पर Sag gh as a 6 ps
+cole! Ue ge 2 shy Une “री 2 Und OG GSS 3S UH ES Gl MWS 5: nS
+ae < pig SY GAGS) US एक 3 Url SC Dol le Lh है के DS Gin
+6 OSes ऊी ते lS तन Guei १9 Ux god -S pay and pension -S 22592
+32 N53) ०७ gh Lila SX pe eal cL LE LS SY Goes 2 pee Ob जाकिर Ge ot!
+
+Agi lS) Sle 9p Gras
+
+Similarly, for new lines, the provision for the next year is Rs. 75,586
+crores, up 75 per cent over the Revised Estimate for 205-6, and much
+higher compared to the Budget Estimate of Rs. 2,830 crores. The total
+working expenses of the Railways are budgeted at Rs. ,74,046.29 crores
+
+during 20I6-7, up from Rs. 7,46,055.60 crore in 2075-6, that is, roughly
+9.] per cent, the highest year growth in the past three years. Sir,
+at the same time, the gross traffic receipts in 20I5-6 have been short by
+Rs. 5,, aS compared to the Budget target of Rs. ,83,578
+crores, which is a shortfall of around 8.5 per cent. Both passenger and
+goods traffic have performed below expectations. The freight earnings have
+been impacted by low demand from the core sector due to improved and
+better priced road transport. Therefore, the question arises as to how the
+Minister expects to meet the demand of expenses for the ambitious projects
+laid by him in the Budget, as they would require a massive amount of
+
+revenue.
+
+Sir, the Railways has signed an agreement with the LIC, wherein an
+amount of one lakh crore rupees would be at the disposal of the Railways,
+but, at the same time, it would also leave the Railways debt-stressed.
+
+Therefore, it would not be incorrect to say that the Minister has tried to
+camouflage the risk prevailing over the sector due to the increase in
+expenses as well as shortfall in the revenue of the Railways. सर, मुझे एक
+ख़दशा है कि अगर बजट में दिए गए प्रोजेक्शन में कमी रह गई, जिसके होने की
+संभावना ज्यादा है, तब RT होगा? ऐसे में पैसेंजर किराए में SoH नागुज़ेर हो
+
+जाएगा।
+(लि ¢ हि ० कि Ua टन >> 9 22 ८ _ UA Cis Ss nS a eS Su] on ee oe
+> 6G ralial (prs IS ee Us “न! C6 53 us 4 ‘3 ols} andl .S ox —
+
+IS ile 5
+The chances of an increase in the fares are high, particularly in the
+absence of proper commercial accounting principles. The operating ratio is
+projected at 92 paise to the rupee, but is expected to cross i00 per cent, or
+by some estimates, even 0 per cent. Moreover, the increase in fares for
+passengers and freight would happen in the face of a decline in fuel
+expenses from 75 per cent to 2 per cent from a year ago. Sir, ideally,
+instead of the fares being kept stagnant in the Budget, they should have
+been reduced.
+रेल मंत्री इज्जत की बात करते हैं, उन्होंने कुलियों के लिए बीमे की बात कही है
+और कहा है कि अब उनको सहायक, यानी Assistant के नाम से जाना जाएगा। भाई,
+जिनको आप सहायक बना रहे हैं, वे तो कहते हैं कि नामें क्या रखा है, काम तो हमें
+वही करना Vl असल इज्जत तो हमारी साबिक़ रेल मंत्री और मग़रिबी बंगाल की
+मौजूदा सीएम, ममता बनर्जी ने ग़रीबों को दी थी, जब उन्होंने 'इज्जत टिकट' शुरू
+करके गरीब, मज़दूर, किसान और household help को बहुत बड़ी राहत दी थी। मैं
+चाहूंगा कि प्रभु जी भी इस सुझाव को संजीदगी से लें और दोबारा 'इज्ज़त टिकट' को
+
+गरीबों तक पहुंचाएं।
+tS GL LS pan il ES 08 09 sop 226 Gb US था je न 222
+
+a) I ale Ue नह ES Sil Gi Su SS GI GAS 2 US 29 2
+जी AlS पर US) US Ups el S Un 4S डी १३ tun py ly Sule GIS Ge «lle
+orga 90 6S SEY yee 5! Ge Tay Gols Sole si Ge del नर US oy Ue
+
+r | wie | | . . ” . दि . 4
+SS & 92: ESS je a os oe ow S Ose 2 जनि ४ les valle
+SS () नि Ue ei G2 Sly Gh Ge SS पास ही gs Gash 29 टीजर «99 je ye
+S33 : Vash oie! ८... .
+किए ose § GSS je वजन 29 Ud ps Sais 8 gleae +l Ge नि 367 22
+
+s Lis .
+Ox ” “a ry
+
+
+
+
+
+।(5(-?
+
+SHRI MD. NADIMUL HAQUE : Now, | would like to mention
+about Bengal. Another significant point, that has been left unaddressed in
+this Budget, has been inadequate funding provided to West Bengal; that
+serves as a gateway to the entire North-Eastern Region of the country. The
+Budget expectation for the State of West Bengal has been a big zero. The
+inadequate funding will stall many ongoing and future projects of the
+Railways in the State. Presently, Sir, North Bengal Railways are going
+through a lot of pressure due to a large number of long-distance trains.
+
+However, the Railway Budget has left this point untouched.
+Along with that, Sir, the long-sought solutions in electrification,
+subsidy and maintenance expected from the Ministry came to an end with
+no specific announcements. It is also pertinent to mention that the
+Darjeeling Himalayan Railway, in North Bengal, was declared a ‘UNESCO
+World Heritage Site’ in 7999 and it is the second railway to be given such
+recognition. However, this Railway Budget has not offered anything to bail
+itself out of the financial and infrastructural crisis.
+
+Moreover, Sir, the progress of Uttar Banga Railway Factory to be
+established in Jalpaiguri is being done at a very slow pace. The Railways, in
+collaboration with RINL, had to establish a wagon factory. However, till
+date, there has been no satisfactory development on this project. It has to
+be mentioned that this project will not only be beneficial for the Railways but
+also for the economic development of the region.
+
+सर, मंत्री जी ने फ्रेट GIRS की बात की और दो बार खड़गपुर का नाम लिया,
+तो ऐसा लगा कि शायद इस बजट में मगरिबी बंगाल के लिए भी कुछ तो होगा। लेकिन
+जब ठीक से बजट डॉक्युमेंट की जाँच की तो पता चला कि दोनों कॉरिडोर्स, मुम्बई टू
+खड़गपुर और विजयवाड़ा टू खड़गपुर, खड़ग पुर में आकर खत्म हो जाते हैं। मैं जानना
+चाहता हूँ कि इन कॉरिडोर्स को आप कोलकाता तक क्यों नहीं ले जा रहे हैं?
+
+I Laas) के दरों a IS) 98 34S UL 59 33 GS GL GS 5 AIS Gd 3 Ge छवि बलि
+Gia 2 Sagi cs OS IS 5 करे Gee 2 ES SIS: Cs Ue Gis Gul Ld 2S
+aos 29 258 हो जिन (ey ANS Usiga AS US AE gd CS ile CS Ging SI5
+
+O) wS Us पिन Wa एक cn Dil ss ak US) Ge pS eS SS दो ०33
+* S53 G 7 L
+
+fox ole 2] ud U8 SG US Gl S§ Uy SIS
+
+Sir, | have just mentioned the unfinished projects of West Bengal. सर, HIS
+प्रोजेक्ट्स हैं --ox Ses ह «4 Noapara Rake Rehabilitation Facility;
+Coach Manufacturing Factory at Kanchrapara; Centre for Excellence for
+Wagon Prototyping at Kharagpur; Captive Thermal Power Plant in Purulia;
+Coach Mid-Life Rehabilitation Workshop in Adra; Rail Axle Manufacturing
+Factory at Jalpaiguri; Electronic Signal Production unit at New Cooch Behar;
+and, Wagon Component Factory at Jellingham. (Time bell) सर, मेरी पार्टी से
+अभी और कोई नहीं है। मैं ही हूँ। ७? oe - एल ce! AS 23 न SG Go धन
+
+न
+
+उपसभाध्यक्ष (डा. सत्यनारायण जटिया): अभी आप ही हैं, परन्तु मेरे पास दो स्पीकर्स
+
+के नाम हैं।
+
+श्री मो. नदीमुल हक: सर, जितना समय बचेगा, उसमें वे बोलेंगे। ...
+
+अगर नहीं बचेगा, तो नहीं Set... (AA)...
+
+U3 8) Blac 8 als १३ एल Cul IS as Cds पिन बन पल्‍िनी agai dee Glia
+Clslae.. § ales Und 9 lS “रे?
+
+उपसभाध्यक्ष (डा. सत्यनारायण जटिया): आपके लिए 2 मिनट हैं और दूसरे स्पीकर
+
+के लिए i0 मिनट का समय है।
+श्री मो. नदीमुल हक: सर, मुझे इजाज़त दीजिए।
+~ a पा नि pgs न (pall aga tee Glin,
+उपसभाध्यक्ष (डा. सत्यनारायण जटिया): दूसरे स्पीकर बंदोपाध्याय जी हैं।
+श्री मो. नदीमुल हक: सर, अगर टाइम नहीं बचेगा, तो नहीं बोलेंगे।
+नर od एस जी lS as एन ail 8) बन spall लगी कि Gills
+उपसभाध्यक्ष (डा. सत्यनारायण Vea): नहीं बोलेंगे, तब ठीक है।
+SHRI MD. NADIMUL HAQUE: Sir, then | would like to mention about the
+failure of co-operative federalism, especially in the case of Bengal and Delhi.
+Another significant point, which has not been addressed till date, is the
+effective co-ordination between the Railways and the State authorities. This
+is particularly important to avoid incidents such as the incident that
+happened in Shakurbasti, wherein ,
+six baby lost his life. The Railways authorities, much less
+coordinated, did not inform the relevant State Government authority before
+carrying out the demolition. Similarly, in West Bengal, in 200, vast Railway
+settlement area of Kharagpur was incorporated under the Kharagpur
+Muncipality. Presently, eight municipal wards exist under the Railway area,
+which amounts to half of the prime city area of Kharagpur. However, the
+
+Municipality and elected Councilors of these wards face numerous problems
+due to non-cooperation of the Railway authorities. They do not permit the
+construction of garbage vat, water tanks and development of slums within
+these areas. Further, they do not maintain proper roads and street lights on
+Railway roads which lead to frequent accidents and criminal activities in this
+area. This lack of co-operation infringes upon the spirit of cooperative
+federalism that would, otherwise, require a more conciliatory approach, a
+coordinated solution and efforts to be implemented. This area needs to be
+intervened and corrected with immediate effect.
+
+|, including railway
+lines in the State of West Bengal are in an unclean, filthy and unhygienic
+condition. Your attention is particularly brought towards the non-
+maintenance and unhygienic conditions of Railway Stations at Howrah,
+
+Seldah and Burdwan regions of West Bengal.
+
+(Contd. by 4F - GSP)
+
+GSP
+
+SHRI MD. NADIMUL HAQUE : Sir, the deplorable conditions not
+
+only discourage people from preferring railways as their first preference for
+travelling but also attract several harmful diseases affecting the life of railway
+passengers and employees.
+
+Sir, we have always taken pride in declaring our nation as one having
+‘unity in its diversity’. Sir, | also believe that this unity in diversity has added
+to the strength of the nation. Sir, presently, people having different faiths
+such as Hinduism, Islam, Christianity, Sikhism, Jainism, Zoroastrianism,
+Judaism reside in our country, who have to travel from one place to another
+to reach their place of worship. Sir, the present Budget, though it
+announces centres to provide for passenger amenities and beautification of
+pilgrimage stations, it does not mention in what manner the distribution with
+regard to establishing the pilgrimage centres will take place, which have
+been very uneven, Sir.
+
+Presently, the security of passengers and their belongings in the
+running trains and railway premises is the shared responsibility of the RPF
+and the GRP. The responsibility of security of railway passengers,
+passenger area and the property has been vested with the Railway
+Protection Force by the RPF Amendment Act, 2003. The cases of crime in
+railways are reported to, registered and investigated by the Government
+Railway Police (GRP). The investigation and prosecution of crime under the
+
+Indian Penal Code as well as sabotage-related cases are the responsibility
+of the State Police. Sir, despite the involvement of these forces, the crime
+graph in railways has been increasing. According to the NCRB, there has
+been an increase of 3.4 per cent in 203 as compared to 2072, and, an
+increase of 8.7 per cent in 20i4 as compared to 20i3. Amongst this,
+maximum cases were reported under theft, robbery and murder. Also, Sir, a
+total of 44 rape cases were also reported by the GRP during 204. सर, tad
+A मुसाफिरों का तहफ्फुज़ राम भरोसे हो गया है। आए दिन मुसाफिरों को चलती ट्रेन से
+धक्का देने की खबरें आती रहती हैं और औरतों का तनहा सफर करना मुहाल हो गया है।
+
+OBS (कि अर Us piles Go pl -री sg 26र al ast IS U5 2-5 Ge gh) «es
+
+- By lee WS is LES Us 9¢ 29 Gt Gh I Us S pip en Ls
+
+The prime reason for this increasing crime has been the lack of
+coordinated efforts and confusion between the RPF, GRP and the District
+Police. The problem is aggravated by the fact that a train passes through
+many State boundaries in a short time leading to changes in jurisdiction and
+consequent problems in registration of cases and investigation of crimes.
+Hence, it was important for the Railway Minister to address this issue in the
+Budget.
+
+Sir, another facet that Railways is lacking in controlling crime is that
+the advancements in communication technology do not find proper place in
+
+the operations of Railways. The Parliamentary Standing Committee on
+Railways in its 0 Report reported, and, | quote, "The Committee was
+appalled to note that the Railway network and property are often threatened
+by anti-social and anti-national elements, terrorists, etc. While conducting
+on study tours of some of the stations, the Committee was
+dismayed to find that the integrated security system had not been effectively
+put in place. Except for the odd baggage scanner, door frame, metal
+detectors and the presence of a handful of RPF personnel in the stations,
+the Committee did not find any noticeable change in the way the security
+system functioned. The Committee did not find a single hand-held metal
+detector in most of the stations they visited; even at those stations where
+they were in use, the Same was operated in a casual manner, without any
+
+professionalism warranted for a serious operation."
+
+Finally, Sir, | end with a Urdu couplet.
+"असूलों पर जहां आंच आए, टकराना जरुरी है,
+जो जिंदा हो तो फिर जिंदा नजर आना जरूरी है। "
+सर, बस! अब तो सब प्रभु की लीला है।
+
+. हि ये Par al
+2 ७29 न UWS El al ole Ot Ul ol
+G92 8 pba oth) दर sh goat) pe
+
+2 Ul CS 36२ 2२ ee 8 प्ली IO os
+(समाप्त)
+
+(Followed by BHS-4G)
+
+
+
+मिनट ही बचे हैं। एस. मुत्तुकरुप्पन जी।
+
+SHRI S. MUTHUKARUPPAN (TAMIL NADU): Hon. Vice-
+Chairman, Sir, | express my gratitude to our beloved Leader, hon.
+Chief Minister of Tamil Nadu Puratchi Thalaivi Amma, for giving me
+an opportunity to speak on the discussion on Railway Budget 206-
+20I7. Hon. Chief Minister of Tamil Nadu, Dr. Puratchi Thalaivi
+Amma, stated that this Budget belied the sense of expectation
+nursed by many segments of the population, with no new trains
+and no new railway lines. It was also surprising that no specific
+projects were announced including several projects in Tamil Nadu.
+To help mothers, baby foods, hot milk and hot water will be made
+available on stations, which is a welcome measure. | should say
+that the Railway Ministry has earmarked only Rs. 2,064 crore for
+various railway projects in Tamil Nadu for the financial year 206 -
+
+20I7. This is just a marginal increase of Rs.22 crore from previous
+year's allocation in the current Railway Budget for a progressive
+State like Tamil Nadu, which contributes much to the nation's
+development. For Indian railways to become an_- engine of
+economic growth, all States like Tamil Nadu should be taken on
+
+Board.
+
+Hon. Railway Minister should ask his conscience to prove this
+point. Tamil Nadu State deserves much more. | believe that
+the hon. Railway Minister will do enough justification for the people
+of Tamil Nadu by fulfilling our long-pending genuine Railway
+demands. | do hope that with the enhanced capital budget and
+better project management practices being put in place, the railway
+projects currently under implementation in the State, including
+the double lining of the entire stretch from Véillupuram to
+
+Kanyakumari, would be completed speedily.
+
+Next, the formulation of a National Railway Plan has’ been
+announced in which multi-model integration and consultations
+with States have been mentioned. | do hope that genuine
+consultation takes place with the State Governments and our
+
+concerns are adequately addressed so that all parts of the
+country, including Tamil Nadu, can_ fully benefit from the Indian
+
+Railways, which is truly the infrastructural backbone of India.
+
+To bring major stations under the CCTV surveillance is really
+the need of the hour, which will ensure the safety and security
+
+and would be crucial for assisting police at railway stations.
+
+The launch of Rail Mitra Seva - a comprehensive united
+service including battery operated cars, porter services, wheel
+chairs etc., and 7,000 bio-toilets and additional toilets at 475
+
+stations before the end of this year are welcome.
+
+There is a proposal to provide train-borne entertainment via
+public audio systems through FM Radios and installation of a
+high-tech centralised network of 20,000 services across 2,000
+stations known as ‘Rail Display Network’ to enable timely flow of
+
+information to passengers.
+
+| welcome the announcement of the first ever Rail Auto Hub
+to be set up at Chennai, which would enable Chennai’s position
+as a major manufacturing centre, not just in India but even
+
+internationally. | also thank the hon. Railway Minister for
+announcing the upgradation of railway stations at the pilgrim
+centres of Nagapattinam and Velankanni. But there are stations at
+many other important pilgrim centres in Tamil Nadu, including
+Srirangam and Rameshwaram. Such stations should also be taken
+
+up for upgradation.
+
+While | welcome the announcement of the North-South
+dedicated freight-corridor from Delhi to Chennai; both this
+
+corridor and the proposed East Coast Corridor, which
+
+terminates in Vijayawada, ought to have been extended to
+
+Thoothukudi.
+
+
+
+
+
+SHRI 5. MUTHUKARUPPAN : This would have fulfilled Tamil
+Nadu's long standing request to create a Chennai to Tuticorin dedicated
+freight corridor.
+
+In fact, this was one of the three projects, that is, Chennai to Tuticorin
+freight corridor, Chennai to Madurai-Kanyakumari high speed passenger link
+
+and Coimbatore to Madurai high speed passenger link which are included in
+the Vision 2023 document which has been introduced by Dr. Puratchi
+Thalavai Amma. The Government of Tamil Nadu had indicated its, in
+principle, approval to be implemented through the Special Purpose Vehicle
+(SPV). Although the hon. Railway Minister has mentioned that creating
+"new structures" is out of the three pillars of his Budget, and also involved
+the doctrine of cooperative federalism in entering into MoUs with the States.
+
+It is unfortunate that only a token consultation was held with the States
+before finalising the draft MoU which lacks charity on a number of key
+issues. The present structure, where 75 per cent of the equity and the
+entire land cost are to be met by the States, with all control, with the Ministry
+of Railways, is simply unacceptable. Hon. Amma's Government, the
+Government of Tamil Nadu is prepared to engage with the Ministry of
+Railways on reworking the clauses of the MoU to ensure that a more
+balanced and acceptable draft emerges which duly recognises the
+contributions to be made by the Sate Governments.
+
+The upgradation of suburban transit systems in Mumbai, Delhi and
+Kolkata have been dealt with in great detail. However, in the case of
+Chennai which possibly has the second most patronised suburban transit
+system after Mumbai, no specific plans for upgradation by the Indian
+
+Railways themselves have been announced, which is a major omission.
+| am happy that the Railway Minister has spared the common person and
+not levied any increase in the rail fares which is a welcome measure.
+
+| want to put some proposals of my local area, Tirunelveli, to the hon.
+Railway Minister. The Tirunelveli to Sabarimala and Dindigul to Sabarimala
+line, a new line, is required to be surveyed and laid immediately for the
+benefit of lakhs of pilgrims going to Sabarimala every year through this
+route. Again, Tirunelveli's long standing demand is that it should be
+elevated as Divisional Headquarters. ... Sir, once again |
+have to repeat it before the hon. Minister of Railways. Tirunelveli is my native
+town. The long standing demand of the people of Tirunelveli that it should
+elevated as the Divisional Headquarters.
+
+Palayamkottai Railway Station should be upgraded with all basic
+amenities and the boarding point for all and a Reservation Counter. There is
+a holy place at Chendur in the southern district. Chendhur Express should
+have a stop at Palayamkottai Station. All the compartments in the Nellai
+Express running from Chennai to Nellai and from Nellai to Chennai , are very
+old and poorly maintained and unhygienic. It may be taken into
+consideration by the hon. Minister. All the South bound trains are highly
+profitable. | urge the Government to provide new modernised coaches.
+
+Further, | urge the Railway Minister to halt the Nellai Express at the first
+platform of Chennai Egmore Railway Station, enabling Tirunelveli people to
+board the train easily and quickly. It is very difficult foir old people, especially
+women passengers to carry heavy luggages by Railway Over Bridges.
+Nowadays the Nellai Express is boarded at the ninth platform. It is very
+difficult for women and children to carry luggage and cross by Railway Over
+Bridges. It should be taken into consideration immediately.
+
+
+
+KS
+
+SHRI S. MUTHUKARUPPAN : The Railway Budget for this year,
+206-7 has been presented. Tamil Nadu has certain specific proposals and
+suggestions for the Railway Budget which, | am sure, the hon. Railway
+Minister would be able to consider positively. In the 'Vision 2023' document
+of hon. Chief Minister of Tamil Nadu, my leader, ten important railway
+projects have been included and these are crucial for the development of rail
+transport and for the development of infrastructure projects in the State of
+Tamil Nadu. | will mention the project names only:-
+
+Complete doubling for Chennai-Kanniyakumari line
+
+. Sriperumbudur-Guindy freight line
+
+. Chennai-Thoothukudi freight corridor
+
+. High-speed passenger rail link
+
+OK wONnd ८
+
+. High-speed passenger rail link — Madurai to Coimbatore
+6. High-speed passenger rail link - Coimbatore to Chennai
+
+7. Chennai-Bengaluru high speed rail link
+
+8. Chennai-Bengaluru freight corridor
+
+9. Avadi-Guduvancheri rail link
+
+
+
+Sir, these are ten important projects in the State of Tamil Nadu. The
+
+hon. Minister of Railways is here. | will request the hon. Minister to kindly
+take these into consideration and do the needful for the people of Tamil
+Nadu.
+
+(Ends)
+श्री वीर सिंह (उत्तर प्रदेश): माननीय उपसभाध्यक्ष जी, आपने मुझे रेल बजट पर
+बोलने का अवसर दिया, इसके लिए आपका बहुत-बहुत धन्यवाद। हमारी पार्टी की नेता
+आदरणीय बहन कुमारी मायावती जी ने इस रेल बजट पर बोलने का मौका दिया,
+इसके लिए उनका बहुत-बहुत धन्यवाद |
+
+उपसभाध्यक्ष महोदय, रेल हमारे देश के यातायात का महत्वपूर्ण साधन है। यह
+पूरे देश की एकता को प्रदर्शित करता है, क्योंकि रेल में सभी धर्म, वर्ग, सम्प्रदाय के
+यात्रियों को एक साथ बैठकर यात्रा करने का अवसर मिलता है। प्रतिदिन करीब ढाई
+करोड़ आदमी रेल से यात्रा करते हैं और भारतीय रेल दुनिया में चौथे स्थान पर अंकित
+el भारत ने आज़ादी के बाद केवल ,000 किलोमीटर रेलाइन बिछाई है, जबकि
+चीन में 80,000 किलोमीटर रेलाइनों का विस्तार हुआ है। दूसरे देशों की अपेक्षा
+भारत को भी बढ़ते हुए रेल यात्रियों की संख्या को ध्यान में रखते हुए रेलवे लाइन का
+अधिक से अधिक विस्तार करना चाहिए।
+
+उपसभाध्यक्ष महोदय, रेल विभाग में आज के परिवेश में रेलवे यात्रियों की सुरक्षा
+की सबसे ज्यादा आवश्यकता है। आए दिन रेलों में लूटपाट, हत्या, छेड़छाड़ आदि की
+घटनाएं होती रहती हैं, लेकिन इनको रोकने के लिए बजट में कोई व्यवस्था नहीं की
+गई है।
+
+उपसभाध्यक्ष महोदय, सरकार को चाहिए कि रेल में बढ़ते हुए यात्रियों की संख्या
+को देखते हुए रेलवे पुलिस में विशेष भर्ती अभियान शुरू किया जाए, जिससे रेलवे में
+आए दिन हो रही आपराधिक घटनाओं को रोका जा सके। इसके बारे में भी सरकार को
+ठोस कदम उठाने चाहिए। रेल दुर्घटनाओं के मामले में हमारा रेल विभाग बहुत ही
+दुखद इतिहास रखता है। आए दिन कहीं न कहीं मानव-रहित फाटकों की कमी की
+वजह से, fog की वजह से, रेल चालकों की लापरवाही की वजह से बड़ी-बड़ी
+दुर्घटनाएं होती रहती हैं। हजारों व्यक्तियों एवं पशुओं की रेल पटरियों पर इसलिए
+मौत होती है, क्योंकि रेलवे लाइन के आसपास घनी आबादी होती है और वहां से जब
+ट्रेन्स गुजरती हैं, वहां पर बाउंड्री नहीं होती, तार लगा हुआ नहीं होता है। यदि रेलवे
+विभाग इस समस्या की तरफ ध्यान दे और घनी आबादी जहां से रेलें गुजरती हैं, वहां
+पर बाउंड़री हो जाए या तार की बाउंड्री हो जाए, तो व्यक्तियों की और पशुओं की
+दुर्घटना से जो मृत्यु होती है, उसमें कमी आ सकती है।
+
+उपसभाध्यक्ष महोदय, रेलवे स्टेशनों पर और रेलों के अंदर काफी गंदगी
+
+रहती है। यात्रियों की बढ़ती हुई संख्या को देखते हुए शौचालय बहुत कम हैं, क्योंकि
+ज्यादातर स्टेशनों पर जो शौचालय बने हैं, वे 20-25 साल पुराने बने हुए हैं। पिछले 20-
+25 साल में और अब में काफी अंतर है, क्योंकि रेलवे यात्रियों की संख्या बहुत बढ़ गई है
+और शौचालय पुराने ज़माने के बने हुए हैं।
+
+
+
+ASC
+
+श्री वीर सिंह (HARTA) : उन पुराने शौचालयों से काम नहीं चल पाता है, जिस कारण
+से बहुत गंदगी रहती है। जो गरीब लोग हैं, जिनको रहने का कहीं ठिकाना नहीं होता है,
+वे पहले ही आकर स्टेशन पर ठहर जाते हैं, तो उनको बहुत परेशानी होती है, इसलिए
+रेलवे स्टेशनों को साफ-सुथरा रखने के लिए शौचालयों की अच्छी व्यवस्था की जाए।
+आपने देखा होगा कि स्टेशनों पर कितनी गंदगी है, इसलिए इसकी तरफ ध्यान देना
+चाहिए। इसके साथ-साथ रेल के अंदर भी कोई कम गंदगी नहीं रहती है, क्योंकि जो
+बिस्तर दिया जाता है, तकिया दिया जाता है, कभी तकिये के कवर को निकालकर
+देखो, तो ऐसा लगता है कि इसको अभी फेंक दो, इतना गंदा होता है। इसलिए इसकी
+तरफ भी ध्यान देना चाहिए और उसकी भी समय सीमा होनी चाहिए कि कितने दिनों
+तक उसको यूज किया जाए और कितने दिनों के बाद उसको हटा दिया जाए।
+
+महोदय, रेलवे के विभागों का निजीकरण करने से 3.5 लाख कर्मचारी ही रह
+गए हैं जबकि पूर्व में 22.5 लाख से भी ज्यादा कर्मचारी थे। यह संख्या घटती चली जा
+रही है। महोदय, सरकार को रेलवे का निजीकरण बंद करना चाहिए क्योंकि
+निजीकरण से आरक्षित वर्ग के लोगों के अधिकारों का हनन हो रहा है।
+रेलवे का निजीकरण हो, हमें इसमें कोई परेशानी नहीं है और न ही हमारी पार्टी
+को इस पर कोई एतराज़ है, किंतु परम पूज्य डॉ. भीमराव अम्बेडकर साहेब ने जो
+भारतीय संविधान में आरक्षण की व्यवस्था की है, तो उसी प्रकार से आप प्राइवेटाइज़
+कर रहे हैं, तो आप प्राइवेटाइज़ करिए, अच्छी व्यवस्था करिए। प्राइवेट सेक्टर में भी
+अनुसूचित जाति, अनुसूचित जनजाति और पिछड़ी जाति का आरक्षण होना चाहिए। हमें
+इसमें कोई एतराज़ नहीं है। प्राइवेट सेक्टर में देने से पहले से इस क्षेत्र में आरक्षण का
+विधान रखना अति आवश्यक है। आज रेल विभाग में बहुत सारी रिक्तियां हैं और सभी
+वर्गों के पदों पर रिक्तियां हैं। आज की तारीख में रेलवे में रिजर्व कोटा बहुत कम है। रेल
+विभाग में आज तक रिजर्वेशन पूरा नहीं हुआ है। यहां पर तमाम रिक्तियां खाली हैं, तो
+मेरा माननीय मंत्री जी से आग्रह है कि एक विशेष अभियान चलाकर, रेल विभाग में जो
+हमारा बैकलॉग है और अनुसूचित जाति, अनुसूचित जनजाति व पिछड़ी जातियों की
+जो रिक्तियां पड़ी हुई हैं, उनको पूरा करने का काम करें। मैं यह आश्वासन ae fe
+जब रेल मंत्री जी अपना जवाब दें, तो वे इसका ध्यान रखें। उच्च वर्गों में जो उच्च पद हैं,
+अधिकारी वर्गों में भी हमारा एस.सी., एस.टी व ओ.बी.सी. का कोटा बहुत कम है,
+उसको भी भरा जाए।
+
+महोदय, बजट में 60 व 200 किलोमीटर प्रति घंटा की रफ्तार से ट्रेनें चलाए
+जाने की योजना है, जिसमें दिल्‍ली- आगरा, दिल्‍ली-चंढीगढ़, दिल्‍ली-कानपुर, नागपुर-
+बिलासपुर, मैसूर-गुंट्ूर, चेन्नई-मुम्बई, गोवा, मुम्बई-अहमदाबाद, चेन्नई-हैदराबाद व
+नागपुर-सिकंदराबाद शामिल हैं। रेल रूटों पर कोचों की स्थिति को देखते हुए यह
+भयावह प्रतीत होता है। यदि माननीय मंत्री जी इसे अंजाम दे पाते हैं, तो एक बहुत
+अच्छी पहल होगी। हम माननीय मंत्री जी का स्वागत करेंगे।
+
+जम्मू और कश्मीर और मेघालय में चालू परियोजनाओं में आंशिक सफलता
+मिलने के बावजूद बहुत सी परियोजनाएं लंबित हैं। आने वाले समय में SS पूरा कर
+पाना किसी चुनौती से कम नहीं है। महोदय, रेल देश की 25 करोड़ लोगों की दिन-
+प्रतिदिन की जरूरतों व आम लोगों की परिवहन आवश्यकताओं की पूर्ति में बहुत बड़ी
+भूमिका निभा रहा है। आपने रेल किराया नहीं बढ़ाया है, यह स्वागत योग्य है। जिस
+प्रकार डीज़ल की कीमतें कम हुई हैं, तो रेल किराया भी थोड़ा कम होना चाहिए था।
+आपका यह कदम बहुत अच्छा है, किंतु सभी रेलों में सामान्य बोगी बढ़ाने की व्यवस्था
+जरूर करें। ज्यादातर ट्रेनों में सामान्य बोगी एक या दो होती हैं और उनमें चलने वाले
+गरीबों की संख्या बहुत ज्यादा होती है। स्टेशन पर सामान्य बोगी के सामने इतनी भीड़
+होती है कि जितनी पूरी ट्रेन में सवारी होती हैं, उतनी अकेली सामान्य बोगी की होती हैं।
+oF में सामान्य बोगी मात्र दो ही लगी होती हैं। मेरा माननीय मंत्री जी से सुझाव है कि
+हर ट्रेन में सामान्य बोगी ज्यादा से ज्यादा बढ़ाई जाएं, ताकि गरीब लोगों को आने-जाने
+में परेशानी महसूस न हो।
+
+महोदय, रेल विभाग की आमदनी बढ़ाने हेतु मेरा सुझाव है कि भारत में 7,500
+रेलवे स्टेशन हैं। जैसे कि एयरपोर्ट के अंदर बाजार बना होता है। जब एयरपोर्ट पर लोग
+अंदर जाते हैं, तो वे अपनी आवश्यकता की कोई भी वस्तु खरीद लेते हैं, इसी प्रकार से
+जितने भी रेलवे स्टेशन हैं, उनके ज्यादा से ज्यादा किनारे पर खाली जमीन पड़ी हुई है,
+मैं चाहूंगा कि आप वहां पर भी मॉल बनाएं, बाजार बनाएं, ताकि रेल यात्री वहां से अपनी
+रोजमर्रा की वस्तुएं खरीद लें।
+
+
+
+OM&RG&&4M
+श्री वीर सिंह (क्रमागत) : इससे रेल की आय भी बढ़ेगी और यात्रियों को भी सुविधा
+होगी। महोदय, मैं आपके सामने अपनी कुछ मांगें रखता हूं। मुरादाबाद में दोनों रेलवे
+
+लाइनों के किनारों पर, हरिद्वार से मुरादाबाद, मुरादाबाद से हरिद्वार और मुरादाबाद
+से दिल्‍ली दो रेलवे लाइन्स हैं, दोनों के बीच आरओबी सैंक्शन हो चुका है, स्वीकृत हो
+चुका है, सर, मेरा आपके माध्यम से निवेदन है कि शीघ्र ही इस कार्य को पूरा किया
+जाए। मैंने इसको लिखित में दिया था और माननीय मंत्री जी, मैं आज भी आपको
+लिखित में पत्र दूंगा। इसके साथ-साथ ही मैं यह He fe मुरादाबाद एक ऐतिहासिक
+पीतल नगरी है। वहाँ पर बहुत बड़े-बड़े पीतल के व्यवसायी परिवार रहते हैं। मुरादाबाद
+पीतल नगरी के नाम से प्रसिद्ध है। मान्यवर, मेरा आपसे अनुरोध है कि मुरादाबाद से
+वाया आगरा मुंबई तक कोई सुपरफास्ट्रेन चलाई जाए। मुरादाबाद से आगरा 250
+किलोमीटर की दूरी है। आगरा भी एक ऐतिहासिक नगरी है और मुरादाबाद भी
+ऐतिहासिक नगरी है, लेकिन दोनों के बीच में सिर्फ एक लिंक एक्सप्रेस जाती है, बाकी
+और कोई सुपरफास्ट्रेन नहीं है। वहाँ पर भी एक ट्रेन अलग से चलाई जाए और
+उसको मुंबई से जोड़ा जाए। महोदय, काफी अरसे से मांग हो रही है कि गजरौला और
+संभल के बीच में रेलवे लाइन नहीं है। कई बार मैंने भी इस बात को उठाया है, इससे पूर्व
+
+दूसरे सांसदों ने भी इस बात को उठाया है। यदि गजरौला से संभल तक रेलवे लाइन
+बन जाएगी तो लखनऊ जाने वाली ट्रेनें, जिन पर मुरादाबाद के स्टेशन पर ज्यादा
+लोड पड़ता है, वह लोड कम हो जाएगा, इसलिए इस लाइन को बनाया जाए। इसके
+साथ-साथ दिल्‍ली से वाया मुरादाबाद, बरेली, शाहजहाँपुर, लखनऊ तक एक शताब्दी
+ट्रैन चलाने की भी आवश्यकता है। इसके साथ-साथ हमारे दूसरे सांसद, श्री सालिम
+अंसारी, जो मऊ से हैं, उनकी भी मांग है कि उत्तर प्रदेश के पूर्वांचल में मऊ जंक्शन के
+पश्चिम की तरफ द्वितीय प्रवेश द्वार बनाया जाए। जो अस्सी प्रतिशत आबादी है, वह
+रेलवे स्टेशन के पश्चिम की तरफ है, परंतु वहाँ प्रवेश द्वार नहीं है, इसलिए वहाँ पर
+दूसरा प्रवेश द्वार बनाया जाए। मऊ जंक्शन से चलने वाली आनंद विहार ट्रेन को
+प्रतिदिन चलाया जाए। महोदय, मैं इसके साथ-साथ यह भी कहूंगा कि जब से हरियाणा
+में आरक्षण को लेकर जाट आंदोलन हुआ है, तब से गाजियाबाद जाने वाली सभी ट्रेन्स
+बंद हैं। 7.30 बजे के बाद कोई ट्रेन गाजियाबाद रुके, ऐसी कोई ट्रेन नहीं चल रही है।
+उन ट्रेनों को शुरू किया जाए, क्योंकि गाजियाबाद, जो दिल्‍ली से सटा हुआ है, वहाँ पर
+तमाम यात्री जाते हैं, इससे उनको परेशानी होती है। मेरा माननीय मंत्री जी से निवेदन
+है कि वहाँ के लिए कोई पैसेंजर ट्रेन या दूसरी ट्रेन शुरू की जाए। मैं इन सभी सुझावों के
+साथ इस रेल बजट का समर्थन करता हूं, धन्यवाद।
+
+(समाप्त)
+
+DR. T.N. SEEMA (KERALA): Thank you, Sir, for giving me this opportunity.
+| think this is going to be my last speech in this august House. So, | take this
+opportunity to thank my Party, all hon. M.Ps., especially, the hon.
+
+Chairman, hon. Deputy Chairman and all hon. Vice-Chairmen, for giving me
+continuous support in the last six years. Today, | will speak in Malayalam,
+my mother tongue. | have a request to hon. Minister. Please don’t miss my
+points just because | soeak in Malayalam. *
+
+Sir, we all appreciate the sincerity and commitment of the Hon. Minister
+when it comes to studying issues as well as intervening in pertinent matters.
+
+But in this Railway Budget, as have been pointed
+
+*English version of the original speech made in Malayalam
+
+out by many hon. Members, there exists a big gap between the claims and
+the reality. How to bridge this gap is the issue pointed out by all the
+Members. All the points highlighted in the budget like infrastructure
+development, safety and quality of service are all important matters indeed.
+But the budget does not offer sufficient concrete projects to address all
+these issues and to fulfill all these goals. Similarly, as the minister himself has
+pointed out, there are a number of projects which have been pending for a
+
+long time or remaining uncompleted even after many years. The big question
+here is how to complete these projects. The railway budget speaks of
+
+completing certain projects by forming Special Purpose Vehicle in
+
+association with State Governments. For example, in Kerala there is a
+
+project called Thiruvananthapuram-Chengannur suburban train with an
+
+estimated cost of Rs 3330.78 crores. This cost is to be borne by both the
+
+Railways and the State on a 57:49 ratio. This means that almost half of this
+
+cost has to be borne by the State. The State's share will come to more than
+
+Rs. 500 crores. We need to examine how far it is possible for a State to
+
+raise such a big amount. If such projects are not finally materialized,
+
+Railways can easily put the blame on the State Governments and take a
+
+position that they are not responsible for the failure of the projects.
+
+Therefore the Railways should have a roadmap of the priorities of projects in
+
+association with the state governments.
+
+Safety is, of course, a very important issue. Safety of all passengers in
+
+general and women passengers in particular is of great importance. Two-
+three months before the Honourable Mumbai High Court asked the Railways
+
+a few question in the context of a case. When the Court asked what steps
+
+they had taken to ensure the safety of women passengers, the Railways'
+
+lawyer replied that they had constituted a committee to examine whether
+
+CCTV, toilets and ambulance facilities are properly installed and provided.
+
+Responding to this the Honorable High Court asked "why are you
+
+constituting committees after committees and not taking any concrete
+
+action"?
+
+Since 204, the Honorable Minister is soeaking about forming a special
+
+women's wing in the Railway Protection Force. But we should also
+
+remember that since 2009 there are references of forming "Mahila Vahini' as
+
+a special women's wing. But the unfortunate fact is that, even after so many
+
+years and even after so many incidents of assaults on women, this has not
+
+been materialized so far. Now the number of women in RPF is so low. |
+would request the honorable minister to tell us how he is going to increase
+
+the number of women personnel in the Railway Protection Force.
+
+The hon. Minister has been speaking about Mobile App for the last
+
+two years. In this year's budget also the same thing is repeated. But the real
+
+problem is that none of these things are being implemented. As many of the
+
+Honorable members here have already pointed out the safety and security of
+
+the Railways are handled by three agencies , namely, District police,
+
+Government Railway police and Railway Protection Force. What we see in
+
+reality is that when something goes wrong these three agencies blame each
+
+other and save themselves from taking any responsibility. There was a
+
+suggestion of bringing an amendment in the RPF Act in order to make a
+
+single agency in charge of the safety of passengers. It is learnt that the
+
+proposal is now under the consideration of the cabinet. | would like to know
+
+the progress and the present status of that proposal.
+| would like to say something about railway accidents too. In the last
+
+year also many rail accidents have taken place. Many accidents have taken
+
+place in the category of SPAD i.e., Loco pilots Passing Signal at Danger)
+
+also. But when such things happen the Railways put the entire onus upon
+
+the loco pilots. But there are many other factors like the rest time of the loco
+
+Pilots, their duty time and other facilities. We often find that the Railways do
+
+not consider these important issues at all. A committee constituted in 203,
+
+namely High power Committee on Duty Hours of loco Running Staff has
+
+submitted its report. | would like to ask the honorable minister whether he
+
+will examine and consider the recommendations made in that report. The
+
+Railways is the biggest State Owned Enterprise in India. If we examine the
+
+number of women employees of the Railways, we can see that it is
+
+abysmally low. The data of women representation in the Railways is
+
+revealing: in the Officers’ group, both group A and group B put together the
+
+percentage of women is a mere 8.8i%; in Group C staff it is 6.64 %;_ in
+Group D staff it is 6.93%. In the entire Railways, the representation of
+
+women is a mere 6.70%. What is the obstacle in recruiting women in the
+
+Railway staff ? The Standing Committee on Women Empowerment had
+
+conducted a detailed study and assessment in this regard. The Committee
+
+had also put forward their recommendation on this issue.
+
+As many honorable members have pointed out, it does not suffice
+
+merely to re-designate 'coolie' as ' sahayak' or ‘helper’. It is not sufficient to
+
+improve their social status. What is needed is to increase the social security
+
+measures for them and | would like to know what concrete action is going to
+
+be taken in this regard.
+
+Sir, | would also like mention one or two things about the matters
+
+related to my state Kerala. Keralites or Malayalees were used to be referred
+
+to as 'Madrasis'. Now there has happened some visible change in that
+
+tendency. But as far as Railways are concerned, it seems their map
+
+terminates at Chennai. Kerala has been facing continuous neglect from the
+part of the Railways. We know, the total outlaw for Kerala in the Railway
+
+| request for a
+
+clarification on how this reduction in the outlay has happened and how the
+
+objectives will be met with this reduced amount. Kanchikode Coach Factory
+
+is a project we started hearing about from 2008. It was heard that the project
+
+would be completed under PPP Scheme. A Public Sector Undertaking, SAIL
+
+came forward, showing readiness to participate in the project. But there is
+
+no reference of that project in this year's budget. Similarly there has been a
+
+consistent demand for forming a Peninsular Railway Zone for Kerala. This
+
+also has not found a mention in the Railway budget. Another proposal which
+
+has been in the air since 2008 is a Wagon Factory at Cherthala, which
+
+incidentally is the native place Honorable Sh. Vayalar Ravi. Cherthala Wagon
+
+Factory is a project which has a potential to promote a lot of develooment
+
+activities and also employment opportunities. But nothing has happened so
+
+far. Another proposal which has been there for a long time is a Railway
+Medical College at Thiruvananthapuram. But in the budget there is no
+
+mention of that project either. A Water Bottling Plant at Kadaykkavoor has
+
+also been proposed in the Railway budget earlier. But no word about that
+
+now. Thus we can see a long list of projects and proposals related to Kerala
+
+which are uncompleted or not materialized. Every year when we see the list
+
+of proposed projects we feel happy, but that happiness is temporary
+
+because none of these are going to materialize. Even the new trains
+
+announced fail to get started. The boggies in the Kerala bound trains are
+
+invariably in extremely bad shape and | fail to understand the reason behind
+
+it. Even in trains like Jan Shatabdi going to Kerala, the worst types of
+
+boggies are given.
+
+Another issue that | wish to bring to the notice of the honorable
+
+minister is about the develooment of Nemom and Kottayam terminals. If
+
+these terminals are developed, it will go a big way in reducing the rail traffic.
+
+Now the problem is that according to the Southern railway Manager more
+trains cannot be run without doubling the tracks and installing automatic
+
+signaling system. But at the same time no proposals appear in the Railway
+
+budget for the installation of automatic signaling system or for the doubling
+
+of railway tracks. As you all are aware there are a lot of Keralites working in
+
+other states and cities like Delhi and Mumbai. There are also a lot of migrant
+
+workers, especially from states like Odisha, Assam etc. working in Kerala.
+
+This shows the extreme necessity of running more trains to Kerala from
+
+different cities and towns of India. Similarly the much needed modernization
+
+like automatic signaling system should also be completed.
+
+This year's budget gives much emphasis on pilgrimage and tourism
+
+and | welcome it. But Sabarimala Temple is not accorded the importance it
+
+deserves. Similarly, the possibilities linked to pilgrimage need to be further
+
+explored in our neighbor state Tamil Nadu also. | conclude by requesting
+
+once again that Kerala may be given its due place in the railway map of
+
+India. Thank You. (End)
+
+
+SSS
+
+SHRI A. U. SINGH DEO (ODISHA): Sir, the Railway Minister began his
+speech with a forewarning. ‘These are challenging times, maybe, one of the
+toughest in the looming shadow of lukewarm economy, international
+slowdown, recommendations of the Seventh Pay Commission etc. and its
+own operating inefficiencies.’ So, it has been difficult to spell out targets.
+Sir, aS you know, we are the cheapest Railways in the world. We are
+charging the least amount of passenger fares and if the hon. Minister wants
+to be popular, the Government wants to be popular, it should not increase
+the fares which we welcome. We also welcome the passenger fares not to
+be increased. But, as a CEO, the Minister must realise that the Indian
+Railways need to make a profit. The figures that are with me say that they
+are making a loss of around Rs. 30,000 crores, draining the financial health
+of the Railways, to be popular for the service of the people. So, | have
+already suggested to the hon. Minister in the Consultative Committee, which
+| am a Member of, and also in the House previously, that just like the
+
+Government subsidizes petroleum products, agricultural products, in North-
+Eastern States, border States and so on, Railways also needs to be
+supported by the Finance Department. If the Government wants the
+passenger prices, freight prices to be less, then, why should the Railway
+suffer? Let the Finance Department support the Railways. The Railways
+need to make a profit. We are one of the cheapest railways in the world.
+Sir, it is a well-known fact कि पहले जो सरकारें आई, जो मंत्री आए, उन्होंने अपनी
+स्टेट के लिए, अपने निर्वाचन मंडल के लिए अथवा दिल्‍ली से अपने एरिया के लिए नई
+
+रेलवे लाइन शुरू करने की एनाउंसमेंट कर दी।
+
+
